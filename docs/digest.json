@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T03:24:07.031927-05:00",
-  "window_start": "2026-12-02",
-  "window_end": "2026-12-16",
+  "generated": "2026-12-03T08:02:51.775490-05:00",
+  "window_start": "2026-12-03",
+  "window_end": "2026-12-17",
   "in_person": [
     {
       "id": 136093,
@@ -79,8 +79,8 @@
       "kind": "in_person",
       "audience_type": "IN_PERSON",
       "title": "Scotiabank x Sheridan: Leadership x Interns Panel and Networking",
-      "chapter": "GDG on Campus Sheridan College, Trafalgar Road Campus - Oakville, Canada",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-sheridan-college-trafalgar-road-campus-oakville-canada/",
+      "chapter": "GDG on Campus Sheridan College - Oakville, Canada",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-sheridan-college-oakville-canada/",
       "where": "Learning Commons - Sheridan College TRC, Oakville, ON, CA",
       "country": "CA",
       "start_local": "2026-12-04T14:00:54-05:00",
@@ -270,7 +270,7 @@
       ],
       "blurb": "Join a bold live coding session using Antigravity to build a Chrome extension at the Ann Arbor Downtown Library. Engage with fellow tech enthusiasts, try out Antigravity, and share your experiences, especially with Google’s Gemini 4 models. Ideal for anyone interested in AI and coding challenges, the event includes networking and a show-and-tell segment. Starts at 6 PM in the Community Room.",
       "url": "https://gdg.community.dev/events/details/google-gdg-ann-arbor-presents-antigravity-live-show-and-tell/",
-      "new": true,
+      "new": false,
       "people": [
         {
           "name": "Jingran Wang",
@@ -285,314 +285,6 @@
     }
   ],
   "online": [
-    {
-      "id": 135146,
-      "kind": "online",
-      "audience_type": "HYBRID",
-      "title": "Devfest on Campus: GDG UW & GDG Seattle",
-      "chapter": "GDG on Campus University of Washington - Seattle, United States",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-university-of-washington-seattle-united-states/",
-      "where": "Husky Union Building (Room 214), Seattle, WA, US",
-      "country": "US",
-      "start_local": "2026-12-01T20:00:00-05:00",
-      "end_local": "2026-12-01T23:00:00-05:00",
-      "when": "Tue Dec 01, 2026 at 8:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "DevFest",
-        "Networking",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "Devfest on Campus offers speaker sessions, hands-on workshops, and networking opportunities. Ideal for tech enthusiasts and students eager to learn and connect with industry experts.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-washington-seattle-united-states-presents-devfest-on-campus-gdg-uw-amp-gdg-seattle/",
-      "new": true,
-      "people": [
-        {
-          "name": "Margaret Maynard-Reid",
-          "role": "speaker",
-          "title": "Designer & Engineer",
-          "company": "Google Developer Expert",
-          "linkedin": "https://www.linkedin.com/in/margaretmz",
-          "linkedin_exact": true,
-          "twitter": ""
-        },
-        {
-          "name": "Hazel Kaushik",
-          "role": "speaker",
-          "title": "President & GDG on Campus Lead",
-          "company": "",
-          "linkedin": "https://www.linkedin.com/in/hazel-k/",
-          "linkedin_exact": true,
-          "twitter": ""
-        }
-      ]
-    },
-    {
-      "id": 136727,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Fall 2026 General Meeting: Meet the Team, Explore AI, Discover DevFest",
-      "chapter": "GDG on Campus University of California, Riverside - Riverside, United States",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-university-of-california-riverside-riverside-united-states/",
-      "where": "UC Riverside School of Business Building, TA Workroom 202 (tentative), Riverside, CA, US",
-      "country": "US",
-      "start_local": "2026-12-01T20:30:00-05:00",
-      "end_local": "2026-12-01T22:00:00-05:00",
-      "when": "Tue Dec 01, 2026 at 8:30 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "AI - Gemini",
-        "Community Building",
-        "Networking",
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "New to the GDG on Campus UCR core team? Meet your teammates at our Fall 2026 General Meeting, get up to speed on recent AI developments, and learn what to expect from DevFest.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-california-riverside-riverside-united-states-presents-fall-2026-general-meeting-meet-the-team-explore-ai-discover-devfest/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 137323,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Build with Google AI: From Fundamentals to Hands-on Exploration",
-      "chapter": "GDG on Campus Sri Eshwar College of Engineering - Coimbatore, India",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-sri-eshwar-college-of-engineering-coimbatore-india/",
-      "where": "Coimbatore, India, Tamil Nadu, IN",
-      "country": "IN",
-      "start_local": "2026-12-02T08:30:00-05:00",
-      "end_local": "2026-12-02T09:30:00-05:00",
-      "when": "Wed Dec 02, 2026 at 8:30 AM ET",
-      "registration": "Free registration with Bevy Virtual Conference",
-      "tags": [
-        "Tech Talk / Meetup",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "Join an exciting online webinar on Artificial Intelligence to explore AI fundamentals, Google's AI tools, and real-world applications. Designed for enthusiasts at all levels, attendees will experience hands-on sessions, live demonstrations, and gain insights from experts. Reserve your spot to unlock AI's potential and apply your newfound knowledge to innovative ideas.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sri-eshwar-college-of-engineering-coimbatore-india-presents-build-with-google-ai-from-fundamentals-to-hands-on-exploration/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 137243,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Smarter Search and Production-Ready AI Agents",
-      "chapter": "GDG on Campus FAST National University of Computer and Emerging Sciences - Islamabad, Pakistan",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-fast-national-university-of-computer-and-emerging-sciences-islamabad-pakistan/",
-      "where": "Islamabad, Islamabad, PK",
-      "country": "PK",
-      "start_local": "2026-12-02T10:30:00-05:00",
-      "end_local": "2026-12-02T12:30:00-05:00",
-      "when": "Wed Dec 02, 2026 at 10:30 AM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "GDGoC FAST-NUCES Islamabad presents a session on Smarter Search and Production-Ready AI Agents with Google AI Engineer Gullsher Hussain Khan. This event delves into smarter information retrieval and real-world AI agent deployment. Ideal for those seeking practical insights into building reliable, scalable AI solutions and exploring evolving AI landscapes.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-fast-national-university-of-computer-and-emerging-sciences-islamabad-pakistan-presents-smarter-search-and-production-ready-ai-agents/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 131132,
-      "kind": "online",
-      "audience_type": "HYBRID",
-      "title": "DevFest Algiers 2026",
-      "chapter": "GDG Algiers",
-      "chapter_url": "https://gdg.community.dev/gdg-algiers/",
-      "where": "Higher National School of Computer Science, Oued Smar, Algiers, DZ",
-      "country": "DZ",
-      "start_local": "2026-12-02T11:00:00-05:00",
-      "end_local": "2026-12-12T11:00:00-05:00",
-      "when": "Wed Dec 02, 2026 at 11:00 AM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI - Gemini",
-        "Conference",
-        "DevFest",
-        "Hackathon"
-      ],
-      "blurb": "Stay tuned for more content coming soon.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-algiers-presents-devfest-algiers-2026/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 136273,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Grounding and Extending Agent Memory with RAG",
-      "chapter": "GDG Broward County - FL",
-      "chapter_url": "https://gdg.community.dev/gdg-broward-county-fl/",
-      "where": "Coral Springs, FL, US",
-      "country": "US",
-      "start_local": "2026-12-02T12:00:00-05:00",
-      "end_local": "2026-12-02T12:45:00-05:00",
-      "when": "Wed Dec 02, 2026 at 12:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Career Development",
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "Discover how to enhance autonomous agents' accuracy by grounding them with RAG (Retrieval-Augmented Generation). Learn to bridge event streams with historical data using vector search, preventing hallucinations and enabling safe actions. This session offers practical design patterns for software engineers, AI developers, and more, complete with a live demo and Q&A.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-broward-county-fl-presents-grounding-and-extending-agent-memory-with-rag/",
-      "new": false,
-      "people": [
-        {
-          "name": "Oscar Garcia",
-          "role": "speaker",
-          "title": "VP of product development",
-          "company": "ozkary.com",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Oscar%20Garcia%20ozkary.com",
-          "linkedin_exact": false,
-          "twitter": "ozkary"
-        }
-      ]
-    },
-    {
-      "id": 137159,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Builders Jam Series | Session 2: Full-Stack AI Web Apps & Cloud Games",
-      "chapter": "GDG on Campus Chuka University - Chuka, Kenya",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-chuka-university-chuka-kenya/",
-      "where": "Chuka, Tharaka - Nithi, KE",
-      "country": "KE",
-      "start_local": "2026-12-02T12:00:00-05:00",
-      "end_local": "2026-12-02T13:30:00-05:00",
-      "when": "Wed Dec 02, 2026 at 12:00 PM ET",
-      "registration": "Free registration with Bevy Virtual Conference",
-      "tags": [
-        "AI",
-        "AI - AI Studio",
-        "AI - Gemini",
-        "Firebase",
-        "Google Cloud",
-        "Web",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "Join GDG on Campus Chuka's online Builders Jam Series for AI prototyping and cloud deployment with Google tools. Starting at 8:00 PM EAT, tackle AI-driven games and web apps using Google Cloud credits. Ideal for all skill levels, connect with tech enthusiasts, enhance your abilities, and compete for GDG merchandise. Innovate from home and advance your tech skills.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-chuka-university-chuka-kenya-presents-builders-jam-series-session-2-full-stack-ai-web-apps-amp-cloud-games/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 137259,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Cybersecurity Bootcamp: Master Linux & Penetration Testing.",
-      "chapter": "GDG on Campus The Co-operative University of Kenya - Nairobi, Kenya",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya/",
-      "where": "Nairobi, Nairobi County, KE",
-      "country": "KE",
-      "start_local": "2026-12-02T12:00:00-05:00",
-      "end_local": "2026-12-02T13:00:00-05:00",
-      "when": "Wed Dec 02, 2026 at 12:00 PM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Join GDG On Campus at The Co-operative University of Kenya for a Cybersecurity Hands-On Session. Explore Linux commands and ISC2 principles, and conduct a live penetration test using Nmap and Metasploit. Perfect for beginners and skill enhancers. Connect with tech enthusiasts on Wednesday, December 2, 2026, from 8:00 PM to 9:00 PM. Register now!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-cybersecurity-bootcamp-master-linux-amp-penetration-testing/",
-      "new": true,
-      "people": [
-        {
-          "name": "Bashir Abdullahi",
-          "role": "speaker",
-          "title": "Cybersecurity Intern.",
-          "company": "NETWORKWALKS",
-          "linkedin": "https://www.linkedin.com/in/bashir-abdullahi-15132b387/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BakMG8gqMQmW48EiMcIuGEw%3D%3D",
-          "linkedin_exact": true,
-          "twitter": ""
-        },
-        {
-          "name": "Ibrahim Sora",
-          "role": "host",
-          "title": "Cybersecurity Lead.",
-          "company": "GDG On Campus CUK Chapter.",
-          "linkedin": "https://www.linkedin.com/in/ibrahim-sora-665406387/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B5LZPNvJhS3y4GR%2F6okysQA%3D%3D",
-          "linkedin_exact": true,
-          "twitter": ""
-        }
-      ]
-    },
-    {
-      "id": 133782,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Make It Matter: AI for Good Coding Jam",
-      "chapter": "GDG Brunswick",
-      "chapter_url": "https://gdg.community.dev/gdg-brunswick/",
-      "where": "Brunswick, GA, US",
-      "country": "US",
-      "start_local": "2026-12-02T14:00:00-05:00",
-      "end_local": "2026-12-02T16:00:00-05:00",
-      "when": "Wed Dec 02, 2026 at 2:00 PM ET",
-      "registration": "Free registration with Bevy Virtual Conference",
-      "tags": [
-        "AI",
-        "Accessibility",
-        "Build with AI",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "Make it matter. Build an AI prototype that helps people in this friendly two-hour virtual jam. No experience needed.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-brunswick-presents-make-it-matter-ai-for-good-coding-jam/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 137099,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Data Analysis Session 5 : Mastering Data Metrics: Aggregate Functions Workshop",
-      "chapter": "GDG on Campus Future Academy - Cairo, Egypt",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-future-academy-cairo-egypt/",
-      "where": "Cairo, Cairo, EG",
-      "country": "EG",
-      "start_local": "2026-12-02T14:00:00-05:00",
-      "end_local": "2026-12-02T16:00:00-05:00",
-      "when": "Wed Dec 02, 2026 at 2:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Workshop / hands-on session"
-      ],
-      "blurb": "Join the 'Mastering Data Metrics' workshop to transform raw data into meaningful insights using SQL. Ideal for data enthusiasts, from beginners to advanced. Learn to analyze with aggregate functions and refine analyses with GROUP BY and HAVING. Unleash the power of data and advance your skills. Register now! #DataMetrics #SQL",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-future-academy-cairo-egypt-presents-data-analysis-session-5-mastering-data-metrics-aggregate-functions-workshop-2026-12-02/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 136094,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Google Sign-In Everywhere: OAuth Across Web, iOS, and Android in One App",
-      "chapter": "GDG Fremont",
-      "chapter_url": "https://gdg.community.dev/gdg-fremont/",
-      "where": "Fremont, CA, US",
-      "country": "US",
-      "start_local": "2026-12-02T21:00:00-05:00",
-      "end_local": "2026-12-02T22:00:00-05:00",
-      "when": "Wed Dec 02, 2026 at 9:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Android",
-        "Web",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "A hands-on walkthrough of adding Google Sign-In to a single app that ships on web, iOS, and Android, including separate client IDs per platform and upgrading a guest session to a Google account without losing the user's progress.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-fremont-presents-google-sign-in-everywhere-oauth-across-web-ios-and-android-in-one-app/",
-      "new": false,
-      "people": [
-        {
-          "name": "Animesh (Ani) Alang",
-          "role": "speaker",
-          "title": "",
-          "company": "",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Animesh%20%28Ani%29%20Alang",
-          "linkedin_exact": false,
-          "twitter": ""
-        }
-      ]
-    },
     {
       "id": 137205,
       "kind": "online",
@@ -687,32 +379,6 @@
       "tags": [],
       "blurb": "Ready to take your AI and mobile development skills to the next level? Join us for our next Builder’s Jam, a hands-on, beginner-friendly workshop designed to show you how real-world applications handle intelligent data retrieval and user security. In plain, simple English, we will walk you through building AI agents that can accurately answer questions from large datasets—and how to protect mobile",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-moi-university-eldoret-kenya-presents-builders-jam-intelligent-data-agents-amp-secure-mobile-apps/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 126623,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Small Business AI Clinic: Prompting & Automation Lab (Virtual)",
-      "chapter": "GDG Baltimore",
-      "chapter_url": "https://gdg.community.dev/gdg-baltimore/",
-      "where": "Baltimore, MD, US",
-      "country": "US",
-      "start_local": "2026-12-03T12:00:00-05:00",
-      "end_local": "2026-12-03T13:00:00-05:00",
-      "when": "Thu Dec 03, 2026 at 12:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "AI - Gemini",
-        "Build with AI",
-        "Google Cloud",
-        "Tech Talk / Meetup",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "About this EventIs your small business drowning in manual tasks? Do you know AI can help, but you aren't sure where to s...",
-      "url": "https://gdg.community.dev/events/details/google-gdg-baltimore-presents-small-business-ai-clinic-prompting-amp-automation-lab-virtual-2026-12-03/",
       "new": false,
       "people": []
     },
@@ -842,6 +508,28 @@
       "people": []
     },
     {
+      "id": 137391,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "🧠🚀 Ortak Zekâ: Kampüslerden Geleceğe Oryantasyonu",
+      "chapter": "GDG on Campus Kastamonu University - Kastamonu, Türkiye",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-kastamonu-university-kastamonu-turkiye/",
+      "where": "Kastamonu, Kastamonu, TR",
+      "country": "TR",
+      "start_local": "2026-12-03T12:00:00-05:00",
+      "end_local": "2026-12-03T13:00:00-05:00",
+      "when": "Thu Dec 03, 2026 at 12:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "Career Development",
+        "Tech Talk / Meetup"
+      ],
+      "blurb": "Join the Google Developer Group Kastamonu University for \"Ortak Zekâ: Kampüslerden Geleceğe\" on December 3rd at 8 PM via Google Meet. This orientation is a chance for students from different campuses to share ideas, meet new people, and collaborate. If you're interested in being part of an innovative team, don't miss out!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-kastamonu-university-kastamonu-turkiye-presents-ortak-zeka-kampuslerden-gelecege-oryantasyonu/",
+      "new": true,
+      "people": []
+    },
+    {
       "id": 135991,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -865,6 +553,28 @@
       "blurb": "Join GDG Munich Gophers for our December relaunch! Discover how to build type-safe, stateless Model Context Protocol (MCP) servers in Go - featuring a live demo of a GDG CFP & Meetup Assistant.",
       "url": "https://gdg.community.dev/events/details/google-gdg-munich-gophers-presents-building-ai-native-backends-in-go-spec-compliant-mcp-servers-with-mcp-go/",
       "new": false,
+      "people": []
+    },
+    {
+      "id": 137399,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "التسويق: من جذب الانتباه إلى الإيرادات (Growth & Marketing)",
+      "chapter": "GDG Basra",
+      "chapter_url": "https://gdg.community.dev/gdg-basra/",
+      "where": "Basrah, Basra, IQ",
+      "country": "IQ",
+      "start_local": "2026-12-03T12:00:46-05:00",
+      "end_local": "2026-12-03T14:00:46-05:00",
+      "when": "Thu Dec 03, 2026 at 12:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "DevFest",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "GDG Basra and WTM Basra, in partnership with AXONIX, are hosting an online interactive workshop on modern marketing funnels. Participants will learn to captivate audiences, craft impactful content, create customer journeys, and improve sales conversion rates. Perfect for entrepreneurs, marketers, content creators, and social media managers. Join on December 3 for practical insights and tools.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-basra-presents-ltswyq-mn-jdhb-lntbh-l-lyrdt-growth-amp-marketing/",
+      "new": true,
       "people": []
     },
     {
@@ -904,7 +614,7 @@
       "tags": [],
       "blurb": "Join an online workshop to create an ATS-friendly CV that stands out. Learn tips to improve your resume for Applicant Tracking Systems and boost your job application skills. Perfect for job seekers aiming to enhance their chances of landing the ideal position. Reserve your spot today!",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-canadian-international-college-cairo-egypt-presents-cv-building-workshop-optimize-for-ats/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -933,6 +643,25 @@
       "people": []
     },
     {
+      "id": 137375,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Cybersecurity & Linux Fundamentals Kickoff",
+      "chapter": "GDG on Campus Universiapolis - Agadir, Morocco",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-universiapolis-agadir-morocco/",
+      "where": "Agadir, Souss-Massa, MA",
+      "country": "MA",
+      "start_local": "2026-12-03T15:00:14-05:00",
+      "end_local": "2026-12-03T16:30:14-05:00",
+      "when": "Thu Dec 03, 2026 at 3:00 PM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join the 'Cybersecurity & Linux Fundamentals' workshop for beginners to explore digital protection basics and Linux OS. Engage in hands-on activities and connect with fellow tech enthusiasts. Build vital skills and a strong foundation in cybersecurity. Sign up now to secure your spot in this exciting learning journey!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-universiapolis-agadir-morocco-presents-cybersecurity-amp-linux-fundamentals-kickoff/",
+      "new": true,
+      "people": []
+    },
+    {
       "id": 134517,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -955,6 +684,32 @@
       "blurb": "Grab your favorite beverage and join Google Developer Group Miami for a relaxed virtual happy hour! \n\n📅 When: Thursday December 3, 2026 🕠 Time: 5:30–6:30 p.m. Eastern",
       "url": "https://gdg.community.dev/events/details/google-gdg-miami-presents-gdg-miami-virtual-happy-hour/",
       "new": false,
+      "people": []
+    },
+    {
+      "id": 137370,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Road to DevFest Session N°2",
+      "chapter": "GDG Potosí",
+      "chapter_url": "https://gdg.community.dev/gdg-potosi/",
+      "where": "Universidad Autónoma Tomás Frías Central, Villa Imperial de Potosí, Potosi Department, BO",
+      "country": "BO",
+      "start_local": "2026-12-03T18:00:00-05:00",
+      "end_local": "2026-12-03T19:00:00-05:00",
+      "when": "Thu Dec 03, 2026 at 6:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI",
+        "AI - Gemini",
+        "Conference",
+        "DevFest",
+        "Google Cloud",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "Join the second session of Road to DevFest, an exciting event for tech enthusiasts preparing for DevFest. Ideal for developers and tech professionals eager to expand their skills and network with peers.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-potosi-presents-road-to-devfest-session-ndeg2/",
+      "new": true,
       "people": []
     },
     {
@@ -1020,6 +775,39 @@
       "url": "https://gdg.community.dev/events/details/google-gdg-lindon-presents-utah-flutter-meetup-2026-12-03/",
       "new": false,
       "people": []
+    },
+    {
+      "id": 136094,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Google Sign-In Everywhere: OAuth Across Web, iOS, and Android in One App",
+      "chapter": "GDG Fremont",
+      "chapter_url": "https://gdg.community.dev/gdg-fremont/",
+      "where": "Fremont, CA, US",
+      "country": "US",
+      "start_local": "2026-12-03T21:00:00-05:00",
+      "end_local": "2026-12-03T22:00:00-05:00",
+      "when": "Thu Dec 03, 2026 at 9:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "Android",
+        "Web",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "A hands-on walkthrough of adding Google Sign-In to a single app that ships on web, iOS, and Android, including separate client IDs per platform and upgrading a guest session to a Google account without losing the user's progress.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-fremont-presents-google-sign-in-everywhere-oauth-across-web-ios-and-android-in-one-app/",
+      "new": false,
+      "people": [
+        {
+          "name": "Animesh (Ani) Alang",
+          "role": "speaker",
+          "title": "",
+          "company": "",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Animesh%20%28Ani%29%20Alang",
+          "linkedin_exact": false,
+          "twitter": ""
+        }
+      ]
     },
     {
       "id": 120259,
@@ -1103,6 +891,25 @@
       ]
     },
     {
+      "id": 137382,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "ARP Part 2: Intro to Linux Socket Programming in Python",
+      "chapter": "GDG on Campus Jomo Kenyatta University of Agriculture and Technology - Juja, Kenya",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya/",
+      "where": "Juja, Kiambu County, KE",
+      "country": "KE",
+      "start_local": "2026-12-04T09:30:41-05:00",
+      "end_local": "2026-12-04T12:00:41-05:00",
+      "when": "Fri Dec 04, 2026 at 9:30 AM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Explore the essentials of Linux Socket Programming in Python at this immersive session. Gain a deeper understanding of networking through hands-on interaction with raw sockets. Starting with a simple TCP socket, participants will expand their skills. Ideal for those with basic Python knowledge and a grasp of networking concepts. Don't miss this opportunity to enhance your programming skills.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-arp-part-2-intro-to-linux-socket-programming-in-python/",
+      "new": true,
+      "people": []
+    },
+    {
       "id": 135897,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -1146,6 +953,25 @@
       "people": []
     },
     {
+      "id": 137350,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Exam Prep with NotebookLM: PYQ Pattern Analysis & Question Bank",
+      "chapter": "GDG on Campus Roorkee Institute of Technology - Roorkee, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-roorkee-institute-of-technology-roorkee-india/",
+      "where": "Roorkee, Uttarakhand, IN",
+      "country": "IN",
+      "start_local": "2026-12-04T10:40:26-05:00",
+      "end_local": "2026-12-04T11:40:26-05:00",
+      "when": "Fri Dec 04, 2026 at 10:40 AM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join GDGoC RIT's 60-minute online session on December 4, 2026, at 9:10 PM IST to streamline exam prep using Google NotebookLM. Learn to consolidate lecture notes, syllabi, and past papers into a structured question bank, explore unit weightage, and use audio overviews for revision. Essential for university students aiming for effective exam strategies. Hosted on Google Meet.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-roorkee-institute-of-technology-roorkee-india-presents-exam-prep-with-notebooklm-pyq-pattern-analysis-amp-question-bank/",
+      "new": true,
+      "people": []
+    },
+    {
       "id": 136732,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -1180,7 +1006,7 @@
       "tags": [],
       "blurb": "Explore quantum computing with an engaging session on qubits and the Bloch sphere. Ideal for students and developers, participants will visualize quantum states in 3D and create an interactive quantum visualizer using Google AI Studio Gemini.",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-obafemi-awolowo-university-ife-nigeria-presents-build-a-bloch-sphere-visualizer-using-al-studio/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -1199,27 +1025,6 @@
       "tags": [],
       "blurb": "RakchTech offers a hands-on workshop series for anyone curious about AI, from beginners to aspiring AI engineers. Participants will code in each session, building skills from scratch to completion of their own AI project. By the end, attendees will have a project for their portfolio. Held on Discord starting December 4, all that's needed is a laptop and curiosity.",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-applied-science-and-technology-sousse-tunisia-presents-production-genai-ship-secure-amp-demo-your-project/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 136524,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "WorkShop Online - Ferramenta gratuitas do Gemini",
-      "chapter": "GDG Blumenau",
-      "chapter_url": "https://gdg.community.dev/gdg-blumenau/",
-      "where": "Blumenau, SC, BR",
-      "country": "BR",
-      "start_local": "2026-12-04T18:00:00-05:00",
-      "end_local": "2026-12-04T19:00:00-05:00",
-      "when": "Fri Dec 04, 2026 at 6:00 PM ET",
-      "registration": "Free registration with Bevy Virtual Conference",
-      "tags": [
-        "Workshop / hands-on session"
-      ],
-      "blurb": "Join the GDG Blumenau online workshop to explore Google's AI ecosystem with Gemini tools at no cost. Learn to prototype with Google Stitch, integrate AI using Gemini Antigravity, and master prompt engineering for precise responses. Ideal for students, developers, and tech enthusiasts eager to apply practical AI skills in their projects.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-blumenau-presents-workshop-online-ferramenta-gratuitas-do-gemini/",
       "new": false,
       "people": []
     },
@@ -1516,6 +1321,67 @@
       ]
     },
     {
+      "id": 135606,
+      "kind": "online",
+      "audience_type": "HYBRID",
+      "title": "In person DevFest Winnipeg 2026 | Learn, Build & Connect",
+      "chapter": "GDG Winnipeg",
+      "chapter_url": "https://gdg.community.dev/gdg-winnipeg/",
+      "where": "RRC Polytech - Manitou a bi Bii daziigae (Roundhouse Auditorium), Winnipeg, MB, CA",
+      "country": "CA",
+      "start_local": "2026-12-05T10:00:00-05:00",
+      "end_local": "2026-12-05T15:00:00-05:00",
+      "when": "Sat Dec 05, 2026 at 10:00 AM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI",
+        "Conference",
+        "DevFest",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "DevFest Winnipeg 2026 is the must-attend event for developers, students, tech enthusiasts, and industry professionals. Experience cutting-edge technologies and gain insights through engaging talks and sessions. Whether you're seasoned or new to tech, this event offers valuable opportunities to explore and innovate. Don't miss your chance to be part of the future of innovation.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-winnipeg-presents-in-person-devfest-winnipeg-2026-learn-build-amp-connect/",
+      "new": true,
+      "people": [
+        {
+          "name": "Jason Mayes",
+          "role": "speaker",
+          "title": "Web AI Lead",
+          "company": "Google",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Jason%20Mayes%20Google",
+          "linkedin_exact": false,
+          "twitter": ""
+        },
+        {
+          "name": "Arunesh Choudhary",
+          "role": "speaker",
+          "title": "Conversational AI Engineer",
+          "company": "Dialabot.ai",
+          "linkedin": "https://www.linkedin.com/in/aruneshchoudhary",
+          "linkedin_exact": true,
+          "twitter": ""
+        },
+        {
+          "name": "Fabio Hofnik",
+          "role": "speaker",
+          "title": "Creative Technology - Founder",
+          "company": "HYPER",
+          "linkedin": "https://www.linkedin.com/in/fabiohofnik/",
+          "linkedin_exact": true,
+          "twitter": ""
+        },
+        {
+          "name": "Bunmi Okuboyejo",
+          "role": "speaker",
+          "title": "Co - Founder",
+          "company": "SheLeads Manitoba",
+          "linkedin": "https://www.linkedin.com/in/bunmi-okuboyejo-mit-pmp®-itil-csm-lssyb-ccmp-11782b35/",
+          "linkedin_exact": true,
+          "twitter": ""
+        }
+      ]
+    },
+    {
       "id": 136694,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -1624,6 +1490,52 @@
       "people": []
     },
     {
+      "id": 137372,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Get Google Certified (ACE): Week 4 - Storage and data",
+      "chapter": "GDG on Campus Nnamdi Azikiwe University - Awka, Nigeria",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-nnamdi-azikiwe-university-awka-nigeria/",
+      "where": "Awka, Anambra, NG",
+      "country": "NG",
+      "start_local": "2026-12-05T14:00:00-05:00",
+      "end_local": "2026-12-05T15:30:00-05:00",
+      "when": "Sat Dec 05, 2026 at 2:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "Get Certified",
+        "Google Cloud",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "Week 4 - Storage and data",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-nnamdi-azikiwe-university-awka-nigeria-presents-get-google-certified-ace-week-4-storage-and-data/",
+      "new": true,
+      "people": []
+    },
+    {
+      "id": 137374,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Launch Your Web-Based Video Game with AI",
+      "chapter": "GDG on Campus Abubakar Tafawa Balewa University - Bauchi, Nigeria",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-abubakar-tafawa-balewa-university-bauchi-nigeria/",
+      "where": "Bauchi, Bauchi, NG",
+      "country": "NG",
+      "start_local": "2026-12-05T14:00:00-05:00",
+      "end_local": "2026-12-05T15:00:00-05:00",
+      "when": "Sat Dec 05, 2026 at 2:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI",
+        "AI - AI Studio",
+        "Web"
+      ],
+      "blurb": "Learn how to build a web-based video using AI tools in a hands-on workshop designed for all skill levels.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-abubakar-tafawa-balewa-university-bauchi-nigeria-presents-launch-your-web-based-video-game-with-ai/",
+      "new": true,
+      "people": []
+    },
+    {
       "id": 136919,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -1655,6 +1567,30 @@
           "twitter": ""
         }
       ]
+    },
+    {
+      "id": 137364,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Build with Google AI studio",
+      "chapter": "GDG on Campus Bengal College of Engineering and Technology - Durgapur, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-bengal-college-of-engineering-and-technology-durgapur-india/",
+      "where": "Durgapur, West Bengal, IN",
+      "country": "IN",
+      "start_local": "2026-12-06T08:30:00-05:00",
+      "end_local": "2026-12-13T13:00:00-05:00",
+      "when": "Sun Dec 06, 2026 at 8:30 AM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI - AI Studio",
+        "Build with AI",
+        "Hackathon",
+        "UX / UI Design"
+      ],
+      "blurb": "Build with Google AI Studio is for 1st and 2nd year students to learn AI-assisted web app development. Hosted by GDG On Campus BCET, the event includes an intro to Google Stitch and AI Studio, followed by a competition. Participants gain hands-on experience and can win prizes. Register by December 13, attend online on December 6.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-bengal-college-of-engineering-and-technology-durgapur-india-presents-build-with-google-ai-studio/",
+      "new": true,
+      "people": []
     },
     {
       "id": 137134,
@@ -1897,7 +1833,7 @@
       ],
       "blurb": "Join an exciting codelab session to create your own portfolio website using AI Studio and Cloud Run. Perfect for beginners, aspiring developers, or the tech-curious, this event offers a dive into AI-driven web development. Connect with peers and accelerate your tech journey. Reserve your spot now.",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-michael-okpara-university-of-agriculture-umudike-nigeria-presents-builders-jam-launch-your-portfolio-website-with-ai/",
-      "new": true,
+      "new": false,
       "people": [
         {
           "name": "Victor Onile-ere",
@@ -2032,6 +1968,29 @@
       "blurb": "Join an interactive Q&A session with Google Developer Experts to get your Angular questions answered. This event offers a unique chance to learn from top professionals and find solutions to your development challenges. Engage with experts, discuss the current and future status of Angular, and enhance your skills. Register today to be part of this informative conversation.",
       "url": "https://gdg.community.dev/events/details/google-gdg-salt-lake-city-presents-interactive-angular-group-discussion-and-qampa-session-with-gdes-virtual-event/",
       "new": false,
+      "people": []
+    },
+    {
+      "id": 137366,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "İnsan Davranışlarını Hacklemek- Ceren Omrak",
+      "chapter": "GDG on Campus Zonguldak Bülent Ecevit University - Zonguldak, Türkiye",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-zonguldak-bulent-ecevit-university-zonguldak-turkiye/",
+      "where": "Zonguldak, Zonguldak, TR",
+      "country": "TR",
+      "start_local": "2026-12-09T11:00:00-05:00",
+      "end_local": "2026-12-09T13:00:00-05:00",
+      "when": "Wed Dec 09, 2026 at 11:00 AM ET",
+      "registration": "Free registration",
+      "tags": [
+        "Career Development",
+        "Tech Talk / Meetup",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "Join \"Hacking Human Behavior\" with Şahinde Ceren Omrak for an insightful session exploring psychological triggers, behavior patterns, and their intersection with technology. Organized by GDG on Campus Zonguldak Bülent Ecevit University, this online event takes place on December 9 at 19:00 via Google Meet. Perfect for those intrigued by the human mind and tech dynamics.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zonguldak-bulent-ecevit-university-zonguldak-turkiye-presents-insan-davranislarini-hacklemek-ceren-omrak/",
+      "new": true,
       "people": []
     },
     {
@@ -2181,6 +2140,30 @@
           "twitter": ""
         }
       ]
+    },
+    {
+      "id": 135543,
+      "kind": "online",
+      "audience_type": "HYBRID",
+      "title": "DevFest 2026 at City Tech: Vibe Lounge Challenge",
+      "chapter": "GDG on Campus New York City College of Technology - New York, United States",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-new-york-city-college-of-technology-new-york-united-states/",
+      "where": "285 Jay St, Kings County, NY, US",
+      "country": "US",
+      "start_local": "2026-12-10T12:00:00-05:00",
+      "end_local": "2026-12-10T14:10:00-05:00",
+      "when": "Thu Dec 10, 2026 at 12:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI",
+        "Conference",
+        "DevFest",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "DevFest 2026 at City Tech! Take on the Vibe Lounge Challenge, where you build anything with Gemini in 40 minutes. No experience is needed. Participants get free Google Cloud credits, and there's a Mentor Me Collective info session at 1:15 PM (virtual on Bevy). Thu, Dec 10, 12:00–2:15 PM, Room A-705.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-new-york-city-college-of-technology-new-york-united-states-presents-devfest-2026-at-city-tech-vibe-lounge-challenge/",
+      "new": true,
+      "people": []
     },
     {
       "id": 136729,
@@ -2364,7 +2347,7 @@
       "tags": [],
       "blurb": "Join GDG Hudson Valley and HVTech for a virtual meetup on AI-enhanced search. Hastimal Jangid explores how models like Gemini handle complex queries to deliver precise results, vital for developers and businesses to stay competitive in AI-driven discovery. Perfect for those looking to understand modern AI search mechanics. RSVP to access the meeting link.",
       "url": "https://gdg.community.dev/events/details/google-gdg-hudson-presents-hvtech-virtual-understanding-the-ai-search-journey-with-gemini-amp-google-maps-1/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -2492,6 +2475,29 @@
       "people": []
     },
     {
+      "id": 137106,
+      "kind": "online",
+      "audience_type": "HYBRID",
+      "title": "GDG on Campus LASU Builder Jam",
+      "chapter": "GDG on Campus Lagos State University - Ojo, Nigeria",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-lagos-state-university-ojo-nigeria/",
+      "where": "Alasia, Lagos, NG",
+      "country": "NG",
+      "start_local": "2026-12-11T08:00:00-05:00",
+      "end_local": "2026-12-11T10:00:00-05:00",
+      "when": "Fri Dec 11, 2026 at 8:00 AM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI - AI Studio",
+        "AI - Gemini",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "Join the GDG on Campus LASU Builder Jam on December 11, 2026, to explore Google technologies like AI Studio, Firebase, and Google Cloud. Open to all skill levels, this is your chance to collaborate, innovate, and create. Learn, build, and ship in an engaging environment. Stay tuned for registration details. Ready to make an impact? Join the innovation! #GDGOnCampusLASU #Epe #Ojo #Ikeja",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-lagos-state-university-ojo-nigeria-presents-gdg-on-campus-lasu-builder-jam/",
+      "new": true,
+      "people": []
+    },
+    {
       "id": 135421,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -2510,7 +2516,7 @@
       ],
       "blurb": "Discover the power of cloud computing in this session. Learn about IaaS, PaaS, and SaaS, and explore Google Cloud Platform's services like Compute Engine. Get hands-on with a live demo, deploying your first VM and web page. Ideal for anyone looking to unlock new career paths in technology. RSVP for a journey into the future of tech.",
       "url": "https://gdg.community.dev/events/details/google-gdg-khartoum-presents-cloud-foundations-amp-practical-deployment-on-google-cloud/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -2764,7 +2770,7 @@
       ],
       "blurb": "Establishing the Cloud as the foundational infrastructure that hosts DevOps pipelines, Data Warehouses, and AI Agents in the upcoming weeks.",
       "url": "https://gdg.community.dev/events/details/google-gdg-khartoum-presents-cloud-horizons-advanced-trends-career-roadmap-amp-professional-certifications/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -2941,7 +2947,7 @@
       ],
       "blurb": "GDG Ajax hosts a virtual workshop with Dr. Naila Aaijaz on leveraging agentic AI for project decision-making and risk management. Participants learn through AI prototypes like CrisisShieldAI and IPOPulse-AI, build a project-risk agent with Google Gemini, and gain insights into planning under uncertainty and assessing financial risks. Ideal for project managers and AI enthusiasts.",
       "url": "https://gdg.community.dev/events/details/google-gdg-ajax-presents-from-data-to-decisions-with-agentic-ai-a-hands-on-workshop-for-project-leaders/",
-      "new": true,
+      "new": false,
       "people": [
         {
           "name": "Dr. Naila Aaijaz",
@@ -2982,7 +2988,7 @@
       ],
       "blurb": "Discover the transformative impact of AI on coding at this engaging event. Explore groundbreaking tools and participate in an interactive Q&A session. Connect with fellow tech enthusiasts and be part of the future of technology. Secure your spot today!",
       "url": "https://gdg.community.dev/events/details/google-gdg-salt-lake-city-presents-exploring-ai-the-future-of-coding-workshop-and-group-discussion-virtual-event-gemini-credits-will-be-provided/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -3005,7 +3011,7 @@
       ],
       "blurb": "Join the Festive Google Codelab & Holiday Celebration for a virtual workshop where developers of all levels can learn, build, and explore new technologies. Enjoy hands-on exercises, festive games, and community networking from home. Bring your holiday cheer, curiosity, and favorite cozy beverage for a celebratory end to the year. Perfect for seasoned pros and newcomers alike.",
       "url": "https://gdg.community.dev/events/details/google-gdg-ottawa-presents-learn-build-amp-jingle/",
-      "new": true,
+      "new": false,
       "people": [
         {
           "name": "Stacy Véronneau",
@@ -3026,6 +3032,70 @@
           "twitter": ""
         }
       ]
+    },
+    {
+      "id": 136717,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Harness²: Recursive Agent Harnessing for an Open World",
+      "chapter": "GDG AI for Science - Australia",
+      "chapter_url": "https://gdg.community.dev/gdg-ai-for-science-australia/",
+      "where": "Sydney, NSW, AU",
+      "country": "AU",
+      "start_local": "2026-12-16T18:00:00-05:00",
+      "end_local": "2026-12-16T19:00:00-05:00",
+      "when": "Wed Dec 16, 2026 at 6:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI"
+      ],
+      "blurb": "Learn the framework that helps AI agents automatically improve their own \"harness\" - the prompts, tools, memory, skills, scripts, and rules that govern how it operates....",
+      "url": "https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-harness2-recursive-agent-harnessing-for-an-open-world/",
+      "new": true,
+      "people": [
+        {
+          "name": "Zoey CuiZhu",
+          "role": "speaker",
+          "title": "Research Engineer",
+          "company": "Google",
+          "linkedin": "https://www.linkedin.com/in/zoey-cuizhu/",
+          "linkedin_exact": true,
+          "twitter": ""
+        },
+        {
+          "name": "Ruiyao Xu",
+          "role": "speaker",
+          "title": "PhD candidate",
+          "company": "Northwestern University",
+          "linkedin": "https://www.linkedin.com/in/ruiyao-xu-124b451b1/",
+          "linkedin_exact": true,
+          "twitter": ""
+        }
+      ]
+    },
+    {
+      "id": 129287,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "GDG Nashville's Monthly Virtual Meet-Up",
+      "chapter": "GDG Nashville",
+      "chapter_url": "https://gdg.community.dev/gdg-nashville/",
+      "where": "Nashville, TN, US",
+      "country": "US",
+      "start_local": "2026-12-16T18:30:00-05:00",
+      "end_local": "2026-12-16T19:30:00-05:00",
+      "when": "Wed Dec 16, 2026 at 6:30 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "Career Development",
+        "Community Building",
+        "Tech Talk / Meetup",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "Join the inaugural Monthly Virtual Meet-Up for Nashville tech enthusiasts to connect, learn about emerging tech, and explore how it can drive social change. Whether you’re a developer, data scientist, student, or tech lover, there’s something for you. Participate in the Member Spotlight or Project Showcase to inspire others. Register now and contribute to a vibrant community.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-nashville-presents-gdg-nashvilles-monthly-virtual-meet-up-1/",
+      "new": true,
+      "people": []
     }
   ],
   "people": [
@@ -3094,7 +3164,7 @@
         {
           "title": "Google Sign-In Everywhere: OAuth Across Web, iOS, and Android in One App",
           "url": "https://gdg.community.dev/events/details/google-gdg-fremont-presents-google-sign-in-everywhere-oauth-across-web-ios-and-android-in-one-app/",
-          "when": "Wed Dec 02, 2026 at 9:00 PM ET"
+          "when": "Thu Dec 03, 2026 at 9:00 PM ET"
         }
       ]
     },
@@ -3140,25 +3210,14 @@
       "twitter": "",
       "events": [
         {
+          "title": "In person DevFest Winnipeg 2026 | Learn, Build & Connect",
+          "url": "https://gdg.community.dev/events/details/google-gdg-winnipeg-presents-in-person-devfest-winnipeg-2026-learn-build-amp-connect/",
+          "when": "Sat Dec 05, 2026 at 10:00 AM ET"
+        },
+        {
           "title": "🎄 Learn, Build & Jingle ✨",
           "url": "https://gdg.community.dev/events/details/google-gdg-ottawa-presents-learn-build-amp-jingle/",
           "when": "Tue Dec 15, 2026 at 5:00 PM ET"
-        }
-      ]
-    },
-    {
-      "name": "Bashir Abdullahi",
-      "role": "speaker",
-      "title": "Cybersecurity Intern.",
-      "company": "NETWORKWALKS",
-      "linkedin": "https://www.linkedin.com/in/bashir-abdullahi-15132b387/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BakMG8gqMQmW48EiMcIuGEw%3D%3D",
-      "linkedin_exact": true,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Cybersecurity Bootcamp: Master Linux & Penetration Testing.",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-cybersecurity-bootcamp-master-linux-amp-penetration-testing/",
-          "when": "Wed Dec 02, 2026 at 12:00 PM ET"
         }
       ]
     },
@@ -3191,6 +3250,22 @@
           "title": "From Fitness Data to Useful Insight: Building an On-Device AI Coach with Gemini",
           "url": "https://gdg.community.dev/events/details/google-gdg-fremont-presents-from-fitness-data-to-useful-insight-building-an-on-device-ai-coach-with-gemini/",
           "when": "Thu Dec 10, 2026 at 9:00 PM ET"
+        }
+      ]
+    },
+    {
+      "name": "Bunmi Okuboyejo",
+      "role": "speaker",
+      "title": "Co - Founder",
+      "company": "SheLeads Manitoba",
+      "linkedin": "https://www.linkedin.com/in/bunmi-okuboyejo-mit-pmp®-itil-csm-lssyb-ccmp-11782b35/",
+      "linkedin_exact": true,
+      "twitter": "",
+      "events": [
+        {
+          "title": "In person DevFest Winnipeg 2026 | Learn, Build & Connect",
+          "url": "https://gdg.community.dev/events/details/google-gdg-winnipeg-presents-in-person-devfest-winnipeg-2026-learn-build-amp-connect/",
+          "when": "Sat Dec 05, 2026 at 10:00 AM ET"
         }
       ]
     },
@@ -3286,6 +3361,22 @@
         {
           "title": "DevFest Ottawa 2026: Build, Secure & Scale in the Agentic Era",
           "url": "https://gdg.community.dev/events/details/google-gdg-ottawa-presents-devfest-ottawa-2026-build-secure-amp-scale-in-the-agentic-era/",
+          "when": "Sat Dec 05, 2026 at 10:00 AM ET"
+        }
+      ]
+    },
+    {
+      "name": "Fabio Hofnik",
+      "role": "speaker",
+      "title": "Creative Technology - Founder",
+      "company": "HYPER",
+      "linkedin": "https://www.linkedin.com/in/fabiohofnik/",
+      "linkedin_exact": true,
+      "twitter": "",
+      "events": [
+        {
+          "title": "In person DevFest Winnipeg 2026 | Learn, Build & Connect",
+          "url": "https://gdg.community.dev/events/details/google-gdg-winnipeg-presents-in-person-devfest-winnipeg-2026-learn-build-amp-connect/",
           "when": "Sat Dec 05, 2026 at 10:00 AM ET"
         }
       ]
@@ -3387,38 +3478,6 @@
       ]
     },
     {
-      "name": "Hazel Kaushik",
-      "role": "speaker",
-      "title": "President & GDG on Campus Lead",
-      "company": "",
-      "linkedin": "https://www.linkedin.com/in/hazel-k/",
-      "linkedin_exact": true,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Devfest on Campus: GDG UW & GDG Seattle",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-washington-seattle-united-states-presents-devfest-on-campus-gdg-uw-amp-gdg-seattle/",
-          "when": "Tue Dec 01, 2026 at 8:00 PM ET"
-        }
-      ]
-    },
-    {
-      "name": "Ibrahim Sora",
-      "role": "host",
-      "title": "Cybersecurity Lead.",
-      "company": "GDG On Campus CUK Chapter.",
-      "linkedin": "https://www.linkedin.com/in/ibrahim-sora-665406387/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B5LZPNvJhS3y4GR%2F6okysQA%3D%3D",
-      "linkedin_exact": true,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Cybersecurity Bootcamp: Master Linux & Penetration Testing.",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-cybersecurity-bootcamp-master-linux-amp-penetration-testing/",
-          "when": "Wed Dec 02, 2026 at 12:00 PM ET"
-        }
-      ]
-    },
-    {
       "name": "James Anderson",
       "role": "speaker",
       "title": "Founder",
@@ -3436,6 +3495,22 @@
           "title": "DevFest Southlake: Hands-On with Gemini 3 (Tuesday Evening)",
           "url": "https://gdg.community.dev/events/details/google-gdg-cloud-southlake-presents-devfest-southlake-hands-on-with-gemini-3-tuesday-evening/",
           "when": "Tue Dec 08, 2026 at 7:00 PM ET"
+        }
+      ]
+    },
+    {
+      "name": "Jason Mayes",
+      "role": "speaker",
+      "title": "Web AI Lead",
+      "company": "Google",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Jason%20Mayes%20Google",
+      "linkedin_exact": false,
+      "twitter": "",
+      "events": [
+        {
+          "title": "In person DevFest Winnipeg 2026 | Learn, Build & Connect",
+          "url": "https://gdg.community.dev/events/details/google-gdg-winnipeg-presents-in-person-devfest-winnipeg-2026-learn-build-amp-connect/",
+          "when": "Sat Dec 05, 2026 at 10:00 AM ET"
         }
       ]
     },
@@ -3552,22 +3627,6 @@
       ]
     },
     {
-      "name": "Margaret Maynard-Reid",
-      "role": "speaker",
-      "title": "Designer & Engineer",
-      "company": "Google Developer Expert",
-      "linkedin": "https://www.linkedin.com/in/margaretmz",
-      "linkedin_exact": true,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Devfest on Campus: GDG UW & GDG Seattle",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-washington-seattle-united-states-presents-devfest-on-campus-gdg-uw-amp-gdg-seattle/",
-          "when": "Tue Dec 01, 2026 at 8:00 PM ET"
-        }
-      ]
-    },
-    {
       "name": "Mohammed Faisal",
       "role": "speaker",
       "title": "",
@@ -3676,22 +3735,6 @@
           "title": "DevFest 2026: Nova Scotia Edition",
           "url": "https://gdg.community.dev/events/details/google-gdg-halifax-presents-devfest-2026-nova-scotia-edition/",
           "when": "Sat Dec 05, 2026 at 9:00 AM ET"
-        }
-      ]
-    },
-    {
-      "name": "Oscar Garcia",
-      "role": "speaker",
-      "title": "VP of product development",
-      "company": "ozkary.com",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Oscar%20Garcia%20ozkary.com",
-      "linkedin_exact": false,
-      "twitter": "ozkary",
-      "events": [
-        {
-          "title": "Grounding and Extending Agent Memory with RAG",
-          "url": "https://gdg.community.dev/events/details/google-gdg-broward-county-fl-presents-grounding-and-extending-agent-memory-with-rag/",
-          "when": "Wed Dec 02, 2026 at 12:00 PM ET"
         }
       ]
     },
@@ -3830,6 +3873,22 @@
           "title": "Use Agent Swarms for your most Ambitious projects: Replit Missions",
           "url": "https://gdg.community.dev/events/details/google-gdg-ann-arbor-presents-use-agent-swarms-for-your-most-ambitious-projects-replit-missions/",
           "when": "Thu Dec 03, 2026 at 6:00 PM ET"
+        }
+      ]
+    },
+    {
+      "name": "Ruiyao Xu",
+      "role": "speaker",
+      "title": "PhD candidate",
+      "company": "Northwestern University",
+      "linkedin": "https://www.linkedin.com/in/ruiyao-xu-124b451b1/",
+      "linkedin_exact": true,
+      "twitter": "",
+      "events": [
+        {
+          "title": "Harness²: Recursive Agent Harnessing for an Open World",
+          "url": "https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-harness2-recursive-agent-harnessing-for-an-open-world/",
+          "when": "Wed Dec 16, 2026 at 6:00 PM ET"
         }
       ]
     },
@@ -4059,6 +4118,22 @@
           "title": "DevFest Southlake: Hands-On with Gemini 3 (Tuesday Evening)",
           "url": "https://gdg.community.dev/events/details/google-gdg-cloud-southlake-presents-devfest-southlake-hands-on-with-gemini-3-tuesday-evening/",
           "when": "Tue Dec 08, 2026 at 7:00 PM ET"
+        }
+      ]
+    },
+    {
+      "name": "Zoey CuiZhu",
+      "role": "speaker",
+      "title": "Research Engineer",
+      "company": "Google",
+      "linkedin": "https://www.linkedin.com/in/zoey-cuizhu/",
+      "linkedin_exact": true,
+      "twitter": "",
+      "events": [
+        {
+          "title": "Harness²: Recursive Agent Harnessing for an Open World",
+          "url": "https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-harness2-recursive-agent-harnessing-for-an-open-world/",
+          "when": "Wed Dec 16, 2026 at 6:00 PM ET"
         }
       ]
     }
