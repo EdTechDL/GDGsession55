@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T10:58:27.492655-05:00",
+  "generated": "2026-12-10T14:07:34.343064-05:00",
   "window_start": "2026-12-10",
   "window_end": "2026-12-24",
   "in_person": [
@@ -306,28 +306,6 @@
       "people": []
     },
     {
-      "id": 137845,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Skill Boost Jam: Virtual Masterclass 01- Build Your First React Website",
-      "chapter": "GDG on Campus Chandigarh University - Chandigarh, India",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-chandigarh-university-chandigarh-india/",
-      "where": "Chandigarh, Punjab, IN",
-      "country": "IN",
-      "start_local": "2026-12-10T10:39:45-05:00",
-      "end_local": "2026-12-10T11:39:45-05:00",
-      "when": "Thu Dec 10, 2026 at 10:39 AM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Web",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "Join Skill Boost Jams 2026 to build your first React website. Perfect for beginners and those sharpening front-end skills, this masterclass covers React essentials. Connect with tech enthusiasts and enhance your technical prowess. Register now to start your journey towards becoming a React pro!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-chandigarh-university-chandigarh-india-presents-skill-boost-jam-virtual-masterclass-01-build-your-first-react-website/",
-      "new": true,
-      "people": []
-    },
-    {
       "id": 137699,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -378,6 +356,15 @@
           "company": "Mentor Me Collective",
           "linkedin": "https://www.linkedin.com/search/results/people/?keywords=LaQuion%20Nash-Samuel%20Mentor%20Me%20Collective",
           "linkedin_exact": false,
+          "twitter": ""
+        },
+        {
+          "name": "Ousmane Diallo",
+          "role": "host",
+          "title": "Student",
+          "company": "City Tech",
+          "linkedin": "https://www.linkedin.com/in/ousmane-diallo-005ab7246/",
+          "linkedin_exact": true,
           "twitter": ""
         }
       ]
@@ -430,7 +417,7 @@
       ],
       "blurb": "Discover the essentials of Linear Regression at this introductory event, a key concept in AI and Machine Learning. Engage in hands-on activities led by industry experts, network with peers, and lay the foundation for your AI journey. A perfect opportunity for enthusiasts eager to delve into machine learning. Join the growing community at MUST and sign up today!",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-misr-university-for-science-technology-6th-of-october-egypt-presents-exploring-linear-regression-the-cornerstone-of-ai-amp-ml/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -921,7 +908,7 @@
       "tags": [],
       "blurb": "This session continues the exploration of Linux sockets in Python, focusing on serialization and deserialization. Participants will learn to transmit code constructs over the network, building skills essential for future sessions on crafting the ARP protocol from scratch. Ideal for those seeking hands-on experience in network programming.",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-arp-part-22-more-socket-programming-in-python/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -1720,7 +1707,7 @@
       "tags": [],
       "blurb": "Join the Google Developer Community, Queens, NY, for \"AI. ON. EDGE.\" Explore AI's real-world shift with insights from DevFest on open models using Google Cloud and NVIDIA. Participate in a hands-on codelab led by William McLean on building multi-agent systems. Registration required to receive the Zoom link. Ideal for AI enthusiasts and developers.",
       "url": "https://gdg.community.dev/events/details/google-gdg-queens-presents-virtual-talks-from-gpus-to-agents-building-on-google-cloud-and-nvidia/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -1741,7 +1728,7 @@
       ],
       "blurb": "Join this beginner-friendly workshop to master Git and GitHub from scratch. Learn version control, essential commands, and collaborate on projects with ease. Perfect for novices with basic computer skills; bring a laptop and dive into managing repositories and tracking changes effortlessly.",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-git-amp-github-1/",
-      "new": true,
+      "new": false,
       "people": [
         {
           "name": "Yousef Shwawra",
@@ -2488,6 +2475,47 @@
       ]
     },
     {
+      "id": 137853,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Taller DAD",
+      "chapter": "GDG on Campus UCAM - Murcia, Spain",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-ucam-murcia-spain/",
+      "where": "UCAM Catholic University of Murcia, Murcia, ES",
+      "country": "ES",
+      "start_local": "2026-12-17T13:30:00-05:00",
+      "end_local": "2026-12-17T15:30:00-05:00",
+      "when": "Thu Dec 17, 2026 at 1:30 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "Accessibility",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "Prepárate para enfrentar el 2º Parcial de Aplicaciones Distribuidas con este taller interactivo y online el 17 de diciembre. Domina el temario, resuelve errores prácticos, y repasa el 1º Parcial para quienes necesiten reforzar conceptos. Únete a esta sesión para navegar el examen sin naufragar.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-dad/",
+      "new": true,
+      "people": [
+        {
+          "name": "Irene Yago",
+          "role": "speaker",
+          "title": "",
+          "company": "GDG UCAM",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Irene%20Yago%20GDG%20UCAM",
+          "linkedin_exact": false,
+          "twitter": ""
+        },
+        {
+          "name": "Enrique Braquehais De Lara",
+          "role": "speaker",
+          "title": "Co-Lider",
+          "company": "GDGoC UCAM",
+          "linkedin": "https://www.linkedin.com/in/Enrique Braquehais De Lara",
+          "linkedin_exact": true,
+          "twitter": "Enrique_BDL"
+        }
+      ]
+    },
+    {
       "id": 136807,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -2536,6 +2564,41 @@
       "url": "https://gdg.community.dev/events/details/google-gdg-halifax-presents-code-amp-cocoa-2026-tech-retrospective-2026-12-17/",
       "new": false,
       "people": []
+    },
+    {
+      "id": 137864,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Cloud Lab BH #05",
+      "chapter": "GDG Belo Horizonte",
+      "chapter_url": "https://gdg.community.dev/gdg-belo-horizonte/",
+      "where": "Belo Horizonte, Minas Gerais, BR",
+      "country": "BR",
+      "start_local": "2026-12-17T17:00:00-05:00",
+      "end_local": "2026-12-17T20:00:00-05:00",
+      "when": "Thu Dec 17, 2026 at 5:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI - AI Studio",
+        "AI - Gemini",
+        "Build with AI",
+        "Google Cloud",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "Em mais uma edição do Cloud Lab BH, vamos explorar como a inteligência artificial e as ferramentas do Google Cloud podem transformar processos editoriais, automatizando tarefas e apoiando a checagem de fatos em escala.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-05/",
+      "new": true,
+      "people": [
+        {
+          "name": "Fernando Sedrez",
+          "role": "speaker",
+          "title": "Staff AI Platform Engineer",
+          "company": "Globo",
+          "linkedin": "https://www.linkedin.com/in/fmsedrez",
+          "linkedin_exact": true,
+          "twitter": "fmsedrez"
+        }
+      ]
     },
     {
       "id": 137302,
@@ -3416,7 +3479,7 @@
       "tags": [],
       "blurb": "Descubre cómo las TPUs aceleran los modelos de inteligencia artificial en esta charla virtual de DevFest Caracas 2026, liderada por Yaskelly Yedra. Explora ejemplos prácticos y la comparación entre CPU, GPU y TPU. Ideal para estudiantes, docentes y profesionales interesados en la infraestructura de IA. Apto para principiantes en el tema. Lunes 21 de diciembre a las 8:00 p.m. (hora de Caracas).",
       "url": "https://gdg.community.dev/events/details/google-gdg-caracas-presents-devfest-caracas-2026-computacion-acelerada-para-ia-introduccion-a-las-tpus/",
-      "new": true,
+      "new": false,
       "people": []
     }
   ],
@@ -3880,6 +3943,22 @@
       ]
     },
     {
+      "name": "Enrique Braquehais De Lara",
+      "role": "speaker",
+      "title": "Co-Lider",
+      "company": "GDGoC UCAM",
+      "linkedin": "https://www.linkedin.com/in/Enrique Braquehais De Lara",
+      "linkedin_exact": true,
+      "twitter": "Enrique_BDL",
+      "events": [
+        {
+          "title": "Taller DAD",
+          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-dad/",
+          "when": "Thu Dec 17, 2026 at 1:30 PM ET"
+        }
+      ]
+    },
+    {
       "name": "Esa Firman",
       "role": "speaker",
       "title": "Organizer",
@@ -3956,6 +4035,11 @@
           "title": "Workshop: Construindo Inteligência Editorial em Escala no Google Cloud",
           "url": "https://gdg.community.dev/events/details/google-gdg-uberlandia-presents-workshop-construindo-inteligencia-editorial-em-escala-no-google-cloud/",
           "when": "Tue Dec 15, 2026 at 5:00 PM ET"
+        },
+        {
+          "title": "Cloud Lab BH #05",
+          "url": "https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-05/",
+          "when": "Thu Dec 17, 2026 at 5:00 PM ET"
         }
       ]
     },
@@ -4116,6 +4200,22 @@
           "title": "Cloud Foundations & Practical Deployment on Google Cloud",
           "url": "https://gdg.community.dev/events/details/google-gdg-khartoum-presents-cloud-foundations-amp-practical-deployment-on-google-cloud/",
           "when": "Fri Dec 11, 2026 at 12:00 PM ET"
+        }
+      ]
+    },
+    {
+      "name": "Irene Yago",
+      "role": "speaker",
+      "title": "",
+      "company": "GDG UCAM",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Irene%20Yago%20GDG%20UCAM",
+      "linkedin_exact": false,
+      "twitter": "",
+      "events": [
+        {
+          "title": "Taller DAD",
+          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-dad/",
+          "when": "Thu Dec 17, 2026 at 1:30 PM ET"
         }
       ]
     },
@@ -4585,6 +4685,22 @@
           "title": "Devfest Bandung 2026 : Tech Meets Human",
           "url": "https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/",
           "when": "Fri Dec 18, 2026 at 7:30 PM ET"
+        }
+      ]
+    },
+    {
+      "name": "Ousmane Diallo",
+      "role": "host",
+      "title": "Student",
+      "company": "City Tech",
+      "linkedin": "https://www.linkedin.com/in/ousmane-diallo-005ab7246/",
+      "linkedin_exact": true,
+      "twitter": "",
+      "events": [
+        {
+          "title": "DevFest 2026 at City Tech: Vibe Lounge Challenge",
+          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-new-york-city-college-of-technology-new-york-united-states-presents-devfest-2026-at-city-tech-vibe-lounge-challenge/",
+          "when": "Thu Dec 10, 2026 at 12:00 PM ET"
         }
       ]
     },
