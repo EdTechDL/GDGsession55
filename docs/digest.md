@@ -1,16 +1,13 @@
 # GDG events, Dec 10 to Dec 24
 
-Generated Thu Dec 10, 2026 2:07 PM ET. 3 in person nearby, 105 online, 2 new since the last check.
+Generated Thu Dec 10, 2026 11:02 PM ET. 3 in person nearby, 107 online, 2 new since the last check.
 
 ## New since the last check
 
-- **Thu Dec 17, 2026 at 1:30 PM ET** **NEW**: [Taller DAD](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-dad/)  
-  GDG on Campus UCAM - Murcia, Spain | UCAM Catholic University of Murcia, Murcia, ES | Free registration  
-  speaker: Irene Yago | GDG UCAM ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Irene%20Yago%20GDG%20UCAM))  
-  speaker: Enrique Braquehais De Lara | Co-Lider, GDGoC UCAM ([LinkedIn](https://www.linkedin.com/in/Enrique Braquehais De Lara))
-- **Thu Dec 17, 2026 at 5:00 PM ET** **NEW**: [Cloud Lab BH #05](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-05/)  
-  GDG Belo Horizonte | Belo Horizonte, Minas Gerais, BR | Free registration  
-  speaker: Fernando Sedrez | Staff AI Platform Engineer, Globo ([LinkedIn](https://www.linkedin.com/in/fmsedrez))
+- **Mon Dec 14, 2026 at 2:55 PM ET** **NEW**: [Opensource Bytes: Ignite Your Curiosity](https://gdg.community.dev/events/details/google-gdg-on-campus-government-engineering-college-palakkad-india-presents-opensource-bytes-ignite-your-curiosity-2026-12-15/)  
+  GDG on Campus Government Engineering College - Palakkad, India | Palakkad, Kerala, IN | Free registration
+- **Wed Dec 16, 2026 at 5:00 PM ET** **NEW**: [Workshop IA no Desenvolvimento Profissional](https://gdg.community.dev/events/details/google-gdg-passo-fundo-presents-workshop-ia-no-desenvolvimento-profissional/)  
+  GDG Passo Fundo | Passo Fundo, RS, BR | Free registration
 
 ## In person: Ontario (Windsor to Ottawa) and Michigan
 
@@ -182,6 +179,8 @@ Generated Thu Dec 10, 2026 2:07 PM ET. 3 in person nearby, 105 online, 2 new sin
   speaker: Yousef Shwawra | Software Engineer ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Yousef%20Shwawra))  
   host: Heba al-Sheikh Ali | Co-Lead ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Heba%20al-Sheikh%20Ali%20Co-Lead))  
   host: Jood Al-bustanji | Chapter Lead ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Jood%20Al-bustanji%20Chapter%20Lead))
+- **Mon Dec 14, 2026 at 2:55 PM ET** **NEW**: [Opensource Bytes: Ignite Your Curiosity](https://gdg.community.dev/events/details/google-gdg-on-campus-government-engineering-college-palakkad-india-presents-opensource-bytes-ignite-your-curiosity-2026-12-15/)  
+  GDG on Campus Government Engineering College - Palakkad, India | Palakkad, Kerala, IN | Free registration
 - **Mon Dec 14, 2026 at 6:00 PM ET**: [From Data to Decisions with Agentic AI: A Hands-On Workshop for Project Leaders](https://gdg.community.dev/events/details/google-gdg-ajax-presents-from-data-to-decisions-with-agentic-ai-a-hands-on-workshop-for-project-leaders/)  
   GDG Ajax | Ajax, ON, CA | Free registration with Bevy Virtual Conference  
   speaker: Dr. Naila Aaijaz | Associate Professor, University of Niagara Falls ([LinkedIn](https://www.linkedin.com/in/nailajaz/))  
@@ -231,6 +230,8 @@ Generated Thu Dec 10, 2026 2:07 PM ET. 3 in person nearby, 105 online, 2 new sin
   speaker: Juan Pablo Guerra | NVIDIA ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Juan%20Pablo%20Guerra%20NVIDIA))  
   speaker: Adam Lord | NVIDIA ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Adam%20Lord%20NVIDIA))  
   speaker: Akshay Jadiya | NVIDIA ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Akshay%20Jadiya%20NVIDIA))
+- **Wed Dec 16, 2026 at 5:00 PM ET** **NEW**: [Workshop IA no Desenvolvimento Profissional](https://gdg.community.dev/events/details/google-gdg-passo-fundo-presents-workshop-ia-no-desenvolvimento-profissional/)  
+  GDG Passo Fundo | Passo Fundo, RS, BR | Free registration
 - **Wed Dec 16, 2026 at 6:00 PM ET**: [GDG Miami: DevFest Recap & Community Connect](https://gdg.community.dev/events/details/google-gdg-miami-presents-gdg-miami-devfest-recap-amp-community-connect/)  
   GDG Miami | Miami, FL, US | Free registration
 - **Wed Dec 16, 2026 at 6:00 PM ET**: [Harness²: Recursive Agent Harnessing for an Open World](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-harness2-recursive-agent-harnessing-for-an-open-world/)  
@@ -248,7 +249,7 @@ Generated Thu Dec 10, 2026 2:07 PM ET. 3 in person nearby, 105 online, 2 new sin
 - **Thu Dec 17, 2026 at 12:00 PM ET**: [Beyond Modern Deployment: Introduction to DevOps.](https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-beyond-modern-deployment-introduction-to-devops/)  
   GDG on Campus The Co-operative University of Kenya - Nairobi, Kenya | Nairobi, Nairobi County, KE | Free registration  
   host: Prince Kevin Luiz | Cloud DevOps Lead, GDG On Campus CUK Chapter. ([LinkedIn](https://www.linkedin.com/in/prince-kevin-mwangi-6a94962ba/))
-- **Thu Dec 17, 2026 at 1:30 PM ET** **NEW**: [Taller DAD](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-dad/)  
+- **Thu Dec 17, 2026 at 1:30 PM ET**: [Taller DAD](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-dad/)  
   GDG on Campus UCAM - Murcia, Spain | UCAM Catholic University of Murcia, Murcia, ES | Free registration  
   speaker: Irene Yago | GDG UCAM ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Irene%20Yago%20GDG%20UCAM))  
   speaker: Enrique Braquehais De Lara | Co-Lider, GDGoC UCAM ([LinkedIn](https://www.linkedin.com/in/Enrique Braquehais De Lara))
@@ -256,7 +257,7 @@ Generated Thu Dec 10, 2026 2:07 PM ET. 3 in person nearby, 105 online, 2 new sin
   GDG Victoria | Victoria, BC, CA | Free registration
 - **Thu Dec 17, 2026 at 4:00 PM ET**: [Code & Cocoa: 2026 Tech Retrospective](https://gdg.community.dev/events/details/google-gdg-halifax-presents-code-amp-cocoa-2026-tech-retrospective-2026-12-17/)  
   GDG Halifax | Halifax, NS, CA | Free registration
-- **Thu Dec 17, 2026 at 5:00 PM ET** **NEW**: [Cloud Lab BH #05](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-05/)  
+- **Thu Dec 17, 2026 at 5:00 PM ET**: [Cloud Lab BH #05](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-05/)  
   GDG Belo Horizonte | Belo Horizonte, Minas Gerais, BR | Free registration  
   speaker: Fernando Sedrez | Staff AI Platform Engineer, Globo ([LinkedIn](https://www.linkedin.com/in/fmsedrez))
 - **Thu Dec 17, 2026 at 6:00 PM ET**: [Papo sobre AGNO e o incidente OpenAI x Hugging Face](https://gdg.community.dev/events/details/google-gdg-foz-do-iguacu-presents-papo-sobre-agno-e-o-incidente-openai-x-hugging-face/)  
