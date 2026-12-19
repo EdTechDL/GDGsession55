@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18T11:34:55.644767-05:00",
-  "window_start": "2026-12-18",
-  "window_end": "2027-01-01",
+  "generated": "2026-12-19T10:39:30.602944-05:00",
+  "window_start": "2026-12-19",
+  "window_end": "2027-01-02",
   "in_person": [
     {
       "id": 136626,
@@ -28,263 +28,6 @@
     }
   ],
   "online": [
-    {
-      "id": 135783,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "DevFest Live Indonesia x KodingDeepDive: Arena #2",
-      "chapter": "GDG Live Indonesia",
-      "chapter_url": "https://gdg.community.dev/gdg-live-indonesia/",
-      "where": "Indonesia, ID",
-      "country": "ID",
-      "start_local": "2026-12-17T19:00:00-05:00",
-      "end_local": "2026-12-18T11:59:00-05:00",
-      "when": "Thu Dec 17, 2026 at 7:00 PM ET",
-      "registration": "External registration",
-      "tags": [
-        "AI",
-        "AI - Gemini",
-        "DevFest",
-        "Google Cloud",
-        "Hackathon"
-      ],
-      "blurb": "Explore practical AI agent security beyond system prompts at a hands-on event featuring prep labs and the live Shields Up! Hack Challenge. Ideal for developers and AI enthusiasts, participants can win exclusive swag and Google Cloud Credits. Register now to learn, compete, and enhance your agent security. Share wild security rules and boost team readiness.\n\nJoin Discord: goo.gle/gdevsid",
-      "url": "https://gdg.community.dev/events/details/google-gdg-live-indonesia-presents-devfest-live-indonesia-x-kodingdeepdive-arena-2/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 120266,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "GDG Columbus: Shots On Goal",
-      "chapter": "GDG Columbus",
-      "chapter_url": "https://gdg.community.dev/gdg-columbus/",
-      "where": "Columbus, OH, US",
-      "country": "US",
-      "start_local": "2026-12-18T08:00:00-05:00",
-      "end_local": "2026-12-18T09:00:00-05:00",
-      "when": "Fri Dec 18, 2026 at 8:00 AM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Career Development",
-        "Community Building",
-        "Networking",
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "Connect with Pete and Jim Friday morning to discuss your current projects! Show off your successes! Discuss future plans!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2026-12-18/",
-      "new": false,
-      "people": [
-        {
-          "name": "Pete Gordon",
-          "role": "host",
-          "title": "",
-          "company": "",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Pete%20Gordon",
-          "linkedin_exact": false,
-          "twitter": "petegordon"
-        }
-      ]
-    },
-    {
-      "id": 137484,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "🚀 Build Before 2027: The AI Builder Jam",
-      "chapter": "GDG on Campus University of Rwanda - Kigali, Rwanda",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-university-of-rwanda-kigali-rwanda/",
-      "where": "Kigali, Southern Province, RW",
-      "country": "RW",
-      "start_local": "2026-12-18T09:05:38-05:00",
-      "end_local": "2026-12-18T10:05:38-05:00",
-      "when": "Fri Dec 18, 2026 at 9:05 AM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Join GDGoC on December 18, 2026, for a hands-on Builder Jam, where creativity meets technology. Participants will create an AI-powered To-Do Web App using Google AI Studio, Firebase, and Cloud Run. Ideal for beginners and aspiring developers eager to explore AI development and serverless tech. Gain practical experience, collaborate, and turn ideas into actionable projects before year-end.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-rwanda-kigali-rwanda-presents-build-before-2027-the-ai-builder-jam/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 138275,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Beyond Code Day 5: Cyber Security",
-      "chapter": "GDG on Campus Pakistan Institute of Engineering & Applied Sciences - Islamabad, Pakistan",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-pakistan-institute-of-engineering-applied-sciences-islamabad-pakistan/",
-      "where": "Islamabad, Islamabad, PK",
-      "country": "PK",
-      "start_local": "2026-12-18T10:30:00-05:00",
-      "end_local": "2026-12-18T11:30:00-05:00",
-      "when": "Fri Dec 18, 2026 at 10:30 AM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Career Development",
-        "Community Building"
-      ],
-      "blurb": "Explore cyber security at Beyond Code Day 5, a free online session for students to learn about system defense and career paths. No experience needed. Join on December 18, 2026, from 8:30 to 9:30 PM PKT. Part of a 7-day series by GDG On Campus PIEAS. Register once to attend all sessions.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-pakistan-institute-of-engineering-applied-sciences-islamabad-pakistan-presents-beyond-code-day-5-cyber-security-1/",
-      "new": true,
-      "people": [
-        {
-          "name": "Amna Ali",
-          "role": "speaker",
-          "title": "",
-          "company": "",
-          "linkedin": "https://www.linkedin.com/in/amna-ali-07a391256",
-          "linkedin_exact": true,
-          "twitter": ""
-        }
-      ]
-    },
-    {
-      "id": 135425,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "DevOps Core Principles: CI/CD Pipelines & Infrastructure as Code",
-      "chapter": "GDG Khartoum",
-      "chapter_url": "https://gdg.community.dev/gdg-khartoum/",
-      "where": "Khartoum, Khartoum, SD",
-      "country": "SD",
-      "start_local": "2026-12-18T12:00:00-05:00",
-      "end_local": "2026-12-18T14:00:00-05:00",
-      "when": "Fri Dec 18, 2026 at 12:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Google Cloud"
-      ],
-      "blurb": "Join us for an in-depth session unraveling DevOps, the crucial link between software development and IT operations. Discover its importance in accelerating and securing software delivery, understand the DevOps Engineer's role, and explore key tools like CI/CD and containerization. End with a career roadmap for aspiring DevOps specialists. Ideal for tech professionals and those new to DevOps.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-khartoum-presents-devops-core-principles-cicd-pipelines-amp-infrastructure-as-code/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 138027,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "GDGOC FUTA BUILDER'S JAM CHALLENGE '26",
-      "chapter": "GDG on Campus Federal University of Technology - Akure, Nigeria",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-federal-university-of-technology-akure-nigeria/",
-      "where": "Akure, Ondo State, NG",
-      "country": "NG",
-      "start_local": "2026-12-18T13:30:52-05:00",
-      "end_local": "2026-12-20T16:00:52-05:00",
-      "when": "Fri Dec 18, 2026 at 1:30 PM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Builder's Jam Challenge '26 invites creative minds to a three-day event from December 18-20, 2026, at GDGoC FUTA. Participants will build, experiment, and collaborate to transform ideas into reality. This is a hands-on innovation experience for developers ready to make an impact. Join the challenge and be a part of building something amazing!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-technology-akure-nigeria-presents-gdgoc-futa-builders-jam-challenge-26/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 138120,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Roadmap to Google Certification, Badges & Career Growth",
-      "chapter": "GDG on Campus Takoradi Technical University - Takoradi, Ghana",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-takoradi-technical-university-takoradi-ghana/",
-      "where": "TTU Main Campus, Takoradi, Western Region, GH",
-      "country": "GH",
-      "start_local": "2026-12-18T14:00:00-05:00",
-      "end_local": "2026-12-18T15:30:00-05:00",
-      "when": "Fri Dec 18, 2026 at 2:00 PM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Map out your tech career with GDG on Campus TTU! Explore Google learning tracks, set up learning labs live, and plug into our GDPods.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-takoradi-technical-university-takoradi-ghana-presents-roadmap-to-google-certification-badges-amp-career-growth/",
-      "new": false,
-      "people": [
-        {
-          "name": "Abdul-Rashid Issah",
-          "role": "speaker",
-          "title": "Software Developer",
-          "company": "AmaliTech Ghana",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Abdul-Rashid%20Issah%20AmaliTech%20Ghana",
-          "linkedin_exact": false,
-          "twitter": ""
-        },
-        {
-          "name": "Davis Kofi Abban",
-          "role": "speaker",
-          "title": "IT Consultant/Software Engineer",
-          "company": "",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Davis%20Kofi%20Abban",
-          "linkedin_exact": false,
-          "twitter": ""
-        },
-        {
-          "name": "Bismark Kwabena .",
-          "role": "speaker",
-          "title": "Past Organizer",
-          "company": "GDGoC Takoradi Technical University",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Bismark%20Kwabena%20.%20GDGoC%20Takoradi%20Technical%20University",
-          "linkedin_exact": false,
-          "twitter": ""
-        },
-        {
-          "name": "Nicholas A. E Aboagye",
-          "role": "speaker",
-          "title": "Ex Lead",
-          "company": "GDG TTU",
-          "linkedin": "https://www.linkedin.com/in/nicholas-a-e-aboagye-92b086299/",
-          "linkedin_exact": true,
-          "twitter": ""
-        },
-        {
-          "name": "Henry K. Quarshie",
-          "role": "host",
-          "title": "Lead",
-          "company": "GDG TTU",
-          "linkedin": "https://www.linkedin.com/in/kwasihenri",
-          "linkedin_exact": true,
-          "twitter": ""
-        },
-        {
-          "name": "Vida Wemegah",
-          "role": "host",
-          "title": "Co Lead",
-          "company": "GDGoC TTU",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Vida%20Wemegah%20GDGoC%20TTU",
-          "linkedin_exact": false,
-          "twitter": ""
-        }
-      ]
-    },
-    {
-      "id": 135414,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Deploy ADK Agents with Agent Runtime workshop",
-      "chapter": "GDG Grand Rapids",
-      "chapter_url": "https://gdg.community.dev/gdg-grand-rapids/",
-      "where": "Grand Rapids, MI, US",
-      "country": "US",
-      "start_local": "2026-12-18T17:00:00-05:00",
-      "end_local": "2026-12-18T18:30:00-05:00",
-      "when": "Fri Dec 18, 2026 at 5:00 PM ET",
-      "registration": "Free registration with Bevy Virtual Conference",
-      "tags": [
-        "AI - Gemini Enterprise Agent Platform",
-        "DevFest",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "Join the hands-on lab to learn deploying ADK agents to Agent Runtime, optimizing workflows in a scalable, managed environment. Ideal for developers aiming to streamline agent deployment and craft logic without infrastructure worries. Enhance your skills and network with tech enthusiasts. Sign up now!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-grand-rapids-presents-deploy-adk-agents-with-agent-runtime-workshop/",
-      "new": false,
-      "people": [
-        {
-          "name": "Nandeesh Tankasala",
-          "role": "speaker",
-          "title": "",
-          "company": "GDG-Grand Rapids",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Nandeesh%20Tankasala%20GDG-Grand%20Rapids",
-          "linkedin_exact": false,
-          "twitter": ""
-        }
-      ]
-    },
     {
       "id": 131944,
       "kind": "online",
@@ -495,7 +238,7 @@
       "where": "Chennai, Tamil Nadu, IN",
       "country": "IN",
       "start_local": "2026-12-19T08:30:31-05:00",
-      "end_local": "2026-12-19T10:30:31-05:00",
+      "end_local": "2026-12-19T09:45:00-05:00",
       "when": "Sat Dec 19, 2026 at 8:30 AM ET",
       "registration": "Free registration",
       "tags": [
@@ -503,8 +246,17 @@
       ],
       "blurb": "Join GDG on Campus DCE for an introductory Python programming session. Perfect for beginners, attendees will learn the fundamentals and write their first code. Start your coding journey here!",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-dhanalakshmi-college-of-engineering-chennai-india-presents-python-basics-zero-to-first-code-gdg-on-campus-dce/",
-      "new": true,
+      "new": false,
       "people": [
+        {
+          "name": "Hashvant S",
+          "role": "speaker",
+          "title": "GDG DCE Technical Organizer",
+          "company": "",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hashvant%20S",
+          "linkedin_exact": false,
+          "twitter": ""
+        },
         {
           "name": "S. Bhavana Shree",
           "role": "host",
@@ -675,6 +427,25 @@
       "blurb": "Join the DevFest Yamoussoukro Reload 2026 to catch up on sessions you may have missed at the main DevFest Côte d'Ivoire. Experience exclusive talks from engaging speakers, some appearing for the first time, and delve into captivating online sessions. This is a prime opportunity for tech enthusiasts to expand their knowledge and network. Sign up today to be part of the adventure!",
       "url": "https://gdg.community.dev/events/details/google-gdg-yamoussoukro-presents-devfest-cote-divoire-reload-2026-en-ligne/",
       "new": false,
+      "people": []
+    },
+    {
+      "id": 138295,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "DevFest COCODY Reload 2026",
+      "chapter": "GDG Cocody",
+      "chapter_url": "https://gdg.community.dev/gdg-cocody/",
+      "where": "Abidjan, Abidjan Autonomous District, CI",
+      "country": "CI",
+      "start_local": "2026-12-19T10:00:00-05:00",
+      "end_local": "2026-12-19T14:00:00-05:00",
+      "when": "Sat Dec 19, 2026 at 10:00 AM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Le 19 décembre 2026, de 15h à 19h, participez à l'Édition en ligne du DevFest Côte d'Ivoire 2026 Reloaded sur Google Meet. Profitez de conférences exclusives pour enrichir vos connaissances techniques. Une opportunité idéale pour rejoindre une communauté dynamique de passionnés. Inscrivez-vous et restez connectés!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-cocody-presents-devfest-cocody-reload-2026/",
+      "new": true,
       "people": []
     },
     {
@@ -911,6 +682,25 @@
       "people": []
     },
     {
+      "id": 138320,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "TLE & Chill  Contest",
+      "chapter": "GDG on Campus Asansol Engineering College - Asansol, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-asansol-engineering-college-asansol-india/",
+      "where": "Asansol, West Bengal, IN",
+      "country": "IN",
+      "start_local": "2026-12-20T08:30:00-05:00",
+      "end_local": "2026-12-20T11:30:00-05:00",
+      "when": "Sun Dec 20, 2026 at 8:30 AM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "The TLE & Chill Code Contest invites coders of all levels to tackle exciting challenges on Codeforces. It's a fun, relaxed event ideal for beginners looking to learn and pros eager to showcase their skills. Enhance your coding prowess while connecting with fellow enthusiasts. Bring your laptop and join the ultimate coding adventure. RSVP now to secure your spot!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-asansol-engineering-college-asansol-india-presents-tle-amp-chill-contest/",
+      "new": true,
+      "people": []
+    },
+    {
       "id": 133913,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -1061,7 +851,7 @@
       "tags": [],
       "blurb": "Join GDG on Campus ISAMM for 'Into the Cloud – Explore GCP,' an online workshop introducing Google Cloud Platform for AI and data science. Led by GDG Monastir organizer Rayen Marzouk, this session is perfect for aspiring cloud enthusiasts. Tune in on Sunday, December 20, 2026, at 7:00 PM to start your cloud journey.",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-institut-superieur-des-arts-multimedia-manouba-tunisia-presents-into-the-cloud-explore-gcp/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -1156,6 +946,25 @@
           "twitter": ""
         }
       ]
+    },
+    {
+      "id": 138285,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Winter School 2026",
+      "chapter": "GDG on Campus TKM College of Engineering - Kollam, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-tkm-college-of-engineering-kollam-india/",
+      "where": "Kollam, Kerala, IN",
+      "country": "IN",
+      "start_local": "2026-12-21T09:00:00-05:00",
+      "end_local": "2026-12-23T10:30:00-05:00",
+      "when": "Mon Dec 21, 2026 at 9:00 AM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join Winter School 2026 from December 21-23, hosted by Google Developer Group on Campus TKMCE. This three-day event offers tech enthusiasts a chance to dive into Web Development, App Development, or Machine Learning. With free registration, a ₹1K prize pool, certificates, and hands-on project experience, attendees can transform their winter break into a skill-building adventure. Register now!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-tkm-college-of-engineering-kollam-india-presents-winter-school-2026/",
+      "new": true,
+      "people": []
     },
     {
       "id": 138178,
@@ -1255,7 +1064,7 @@
       ],
       "blurb": "Join 'Frontend Convo: Beyond UI—Building Frontend That Actually Works' at GDG on Campus, Ladoke Akintola University. Explore best practices and tools for creating performant frontends. Ideal for both beginners and experienced developers eager to improve skills and connect with peers. Don't miss this chance to shape the future of frontend development. Register now!",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-ladoke-akintola-university-of-technology-ogbomosho-nigeria-presents-frontend-convo-beyond-ui-building-frontend-that-actually-works/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -1300,7 +1109,7 @@
       ],
       "blurb": "Participe de uma live exclusiva sobre o desenvolvimento do app oficial do DevFest São José dos Campos. O evento aborda desde o planejamento até o deploy com Gemini 4 Neon via AI Studio e Nano Banana 3, destacando suas inovações. Ideal para entusiastas de tecnologia que desejam aprender e se inspirar. Não perca em 22/12 às 19h. #GDGSJC #InovaçãoNoDesenvolvimento",
       "url": "https://gdg.community.dev/events/details/google-gdg-sao-jose-dos-campos-presents-do-zero-ao-deploy-desenvolvimento-do-app-do-devfest-com-gemini-4-neon-no-google-ai-studio/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -1706,7 +1515,7 @@
       "tags": [],
       "blurb": "Participe de um bate-papo sobre o futuro da Inteligência Artificial, explorando tendências, impactos sociais e inovações. Conecte-se com entusiastas da tecnologia e compartilhe suas ideias em um ambiente inspirador. Confirme sua presença e faça parte dessa discussão transformadora.",
       "url": "https://gdg.community.dev/events/details/google-gdg-barueri-presents-bate-papo-o-futuro-da-ia/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -1872,7 +1681,7 @@
       "tags": [],
       "blurb": "Coding agents get real work during the session, and CI decides what ships. Online, free, Q&A in Arabic and English.",
       "url": "https://gdg.community.dev/events/details/google-gdg-cloud-riyadh-presents-agents-in-2026-what-actually-works-online/",
-      "new": true,
+      "new": false,
       "people": [
         {
           "name": "Mohammed Fazalullah",
@@ -1917,27 +1726,45 @@
       ],
       "blurb": "About this EventIs your small business drowning in manual tasks? Do you know AI can help, but you aren't sure where to s...",
       "url": "https://gdg.community.dev/events/details/google-gdg-baltimore-presents-small-business-ai-clinic-prompting-amp-automation-lab-virtual-2026-12-31/",
-      "new": true,
+      "new": false,
       "people": []
+    },
+    {
+      "id": 120267,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "GDG Columbus: Shots On Goal",
+      "chapter": "GDG Columbus",
+      "chapter_url": "https://gdg.community.dev/gdg-columbus/",
+      "where": "Columbus, OH, US",
+      "country": "US",
+      "start_local": "2027-01-01T08:00:00-05:00",
+      "end_local": "2027-01-01T09:00:00-05:00",
+      "when": "Fri Jan 01, 2027 at 8:00 AM ET",
+      "registration": "Free registration",
+      "tags": [
+        "Career Development",
+        "Community Building",
+        "Networking",
+        "Tech Talk / Meetup"
+      ],
+      "blurb": "Connect with Pete and Jim Friday morning to discuss your current projects! Show off your successes! Discuss future plans!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-01/",
+      "new": true,
+      "people": [
+        {
+          "name": "Pete Gordon",
+          "role": "host",
+          "title": "",
+          "company": "",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Pete%20Gordon",
+          "linkedin_exact": false,
+          "twitter": "petegordon"
+        }
+      ]
     }
   ],
   "people": [
-    {
-      "name": "Abdul-Rashid Issah",
-      "role": "speaker",
-      "title": "Software Developer",
-      "company": "AmaliTech Ghana",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Abdul-Rashid%20Issah%20AmaliTech%20Ghana",
-      "linkedin_exact": false,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Roadmap to Google Certification, Badges & Career Growth",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-takoradi-technical-university-takoradi-ghana-presents-roadmap-to-google-certification-badges-amp-career-growth/",
-          "when": "Fri Dec 18, 2026 at 2:00 PM ET"
-        }
-      ]
-    },
     {
       "name": "Aditya Saxena",
       "role": "speaker",
@@ -1983,22 +1810,6 @@
           "title": "DevFest Online Evening: Multimodal RAG with Gemini API",
           "url": "https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-online-evening-multimodal-rag-with-gemini-api/",
           "when": "Fri Dec 25, 2026 at 9:00 AM ET"
-        }
-      ]
-    },
-    {
-      "name": "Amna Ali",
-      "role": "speaker",
-      "title": "",
-      "company": "",
-      "linkedin": "https://www.linkedin.com/in/amna-ali-07a391256",
-      "linkedin_exact": true,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Beyond Code Day 5: Cyber Security",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-pakistan-institute-of-engineering-applied-sciences-islamabad-pakistan-presents-beyond-code-day-5-cyber-security-1/",
-          "when": "Fri Dec 18, 2026 at 10:30 AM ET"
         }
       ]
     },
@@ -2072,22 +1883,6 @@
       ]
     },
     {
-      "name": "Bismark Kwabena .",
-      "role": "speaker",
-      "title": "Past Organizer",
-      "company": "GDGoC Takoradi Technical University",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Bismark%20Kwabena%20.%20GDGoC%20Takoradi%20Technical%20University",
-      "linkedin_exact": false,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Roadmap to Google Certification, Badges & Career Growth",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-takoradi-technical-university-takoradi-ghana-presents-roadmap-to-google-certification-badges-amp-career-growth/",
-          "when": "Fri Dec 18, 2026 at 2:00 PM ET"
-        }
-      ]
-    },
-    {
       "name": "Brandon Deonarine",
       "role": "speaker",
       "title": "Physics and Computer Science Student",
@@ -2148,22 +1943,6 @@
           "title": "DevFest Port-of-Spain 2026",
           "url": "https://gdg.community.dev/events/details/google-gdg-port-of-spain-presents-devfest-port-of-spain-2026/",
           "when": "Sat Dec 19, 2026 at 9:00 AM ET"
-        }
-      ]
-    },
-    {
-      "name": "Davis Kofi Abban",
-      "role": "speaker",
-      "title": "IT Consultant/Software Engineer",
-      "company": "",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Davis%20Kofi%20Abban",
-      "linkedin_exact": false,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Roadmap to Google Certification, Badges & Career Growth",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-takoradi-technical-university-takoradi-ghana-presents-roadmap-to-google-certification-badges-amp-career-growth/",
-          "when": "Fri Dec 18, 2026 at 2:00 PM ET"
         }
       ]
     },
@@ -2333,18 +2112,18 @@
       ]
     },
     {
-      "name": "Henry K. Quarshie",
-      "role": "host",
-      "title": "Lead",
-      "company": "GDG TTU",
-      "linkedin": "https://www.linkedin.com/in/kwasihenri",
-      "linkedin_exact": true,
+      "name": "Hashvant S",
+      "role": "speaker",
+      "title": "GDG DCE Technical Organizer",
+      "company": "",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hashvant%20S",
+      "linkedin_exact": false,
       "twitter": "",
       "events": [
         {
-          "title": "Roadmap to Google Certification, Badges & Career Growth",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-takoradi-technical-university-takoradi-ghana-presents-roadmap-to-google-certification-badges-amp-career-growth/",
-          "when": "Fri Dec 18, 2026 at 2:00 PM ET"
+          "title": "Python Basics: Zero to First Code | GDG on Campus DCE",
+          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-dhanalakshmi-college-of-engineering-chennai-india-presents-python-basics-zero-to-first-code-gdg-on-campus-dce/",
+          "when": "Sat Dec 19, 2026 at 8:30 AM ET"
         }
       ]
     },
@@ -2509,38 +2288,6 @@
       ]
     },
     {
-      "name": "Nandeesh Tankasala",
-      "role": "speaker",
-      "title": "",
-      "company": "GDG-Grand Rapids",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Nandeesh%20Tankasala%20GDG-Grand%20Rapids",
-      "linkedin_exact": false,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Deploy ADK Agents with Agent Runtime workshop",
-          "url": "https://gdg.community.dev/events/details/google-gdg-grand-rapids-presents-deploy-adk-agents-with-agent-runtime-workshop/",
-          "when": "Fri Dec 18, 2026 at 5:00 PM ET"
-        }
-      ]
-    },
-    {
-      "name": "Nicholas A. E Aboagye",
-      "role": "speaker",
-      "title": "Ex Lead",
-      "company": "GDG TTU",
-      "linkedin": "https://www.linkedin.com/in/nicholas-a-e-aboagye-92b086299/",
-      "linkedin_exact": true,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Roadmap to Google Certification, Badges & Career Growth",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-takoradi-technical-university-takoradi-ghana-presents-roadmap-to-google-certification-badges-amp-career-growth/",
-          "when": "Fri Dec 18, 2026 at 2:00 PM ET"
-        }
-      ]
-    },
-    {
       "name": "Nicholas Mendez",
       "role": "host",
       "title": "Instructor",
@@ -2631,13 +2378,13 @@
       "events": [
         {
           "title": "GDG Columbus: Shots On Goal",
-          "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2026-12-18/",
-          "when": "Fri Dec 18, 2026 at 8:00 AM ET"
+          "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2026-12-25/",
+          "when": "Fri Dec 25, 2026 at 8:00 AM ET"
         },
         {
           "title": "GDG Columbus: Shots On Goal",
-          "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2026-12-25/",
-          "when": "Fri Dec 25, 2026 at 8:00 AM ET"
+          "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-01/",
+          "when": "Fri Jan 01, 2027 at 8:00 AM ET"
         }
       ]
     },
@@ -2819,22 +2566,6 @@
           "title": "The Future of Web Development: A Hands-On Journey",
           "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-textile-technology-berhampore-india-presents-the-future-of-web-development-a-hands-on-journey-1/",
           "when": "Tue Dec 22, 2026 at 9:30 AM ET"
-        }
-      ]
-    },
-    {
-      "name": "Vida Wemegah",
-      "role": "host",
-      "title": "Co Lead",
-      "company": "GDGoC TTU",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Vida%20Wemegah%20GDGoC%20TTU",
-      "linkedin_exact": false,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Roadmap to Google Certification, Badges & Career Growth",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-takoradi-technical-university-takoradi-ghana-presents-roadmap-to-google-certification-badges-amp-career-growth/",
-          "when": "Fri Dec 18, 2026 at 2:00 PM ET"
         }
       ]
     },
