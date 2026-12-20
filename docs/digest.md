@@ -1,92 +1,28 @@
-# GDG events, Dec 19 to Jan 02
+# GDG events, Dec 20 to Jan 03
 
-Generated Sat Dec 19, 2026 10:39 AM ET. 1 in person nearby, 53 online, 4 new since the last check.
+Generated Sun Dec 20, 2026 10:55 AM ET. 0 in person nearby, 40 online, 3 new since the last check.
 
 ## New since the last check
 
-- **Sat Dec 19, 2026 at 10:00 AM ET** **NEW**: [DevFest COCODY Reload 2026](https://gdg.community.dev/events/details/google-gdg-cocody-presents-devfest-cocody-reload-2026/)  
-  GDG Cocody | Abidjan, Abidjan Autonomous District, CI | Free registration
-- **Sun Dec 20, 2026 at 8:30 AM ET** **NEW**: [TLE & Chill  Contest](https://gdg.community.dev/events/details/google-gdg-on-campus-asansol-engineering-college-asansol-india-presents-tle-amp-chill-contest/)  
-  GDG on Campus Asansol Engineering College - Asansol, India | Asansol, West Bengal, IN | Free registration
-- **Mon Dec 21, 2026 at 9:00 AM ET** **NEW**: [Winter School 2026](https://gdg.community.dev/events/details/google-gdg-on-campus-tkm-college-of-engineering-kollam-india-presents-winter-school-2026/)  
-  GDG on Campus TKM College of Engineering - Kollam, India | Kollam, Kerala, IN | Free registration
-- **Fri Jan 01, 2027 at 8:00 AM ET** **NEW**: [GDG Columbus: Shots On Goal](https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-01/)  
-  GDG Columbus | Columbus, OH, US | Free registration  
-  host: Pete Gordon ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Pete%20Gordon))
-
-## In person: Ontario (Windsor to Ottawa) and Michigan
-
-- **Sat Dec 19, 2026 at 6:00 PM ET**: [Meet Your Next Collaborator: A Social for Founders & AI Builders](https://gdg.community.dev/events/details/google-gdg-markham-presents-meet-your-next-collaborator-a-social-for-founders-amp-ai-builders/)  
-  GDG Markham | Kavosh Box, Markham, ON, CA | Paid registration
-
-## Online (starting 8 am to 9 pm ET)
-
-- **Fri Dec 18, 2026 at 7:30 PM ET**: [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/) (hybrid, also online)  
-  GDG Bandung | éL Hotel Bandung, Kota Bandung, West Java, ID | External registration  
-  speaker: Sandhika Galih | Co-Founder at WPU.id, WPU.id ([LinkedIn](https://www.linkedin.com/in/sandhikagalih))  
-  speaker: Fini Charisa | UI/UX Designer, @fin.designn, Bittime ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Fini%20Charisa%20Bittime))  
-  speaker: Esther Irawati Setiawan | Google Developer Expert for Machine Learning ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Esther%20Irawati%20Setiawan))  
-  speaker: Eko Kurniawan Khannedy | Technical Architect | Content Creator Programmer Zaman Now, Blibli.com ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Eko%20Kurniawan%20Khannedy%20Blibli.com))  
-  speaker: Rizky Ramadhan | Tech Builder and Yapper, Tech Company ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Rizky%20Ramadhan%20Tech%20Company))  
-  speaker: Avip Syaifulloh | CEO @ WPU Course ([LinkedIn](https://www.linkedin.com/in/avipsyaifulloh))  
-  speaker: Esa Firman | Organizer, GDG Bandung ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Esa%20Firman%20GDG%20Bandung))  
-  speaker: Budi Oktaviyan | Google Developer Expert - Android ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Budi%20Oktaviyan))  
-  speaker: Muhammad Ghifary | Tech Strategy and Transformation Consultant at BitHealth, BitHealth ([LinkedIn](https://www.linkedin.com/in/muhammad-ghifary-75056722))  
-  speaker: Samuel Ishak Putra | Marcomm Manager, Indonesia, Logitech ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Samuel%20Ishak%20Putra%20Logitech))  
-  speaker: Dimas Satrio | Director of Product and Sales, Ordent ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Dimas%20Satrio%20Ordent))  
-  speaker: Faiz Intifada | Design Engineer, Mayar.id ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Faiz%20Intifada%20Mayar.id))  
-  speaker: Muhammad Dendi P. | Software Engineer, Mayar.id ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Muhammad%20Dendi%20P.%20Mayar.id))  
-  speaker: Antonius Ryonathan P | UI/UX Designer, ND Studio Asia ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Antonius%20Ryonathan%20P%20ND%20Studio%20Asia))  
-  speaker: Theresa Tjandrawinata | Founder, Yapp Creators ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Theresa%20Tjandrawinata%20Yapp%20Creators))  
-  speaker: Novani Sutikno | Founder, Coffio.id ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Novani%20Sutikno%20Coffio.id))  
-  speaker: I Made Dedy Santra | Vice President of IT Planning @PT KAI ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=I%20Made%20Dedy%20Santra))
-- **Sat Dec 19, 2026 at 8:30 AM ET**: [Kickstart Your Open Source Journey](https://gdg.community.dev/events/details/google-gdg-on-campus-integral-university-lucknow-india-presents-kickstart-your-open-source-journey/)  
-  GDG on Campus Integral University - Lucknow, India | Lucknow, Uttar Pradesh, IN | Free registration with Bevy Virtual Conference
-- **Sat Dec 19, 2026 at 8:30 AM ET**: [Python Basics: Zero to First Code | GDG on Campus DCE](https://gdg.community.dev/events/details/google-gdg-on-campus-dhanalakshmi-college-of-engineering-chennai-india-presents-python-basics-zero-to-first-code-gdg-on-campus-dce/)  
-  GDG on Campus Dhanalakshmi College of Engineering - Chennai, India | Chennai, Tamil Nadu, IN | Free registration  
-  speaker: Hashvant S | GDG DCE Technical Organizer ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Hashvant%20S))  
-  host: S. Bhavana Shree | Campus Lead, GDG DCE ([LinkedIn](https://www.linkedin.com/in/s-bhavana-shree-b88b21388?utm_source=share_via&utm_content=profile&utm_medium=member_android))
-- **Sat Dec 19, 2026 at 9:00 AM ET**: [DevFest Port-of-Spain 2026](https://gdg.community.dev/events/details/google-gdg-port-of-spain-presents-devfest-port-of-spain-2026/)  
-  GDG Port-of-Spain | Port of Spain, Port of Spain, TT | Free registration  
-  speaker: Kezia Alleyne | Associate Professional, Ministry of Tertiary Education & Skills Training ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Kezia%20Alleyne%20Ministry%20of%20Tertiary%20Education%20%26%20Skills%20Training))  
-  speaker: Brandon Deonarine | Physics and Computer Science Student, The University of the West Indies, St. Augustine ([LinkedIn](https://www.linkedin.com/in/brandon-deonarine-/))  
-  speaker: Chelsea-Marie Sylvester ([LinkedIn](https://www.linkedin.com/in/chelsea-marie-sylvester-954aabb8))  
-  speaker: John Alexander Kamau | Senior AI & Full-Stack Engineer, Founder, Norah Labs ([LinkedIn](https://www.linkedin.com/in/john-alexander-kamau-301821a5/))  
-  speaker: Irwin Williams | Head, Software Development, iGovTT ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Irwin%20Williams%20iGovTT))  
-  speaker: Steffan Boodhoo | CTO, Innovatech Enterprises LTD ([LinkedIn](https://www.linkedin.com/in/steffanboodhoo/))  
-  speaker: Whitney Griffith | CEO, CapitalWhit ([LinkedIn](https://www.linkedin.com/in/whitneygriffith/))  
-  host: Nicholas Mendez | Instructor, The University of the West Indies St. Augustine Campus ([LinkedIn](https://www.linkedin.com/in/snickdx))
-- **Sat Dec 19, 2026 at 9:30 AM ET**: [Taller de FUP I](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-de-fup-i/)  
-  GDG on Campus UCAM - Murcia, Spain | UCAM, Murcia, Murcia, ES | Free registration  
-  speaker: Julio Checa Roig ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Julio%20Checa%20Roig))  
-  speaker: Pablo Vicente Juan | Organizer, GDG UCAM ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Pablo%20Vicente%20Juan%20GDG%20UCAM))
-- **Sat Dec 19, 2026 at 10:00 AM ET**: [DevFest Côte d'Ivoire Reload 2026 (En ligne)](https://gdg.community.dev/events/details/google-gdg-yamoussoukro-presents-devfest-cote-divoire-reload-2026-en-ligne/)  
-  GDG Yamoussoukro | Yamoussoukro, Lacs District, CI | Free registration
-- **Sat Dec 19, 2026 at 10:00 AM ET** **NEW**: [DevFest COCODY Reload 2026](https://gdg.community.dev/events/details/google-gdg-cocody-presents-devfest-cocody-reload-2026/)  
-  GDG Cocody | Abidjan, Abidjan Autonomous District, CI | Free registration
-- **Sat Dec 19, 2026 at 11:00 AM ET**: [Kickstarting Your AI Career: Essential Foundational Skills for Graduates](https://gdg.community.dev/events/details/google-gdg-khartoum-presents-kickstarting-your-ai-career-essential-foundational-skills-for-graduates/)  
-  GDG Khartoum | Khartoum, Khartoum, SD | Free registration
-- **Sat Dec 19, 2026 at 11:00 AM ET**: [Liquid Galaxy general MEET](https://gdg.community.dev/events/details/google-gdg-lleida-presents-liquid-galaxy-general-meet/)  
-  GDG Lleida | Lleida, Catalonia, ES | Free registration
-- **Sat Dec 19, 2026 at 11:00 AM ET**: [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 1](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-1/)  
+- **Sun Dec 20, 2026 at 9:00 AM ET** **NEW**: [Introduction to Foundation Models: Online Workshop](https://gdg.community.dev/events/details/google-gdg-on-campus-higher-school-of-communication-of-tunis-supcom-ariana-tunisia-presents-introduction-to-foundation-models-online-workshop/)  
+  GDG on Campus Higher school of communication of tunis, Sup'Com - Ariana, Tunisia | Ariana, Gabès Governorate, TN | Free registration
+- **Sun Dec 20, 2026 at 12:30 PM ET** **NEW**: [GDGC METU New Year’s Celebration 🎄✨](https://gdg.community.dev/events/details/google-gdg-on-campus-middle-east-technical-university-ankara-turkiye-presents-gdgc-metu-new-years-celebration/) (hybrid, also online)  
+  GDG on Campus Middle East Technical University - Ankara, Türkiye | Zenith, Çankaya, Ankara, TR | Free registration
+- **Sat Jan 02, 2027 at 11:00 AM ET** **NEW**: [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/)  
   GDG Ahlen | Ahlen, NRW, DE | Free registration  
   speaker: Anna Muzykina | Technical Founder & CEO • Serverpod Developer Expert, Proofa ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Anna%20Muzykina%20Proofa))  
   host: Denys Doroshev | Co-founder & COO @ Proofa, GDG Ahlen Organizer ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Denys%20Doroshev%20GDG%20Ahlen%20Organizer))
-- **Sat Dec 19, 2026 at 11:00 AM ET**: [Build & Career Session: Hands-on with Google Cloud](https://gdg.community.dev/events/details/google-gdg-college-park-presents-build-amp-career-session-hands-on-with-google-cloud-1/)  
-  GDG College Park | College Park, MD, US | Free registration
-- **Sat Dec 19, 2026 at 12:30 PM ET**: [GDG College Park End-of-Year Community Hangout](https://gdg.community.dev/events/details/google-gdg-college-park-presents-gdg-college-park-end-of-year-community-hangout-1/)  
-  GDG College Park | College Park, MD, US | Free registration
-- **Sat Dec 19, 2026 at 1:00 PM ET**: [Build with AI: A Project Management Agent with Vertex AI and LangGraph](https://gdg.community.dev/events/details/google-gdg-ajax-presents-build-with-ai-a-project-management-agent-with-vertex-ai-and-langgraph/)  
-  GDG Ajax | Ajax, ON, CA | Free registration with Bevy Virtual Conference  
-  speaker: Aditya Saxena | co-founder and CTO, Iteranium, ([LinkedIn](https://www.linkedin.com/in/itsadisxnn/))
-- **Sat Dec 19, 2026 at 1:00 PM ET**: [Harnessing Agentic AI for Real-world Solutions](https://gdg.community.dev/events/details/google-gdg-vaasa-presents-harnessing-agentic-ai-for-real-world-solutions/)  
-  GDG Vaasa | Vaasa, Ostrobothnia, FI | Free registration with Bevy Virtual Conference
-- **Sat Dec 19, 2026 at 1:00 PM ET**: [Taller: Voces Temporales con IA parte 2](https://gdg.community.dev/events/details/google-gdg-san-francisco-de-campeche-presents-taller-voces-temporales-con-ia-parte-2/)  
-  GDG San Francisco de Campeche | Campeche, Campeche, MX | Free registration with Bevy Virtual Conference
-- **Sat Dec 19, 2026 at 3:00 PM ET**: [Build with AI: Launch Your Portfolio Website](https://gdg.community.dev/events/details/google-gdg-merced-presents-build-with-ai-launch-your-portfolio-website/)  
-  GDG Merced | Merced, CA, US | Free registration
-- **Sun Dec 20, 2026 at 8:30 AM ET** **NEW**: [TLE & Chill  Contest](https://gdg.community.dev/events/details/google-gdg-on-campus-asansol-engineering-college-asansol-india-presents-tle-amp-chill-contest/)  
+
+## In person: Ontario (Windsor to Ottawa) and Michigan
+
+Nothing in the window.
+
+## Online (starting 8 am to 9 pm ET)
+
+- **Sun Dec 20, 2026 at 8:30 AM ET**: [TLE & Chill  Contest](https://gdg.community.dev/events/details/google-gdg-on-campus-asansol-engineering-college-asansol-india-presents-tle-amp-chill-contest/)  
   GDG on Campus Asansol Engineering College - Asansol, India | Asansol, West Bengal, IN | Free registration
+- **Sun Dec 20, 2026 at 9:00 AM ET** **NEW**: [Introduction to Foundation Models: Online Workshop](https://gdg.community.dev/events/details/google-gdg-on-campus-higher-school-of-communication-of-tunis-supcom-ariana-tunisia-presents-introduction-to-foundation-models-online-workshop/)  
+  GDG on Campus Higher school of communication of tunis, Sup'Com - Ariana, Tunisia | Ariana, Gabès Governorate, TN | Free registration
 - **Sun Dec 20, 2026 at 10:00 AM ET**: [Exploring AI for Beginners](https://gdg.community.dev/events/details/google-gdg-lethbridge-presents-exploring-ai-for-beginners/)  
   GDG Lethbridge | Lethbridge, AB, CA | Free registration
 - **Sun Dec 20, 2026 at 11:00 AM ET**: [Virtual DevFest Türkiye with Google Developer Communities](https://gdg.community.dev/events/details/google-gdg-on-campus-middle-east-technical-university-northern-cyprus-campus-guzelyurt-kalkanli-presents-virtual-devfest-turkiye-with-google-developer-communities/)  
@@ -96,9 +32,8 @@ Generated Sat Dec 19, 2026 10:39 AM ET. 1 in person nearby, 53 online, 4 new sin
 - **Sun Dec 20, 2026 at 12:00 PM ET**: [Build with AI: Data Science-AI-Cloud Sundays](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-build-with-ai-data-science-ai-cloud-sundays-2026-12-20/)  
   GDG Cloud Kaduna | Kaduna, Kaduna State, NG | Free registration  
   host: Peter Okwukogu | Google Developer Expert (GDE) for Data Cloud, CoLab Innovation Hub ([LinkedIn](https://www.linkedin.com/in/ipablo26/))
-- **Sun Dec 20, 2026 at 1:00 PM ET**: [#136-th Event ✨ Built with AI & Cloud Workshop](https://gdg.community.dev/events/details/google-gdg-cloud-sarajevo-presents-136-th-event-built-with-ai-amp-cloud-workshop/) (hybrid, also online)  
-  GDG Cloud Sarajevo | COSMOHUB Coworking space | Virtual Office | Meeting Rooms, Sarajevo, Federation of B&H, BA | Free registration  
-  speaker: Kemal Cholovich | Community Lead, Organizer, GDG Cloud Sarajevo ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Kemal%20Cholovich%20GDG%20Cloud%20Sarajevo))
+- **Sun Dec 20, 2026 at 12:30 PM ET** **NEW**: [GDGC METU New Year’s Celebration 🎄✨](https://gdg.community.dev/events/details/google-gdg-on-campus-middle-east-technical-university-ankara-turkiye-presents-gdgc-metu-new-years-celebration/) (hybrid, also online)  
+  GDG on Campus Middle East Technical University - Ankara, Türkiye | Zenith, Çankaya, Ankara, TR | Free registration
 - **Sun Dec 20, 2026 at 1:00 PM ET**: [Into the Cloud - Explore GCP](https://gdg.community.dev/events/details/google-gdg-on-campus-institut-superieur-des-arts-multimedia-manouba-tunisia-presents-into-the-cloud-explore-gcp/)  
   GDG on Campus Institut Supérieur des Arts Multimédia - Manouba, Tunisia | Manouba, Manouba, TN | Free registration
 - **Sun Dec 20, 2026 at 2:00 PM ET**: [Designing For Trust - Understanding how your choices influence your Users](https://gdg.community.dev/events/details/google-gdg-on-campus-nnamdi-azikiwe-university-awka-nigeria-presents-designing-for-trust-understanding-how-your-choices-influence-your-users/)  
@@ -110,7 +45,7 @@ Generated Sat Dec 19, 2026 10:39 AM ET. 1 in person nearby, 53 online, 4 new sin
 - **Mon Dec 21, 2026 at 9:00 AM ET**: [Taller de POO (Online)](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-de-poo-online/)  
   GDG on Campus UCAM - Murcia, Spain | UCAM, Guadalupe, Murcia, ES | Free registration  
   speaker: Bruno Campa | Co-Organizer, GDG UCAM ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Bruno%20Campa%20GDG%20UCAM))
-- **Mon Dec 21, 2026 at 9:00 AM ET** **NEW**: [Winter School 2026](https://gdg.community.dev/events/details/google-gdg-on-campus-tkm-college-of-engineering-kollam-india-presents-winter-school-2026/)  
+- **Mon Dec 21, 2026 at 9:00 AM ET**: [Winter School 2026](https://gdg.community.dev/events/details/google-gdg-on-campus-tkm-college-of-engineering-kollam-india-presents-winter-school-2026/)  
   GDG on Campus TKM College of Engineering - Kollam, India | Kollam, Kerala, IN | Free registration
 - **Mon Dec 21, 2026 at 10:30 AM ET**: [Beyond Code: App Development & Game Development](https://gdg.community.dev/events/details/google-gdg-on-campus-fatima-jinnah-women-university-rawalpindi-pakistan-presents-beyond-code-app-development-amp-game-development/)  
   GDG on Campus Fatima Jinnah Women University - Rawalpindi, Pakistan | Rawalpindi, Punjab, PK | Free registration  
@@ -125,7 +60,7 @@ Generated Sat Dec 19, 2026 10:39 AM ET. 1 in person nearby, 53 online, 4 new sin
   GDG on Campus Kwara State University - Malete, Nigeria | Malete, KW, NG | Free registration
 - **Mon Dec 21, 2026 at 5:00 PM ET**: [Do Zero ao Deploy: Desenvolvimento do App do DevFest com Gemini 4 Neon no Google AI Studio](https://gdg.community.dev/events/details/google-gdg-sao-jose-dos-campos-presents-do-zero-ao-deploy-desenvolvimento-do-app-do-devfest-com-gemini-4-neon-no-google-ai-studio/)  
   GDG São José dos Campos | São José dos Campos, São Paulo, BR | Free registration
-- **Mon Dec 21, 2026 at 7:00 PM ET**: [DevFest Caracas 2026 | Computación acelerada para IA: introducción a las TPUs](https://gdg.community.dev/events/details/google-gdg-caracas-presents-devfest-caracas-2026-computacion-acelerada-para-ia-introduccion-a-las-tpus/)  
+- **Mon Dec 21, 2026 at 6:00 PM ET**: [DevFest Caracas 2026 | Sesión especial virtual: Gemma 4 y TPUs](https://gdg.community.dev/events/details/google-gdg-caracas-presents-devfest-caracas-2026-sesion-especial-virtual-gemma-4-y-tpus/)  
   GDG Caracas | Caracas, Dto. Capital, VE | Free registration
 - **Tue Dec 22, 2026 at 9:30 AM ET**: [The Future of Web Development: A Hands-On Journey](https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-textile-technology-berhampore-india-presents-the-future-of-web-development-a-hands-on-journey-1/)  
   GDG on Campus Government College of Engineering & Textile Technology - Berhampore, India | Berhampore, West Bengal, IN | Free registration  
@@ -146,6 +81,9 @@ Generated Sat Dec 19, 2026 10:39 AM ET. 1 in person nearby, 53 online, 4 new sin
   GDG on Campus Kastamonu University - Kastamonu, Türkiye | Kastamonu, Kastamonu, TR | Free registration
 - **Wed Dec 23, 2026 at 11:00 AM ET**: [Android AppFunctions: Exposing Your App to AI Agents](https://gdg.community.dev/events/details/google-gdg-saint-john-presents-android-appfunctions-exposing-your-app-to-ai-agents/)  
   GDG Saint John | Saint John, NB, CA | Free registration
+- **Thu Dec 24, 2026 at 12:00 PM ET**: [#136-th Event ✨ Built with AI & Cloud Workshop](https://gdg.community.dev/events/details/google-gdg-cloud-sarajevo-presents-136-th-event-built-with-ai-amp-cloud-workshop/) (hybrid, also online)  
+  GDG Cloud Sarajevo | COSMOHUB Coworking space | Virtual Office | Meeting Rooms, Sarajevo, Federation of B&H, BA | Free registration  
+  speaker: Kemal Cholovich | Community Lead, Organizer, GDG Cloud Sarajevo ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Kemal%20Cholovich%20GDG%20Cloud%20Sarajevo))
 - **Thu Dec 24, 2026 at 7:00 PM ET**: [Informal Meetup - Virtual](https://gdg.community.dev/events/details/google-gdg-sincelejo-presents-informal-meetup-virtual-2026-12-24/)  
   GDG Sincelejo | Sincelejo, Sucre, CO | Free registration  
   host: Yesid Lazaro | Software Engineer | Android Developer, Globant ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Yesid%20Lazaro%20Globant))  
@@ -181,62 +119,36 @@ Generated Sat Dec 19, 2026 10:39 AM ET. 1 in person nearby, 53 online, 4 new sin
   speaker: Yossef Alkhateeb | Customer Engineer, CNTXT ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Yossef%20Alkhateeb%20CNTXT))
 - **Thu Dec 31, 2026 at 12:00 PM ET**: [Small Business AI Clinic: Prompting & Automation Lab (Virtual)](https://gdg.community.dev/events/details/google-gdg-baltimore-presents-small-business-ai-clinic-prompting-amp-automation-lab-virtual-2026-12-31/)  
   GDG Baltimore | Baltimore, MD, US | Free registration
-- **Fri Jan 01, 2027 at 8:00 AM ET** **NEW**: [GDG Columbus: Shots On Goal](https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-01/)  
+- **Fri Jan 01, 2027 at 8:00 AM ET**: [GDG Columbus: Shots On Goal](https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-01/)  
   GDG Columbus | Columbus, OH, US | Free registration  
   host: Pete Gordon ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Pete%20Gordon))
+- **Sat Jan 02, 2027 at 11:00 AM ET** **NEW**: [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/)  
+  GDG Ahlen | Ahlen, NRW, DE | Free registration  
+  speaker: Anna Muzykina | Technical Founder & CEO • Serverpod Developer Expert, Proofa ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Anna%20Muzykina%20Proofa))  
+  host: Denys Doroshev | Co-founder & COO @ Proofa, GDG Ahlen Organizer ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Denys%20Doroshev%20GDG%20Ahlen%20Organizer))
 
 ## People to connect with (speakers and hosts)
 
-- Aditya Saxena | co-founder and CTO, Iteranium, ([LinkedIn](https://www.linkedin.com/in/itsadisxnn/)) at [Build with AI: A Project Management Agent with Vertex AI and LangGraph](https://gdg.community.dev/events/details/google-gdg-ajax-presents-build-with-ai-a-project-management-agent-with-vertex-ai-and-langgraph/)
 - Alex Patterson | Developer Advocate, CodingCatDev ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Alex%20Patterson%20CodingCatDev)) at [The Future of Web Development: A Hands-On Journey](https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-textile-technology-berhampore-india-presents-the-future-of-web-development-a-hands-on-journey-1/)
 - Amira Yassin | Data Science Researcher, Nile University ([LinkedIn](https://www.linkedin.com/in/amira-yassin-3b293517a/)) at [DevFest Online Evening: Multimodal RAG with Gemini API](https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-online-evening-multimodal-rag-with-gemini-api/)
 - Andrea Burbano | Docente Universitaria, CECAR ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Andrea%20Burbano%20CECAR)) at [Informal Meetup - Virtual](https://gdg.community.dev/events/details/google-gdg-sincelejo-presents-informal-meetup-virtual-2026-12-24/)
-- Anna Muzykina | Technical Founder & CEO • Serverpod Developer Expert, Proofa ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Anna%20Muzykina%20Proofa)) at [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 1](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-1/); [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-2/)
-- Antonius Ryonathan P | UI/UX Designer, ND Studio Asia ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Antonius%20Ryonathan%20P%20ND%20Studio%20Asia)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
-- Avip Syaifulloh | CEO @ WPU Course ([LinkedIn](https://www.linkedin.com/in/avipsyaifulloh)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
-- Brandon Deonarine | Physics and Computer Science Student, The University of the West Indies, St. Augustine ([LinkedIn](https://www.linkedin.com/in/brandon-deonarine-/)) at [DevFest Port-of-Spain 2026](https://gdg.community.dev/events/details/google-gdg-port-of-spain-presents-devfest-port-of-spain-2026/)
+- Anna Muzykina | Technical Founder & CEO • Serverpod Developer Expert, Proofa ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Anna%20Muzykina%20Proofa)) at [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-2/); [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/)
 - Bruno Campa | Co-Organizer, GDG UCAM ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Bruno%20Campa%20GDG%20UCAM)) at [Taller de POO (Online)](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-de-poo-online/)
-- Budi Oktaviyan | Google Developer Expert - Android ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Budi%20Oktaviyan)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
-- Chelsea-Marie Sylvester ([LinkedIn](https://www.linkedin.com/in/chelsea-marie-sylvester-954aabb8)) at [DevFest Port-of-Spain 2026](https://gdg.community.dev/events/details/google-gdg-port-of-spain-presents-devfest-port-of-spain-2026/)
-- Denys Doroshev | Co-founder & COO @ Proofa, GDG Ahlen Organizer ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Denys%20Doroshev%20GDG%20Ahlen%20Organizer)) at [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 1](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-1/); [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-2/)
-- Dimas Satrio | Director of Product and Sales, Ordent ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Dimas%20Satrio%20Ordent)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
-- Eko Kurniawan Khannedy | Technical Architect | Content Creator Programmer Zaman Now, Blibli.com ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Eko%20Kurniawan%20Khannedy%20Blibli.com)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
+- Denys Doroshev | Co-founder & COO @ Proofa, GDG Ahlen Organizer ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Denys%20Doroshev%20GDG%20Ahlen%20Organizer)) at [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-2/); [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/)
 - Eman Elrefai | Applied Scientist & NLP Researcher ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Eman%20Elrefai)) at [From AI Agents to Agentic Systems](https://gdg.community.dev/events/details/google-gdg-khartoum-presents-from-ai-agents-to-agentic-systems/)
 - Enrique Braquehais De Lara | Co-Lider, GDGoC UCAM ([LinkedIn](https://www.linkedin.com/in/Enrique Braquehais De Lara)) at [Taller DAD](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-dad/)
-- Esa Firman | Organizer, GDG Bandung ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Esa%20Firman%20GDG%20Bandung)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
-- Esther Irawati Setiawan | Google Developer Expert for Machine Learning ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Esther%20Irawati%20Setiawan)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
 - Fady Ibrahim | Google Developer Expert & Google Cloud Authorized Trainer & 12x Google Cloud Certified ([LinkedIn](https://www.linkedin.com/in/FadyIbra)) at [DevFest Online Evening: Multimodal RAG with Gemini API](https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-online-evening-multimodal-rag-with-gemini-api/)
-- Faiz Intifada | Design Engineer, Mayar.id ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Faiz%20Intifada%20Mayar.id)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
-- Fini Charisa | UI/UX Designer, @fin.designn, Bittime ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Fini%20Charisa%20Bittime)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
-- Hashvant S | GDG DCE Technical Organizer ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Hashvant%20S)) at [Python Basics: Zero to First Code | GDG on Campus DCE](https://gdg.community.dev/events/details/google-gdg-on-campus-dhanalakshmi-college-of-engineering-chennai-india-presents-python-basics-zero-to-first-code-gdg-on-campus-dce/)
-- I Made Dedy Santra | Vice President of IT Planning @PT KAI ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=I%20Made%20Dedy%20Santra)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
 - Irene Yago | GDG UCAM ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Irene%20Yago%20GDG%20UCAM)) at [Taller DAD](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-dad/)
-- Irwin Williams | Head, Software Development, iGovTT ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Irwin%20Williams%20iGovTT)) at [DevFest Port-of-Spain 2026](https://gdg.community.dev/events/details/google-gdg-port-of-spain-presents-devfest-port-of-spain-2026/)
-- John Alexander Kamau | Senior AI & Full-Stack Engineer, Founder, Norah Labs ([LinkedIn](https://www.linkedin.com/in/john-alexander-kamau-301821a5/)) at [DevFest Port-of-Spain 2026](https://gdg.community.dev/events/details/google-gdg-port-of-spain-presents-devfest-port-of-spain-2026/)
-- Julio Checa Roig ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Julio%20Checa%20Roig)) at [Taller de FUP I](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-de-fup-i/)
 - Kemal Cholovich | Community Lead, Organizer, GDG Cloud Sarajevo ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Kemal%20Cholovich%20GDG%20Cloud%20Sarajevo)) at [#136-th Event ✨ Built with AI & Cloud Workshop](https://gdg.community.dev/events/details/google-gdg-cloud-sarajevo-presents-136-th-event-built-with-ai-amp-cloud-workshop/)
-- Kezia Alleyne | Associate Professional, Ministry of Tertiary Education & Skills Training ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Kezia%20Alleyne%20Ministry%20of%20Tertiary%20Education%20%26%20Skills%20Training)) at [DevFest Port-of-Spain 2026](https://gdg.community.dev/events/details/google-gdg-port-of-spain-presents-devfest-port-of-spain-2026/)
 - Mohammed Fazalullah | Principle Customer Engineer, CNTXT ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Mohammed%20Fazalullah%20CNTXT)) at [Agents in 2026: What Actually Works (Online)](https://gdg.community.dev/events/details/google-gdg-cloud-riyadh-presents-agents-in-2026-what-actually-works-online/)
-- Muhammad Dendi P. | Software Engineer, Mayar.id ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Muhammad%20Dendi%20P.%20Mayar.id)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
-- Muhammad Ghifary | Tech Strategy and Transformation Consultant at BitHealth, BitHealth ([LinkedIn](https://www.linkedin.com/in/muhammad-ghifary-75056722)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
-- Nicholas Mendez | Instructor, The University of the West Indies St. Augustine Campus ([LinkedIn](https://www.linkedin.com/in/snickdx)) at [DevFest Port-of-Spain 2026](https://gdg.community.dev/events/details/google-gdg-port-of-spain-presents-devfest-port-of-spain-2026/)
-- Novani Sutikno | Founder, Coffio.id ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Novani%20Sutikno%20Coffio.id)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
 - Osaf Ahmed | Senior Android & TV Developer, Invicttus ([LinkedIn](https://www.linkedin.com/in/osaf-ahmed-39b83923b)) at [Beyond Code: App Development & Game Development](https://gdg.community.dev/events/details/google-gdg-on-campus-fatima-jinnah-women-university-rawalpindi-pakistan-presents-beyond-code-app-development-amp-game-development/)
-- Pablo Vicente Juan | Organizer, GDG UCAM ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Pablo%20Vicente%20Juan%20GDG%20UCAM)) at [Taller de FUP I](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-de-fup-i/)
 - Pedro Diaz | Software Engineer, RedPlanetTribe ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Pedro%20Diaz%20RedPlanetTribe)) at [Thinking Days #2: De la pizarra al código](https://gdg.community.dev/events/details/google-gdg-quito-presents-thinking-days-2-de-la-pizarra-al-codigo/)
 - Pete Gordon ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Pete%20Gordon)) at [GDG Columbus: Shots On Goal](https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2026-12-25/); [GDG Columbus: Shots On Goal](https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-01/)
 - Peter Okwukogu | Google Developer Expert (GDE) for Data Cloud, CoLab Innovation Hub ([LinkedIn](https://www.linkedin.com/in/ipablo26/)) at [Build with AI: Data Science-AI-Cloud Sundays](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-build-with-ai-data-science-ai-cloud-sundays-2026-12-20/); [Data Science-AI-Cloud Sundays](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-data-science-ai-cloud-sundays-2026-12-27/)
 - Piotr Ablewski | WFAiIS UMK ([LinkedIn](https://www.linkedin.com/in/piotr-ablewski-640489222/)) at [From Prompting to Orchestration: Hands-On Agentic AI in Google Antigravity](https://gdg.community.dev/events/details/google-gdg-torun-presents-from-prompting-to-orchestration-hands-on-agentic-ai-in-google-antigravity/)
-- Rizky Ramadhan | Tech Builder and Yapper, Tech Company ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Rizky%20Ramadhan%20Tech%20Company)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
 - Ruchi Kansal Gupta | Partnerships & Executive Programs, Monamedia ([LinkedIn](https://www.linkedin.com/in/ruchikansalgupta/)) at [Virtual Talks - From GPUs to Agents: Building on Google Cloud and NVIDIA](https://gdg.community.dev/events/details/google-gdg-queens-presents-virtual-talks-from-gpus-to-agents-building-on-google-cloud-and-nvidia/)
-- S. Bhavana Shree | Campus Lead, GDG DCE ([LinkedIn](https://www.linkedin.com/in/s-bhavana-shree-b88b21388?utm_source=share_via&utm_content=profile&utm_medium=member_android)) at [Python Basics: Zero to First Code | GDG on Campus DCE](https://gdg.community.dev/events/details/google-gdg-on-campus-dhanalakshmi-college-of-engineering-chennai-india-presents-python-basics-zero-to-first-code-gdg-on-campus-dce/)
-- Samuel Ishak Putra | Marcomm Manager, Indonesia, Logitech ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Samuel%20Ishak%20Putra%20Logitech)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
-- Sandhika Galih | Co-Founder at WPU.id, WPU.id ([LinkedIn](https://www.linkedin.com/in/sandhikagalih)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
 - Sarmad Gardezi | Sr. Cloud Engineer, TrickleUp ([LinkedIn](https://www.linkedin.com/in/sarmadgardezi)) at [Beyond Code: App Development & Game Development](https://gdg.community.dev/events/details/google-gdg-on-campus-fatima-jinnah-women-university-rawalpindi-pakistan-presents-beyond-code-app-development-amp-game-development/)
-- Steffan Boodhoo | CTO, Innovatech Enterprises LTD ([LinkedIn](https://www.linkedin.com/in/steffanboodhoo/)) at [DevFest Port-of-Spain 2026](https://gdg.community.dev/events/details/google-gdg-port-of-spain-presents-devfest-port-of-spain-2026/)
-- Theresa Tjandrawinata | Founder, Yapp Creators ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Theresa%20Tjandrawinata%20Yapp%20Creators)) at [Devfest Bandung 2026 : Tech Meets Human](https://gdg.community.dev/events/details/google-gdg-bandung-presents-devfest-bandung-2026-tech-meets-human/)
 - Vasilika Klimova | Technical Product Manager, Ippon Technologies ([LinkedIn](https://www.linkedin.com/in/likita)) at [The Future of Web Development: A Hands-On Journey](https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-textile-technology-berhampore-india-presents-the-future-of-web-development-a-hands-on-journey-1/)
-- Whitney Griffith | CEO, CapitalWhit ([LinkedIn](https://www.linkedin.com/in/whitneygriffith/)) at [DevFest Port-of-Spain 2026](https://gdg.community.dev/events/details/google-gdg-port-of-spain-presents-devfest-port-of-spain-2026/)
 - William McLean | CTO, @ Glitnir Ticketing ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=William%20McLean%20%40%20Glitnir%20Ticketing)) at [Virtual Talks - From GPUs to Agents: Building on Google Cloud and NVIDIA](https://gdg.community.dev/events/details/google-gdg-queens-presents-virtual-talks-from-gpus-to-agents-building-on-google-cloud-and-nvidia/)
 - Yesid Lazaro | Software Engineer | Android Developer, Globant ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Yesid%20Lazaro%20Globant)) at [Informal Meetup - Virtual](https://gdg.community.dev/events/details/google-gdg-sincelejo-presents-informal-meetup-virtual-2026-12-24/)
 - Yossef Alkhateeb | Customer Engineer, CNTXT ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Yossef%20Alkhateeb%20CNTXT)) at [Agents in 2026: What Actually Works (Online)](https://gdg.community.dev/events/details/google-gdg-cloud-riyadh-presents-agents-in-2026-what-actually-works-online/)
