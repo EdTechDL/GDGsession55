@@ -1,17 +1,11 @@
-# GDG events, Dec 20 to Jan 03
+# GDG events, Dec 21 to Jan 04
 
-Generated Sun Dec 20, 2026 10:55 AM ET. 0 in person nearby, 40 online, 3 new since the last check.
+Generated Mon Dec 21, 2026 3:00 PM ET. 0 in person nearby, 32 online, 1 new since the last check.
 
 ## New since the last check
 
-- **Sun Dec 20, 2026 at 9:00 AM ET** **NEW**: [Introduction to Foundation Models: Online Workshop](https://gdg.community.dev/events/details/google-gdg-on-campus-higher-school-of-communication-of-tunis-supcom-ariana-tunisia-presents-introduction-to-foundation-models-online-workshop/)  
-  GDG on Campus Higher school of communication of tunis, Sup'Com - Ariana, Tunisia | Ariana, Gabès Governorate, TN | Free registration
-- **Sun Dec 20, 2026 at 12:30 PM ET** **NEW**: [GDGC METU New Year’s Celebration 🎄✨](https://gdg.community.dev/events/details/google-gdg-on-campus-middle-east-technical-university-ankara-turkiye-presents-gdgc-metu-new-years-celebration/) (hybrid, also online)  
-  GDG on Campus Middle East Technical University - Ankara, Türkiye | Zenith, Çankaya, Ankara, TR | Free registration
-- **Sat Jan 02, 2027 at 11:00 AM ET** **NEW**: [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/)  
-  GDG Ahlen | Ahlen, NRW, DE | Free registration  
-  speaker: Anna Muzykina | Technical Founder & CEO • Serverpod Developer Expert, Proofa ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Anna%20Muzykina%20Proofa))  
-  host: Denys Doroshev | Co-founder & COO @ Proofa, GDG Ahlen Organizer ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Denys%20Doroshev%20GDG%20Ahlen%20Organizer))
+- **Wed Dec 23, 2026 at 2:00 PM ET** **NEW**: [GDGoC Info Session: What Changed, What Stayed, and What’s Next](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-uyo-uyo-nigeria-presents-gdgoc-info-session-what-changed-what-stayed-and-whats-next/)  
+  GDG on Campus University of Uyo - Uyo, Nigeria | Uyo, Akwa Ibom State, NG | Free registration
 
 ## In person: Ontario (Windsor to Ottawa) and Michigan
 
@@ -19,25 +13,6 @@ Nothing in the window.
 
 ## Online (starting 8 am to 9 pm ET)
 
-- **Sun Dec 20, 2026 at 8:30 AM ET**: [TLE & Chill  Contest](https://gdg.community.dev/events/details/google-gdg-on-campus-asansol-engineering-college-asansol-india-presents-tle-amp-chill-contest/)  
-  GDG on Campus Asansol Engineering College - Asansol, India | Asansol, West Bengal, IN | Free registration
-- **Sun Dec 20, 2026 at 9:00 AM ET** **NEW**: [Introduction to Foundation Models: Online Workshop](https://gdg.community.dev/events/details/google-gdg-on-campus-higher-school-of-communication-of-tunis-supcom-ariana-tunisia-presents-introduction-to-foundation-models-online-workshop/)  
-  GDG on Campus Higher school of communication of tunis, Sup'Com - Ariana, Tunisia | Ariana, Gabès Governorate, TN | Free registration
-- **Sun Dec 20, 2026 at 10:00 AM ET**: [Exploring AI for Beginners](https://gdg.community.dev/events/details/google-gdg-lethbridge-presents-exploring-ai-for-beginners/)  
-  GDG Lethbridge | Lethbridge, AB, CA | Free registration
-- **Sun Dec 20, 2026 at 11:00 AM ET**: [Virtual DevFest Türkiye with Google Developer Communities](https://gdg.community.dev/events/details/google-gdg-on-campus-middle-east-technical-university-northern-cyprus-campus-guzelyurt-kalkanli-presents-virtual-devfest-turkiye-with-google-developer-communities/)  
-  GDG on Campus Middle East Technical University, Northern Cyprus Campus - Guzelyurt, Kalkanlı | Guzelyurt, Çorum, TR | Free registration
-- **Sun Dec 20, 2026 at 11:00 AM ET**: [GDG Hamilton: 2026 Shipped, 2027 Loading...](https://gdg.community.dev/events/details/google-gdg-hamilton-presents-gdg-hamilton-2026-shipped-2027-loading/)  
-  GDG Hamilton | Hamilton, ON, CA | Free registration with Bevy Virtual Conference
-- **Sun Dec 20, 2026 at 12:00 PM ET**: [Build with AI: Data Science-AI-Cloud Sundays](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-build-with-ai-data-science-ai-cloud-sundays-2026-12-20/)  
-  GDG Cloud Kaduna | Kaduna, Kaduna State, NG | Free registration  
-  host: Peter Okwukogu | Google Developer Expert (GDE) for Data Cloud, CoLab Innovation Hub ([LinkedIn](https://www.linkedin.com/in/ipablo26/))
-- **Sun Dec 20, 2026 at 12:30 PM ET** **NEW**: [GDGC METU New Year’s Celebration 🎄✨](https://gdg.community.dev/events/details/google-gdg-on-campus-middle-east-technical-university-ankara-turkiye-presents-gdgc-metu-new-years-celebration/) (hybrid, also online)  
-  GDG on Campus Middle East Technical University - Ankara, Türkiye | Zenith, Çankaya, Ankara, TR | Free registration
-- **Sun Dec 20, 2026 at 1:00 PM ET**: [Into the Cloud - Explore GCP](https://gdg.community.dev/events/details/google-gdg-on-campus-institut-superieur-des-arts-multimedia-manouba-tunisia-presents-into-the-cloud-explore-gcp/)  
-  GDG on Campus Institut Supérieur des Arts Multimédia - Manouba, Tunisia | Manouba, Manouba, TN | Free registration
-- **Sun Dec 20, 2026 at 2:00 PM ET**: [Designing For Trust - Understanding how your choices influence your Users](https://gdg.community.dev/events/details/google-gdg-on-campus-nnamdi-azikiwe-university-awka-nigeria-presents-designing-for-trust-understanding-how-your-choices-influence-your-users/)  
-  GDG on Campus Nnamdi Azikiwe University - Awka, Nigeria | Awka, Anambra, NG | Free registration
 - **Mon Dec 21, 2026 at 9:00 AM ET**: [Taller DAD](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-dad/)  
   GDG on Campus UCAM - Murcia, Spain | UCAM Catholic University of Murcia, Murcia, ES | Free registration  
   speaker: Irene Yago | GDG UCAM ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Irene%20Yago%20GDG%20UCAM))  
@@ -81,6 +56,8 @@ Nothing in the window.
   GDG on Campus Kastamonu University - Kastamonu, Türkiye | Kastamonu, Kastamonu, TR | Free registration
 - **Wed Dec 23, 2026 at 11:00 AM ET**: [Android AppFunctions: Exposing Your App to AI Agents](https://gdg.community.dev/events/details/google-gdg-saint-john-presents-android-appfunctions-exposing-your-app-to-ai-agents/)  
   GDG Saint John | Saint John, NB, CA | Free registration
+- **Wed Dec 23, 2026 at 2:00 PM ET** **NEW**: [GDGoC Info Session: What Changed, What Stayed, and What’s Next](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-uyo-uyo-nigeria-presents-gdgoc-info-session-what-changed-what-stayed-and-whats-next/)  
+  GDG on Campus University of Uyo - Uyo, Nigeria | Uyo, Akwa Ibom State, NG | Free registration
 - **Thu Dec 24, 2026 at 12:00 PM ET**: [#136-th Event ✨ Built with AI & Cloud Workshop](https://gdg.community.dev/events/details/google-gdg-cloud-sarajevo-presents-136-th-event-built-with-ai-amp-cloud-workshop/) (hybrid, also online)  
   GDG Cloud Sarajevo | COSMOHUB Coworking space | Virtual Office | Meeting Rooms, Sarajevo, Federation of B&H, BA | Free registration  
   speaker: Kemal Cholovich | Community Lead, Organizer, GDG Cloud Sarajevo ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Kemal%20Cholovich%20GDG%20Cloud%20Sarajevo))
@@ -122,7 +99,7 @@ Nothing in the window.
 - **Fri Jan 01, 2027 at 8:00 AM ET**: [GDG Columbus: Shots On Goal](https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-01/)  
   GDG Columbus | Columbus, OH, US | Free registration  
   host: Pete Gordon ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Pete%20Gordon))
-- **Sat Jan 02, 2027 at 11:00 AM ET** **NEW**: [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/)  
+- **Sat Jan 02, 2027 at 11:00 AM ET**: [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/)  
   GDG Ahlen | Ahlen, NRW, DE | Free registration  
   speaker: Anna Muzykina | Technical Founder & CEO • Serverpod Developer Expert, Proofa ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Anna%20Muzykina%20Proofa))  
   host: Denys Doroshev | Co-founder & COO @ Proofa, GDG Ahlen Organizer ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Denys%20Doroshev%20GDG%20Ahlen%20Organizer))
@@ -144,7 +121,7 @@ Nothing in the window.
 - Osaf Ahmed | Senior Android & TV Developer, Invicttus ([LinkedIn](https://www.linkedin.com/in/osaf-ahmed-39b83923b)) at [Beyond Code: App Development & Game Development](https://gdg.community.dev/events/details/google-gdg-on-campus-fatima-jinnah-women-university-rawalpindi-pakistan-presents-beyond-code-app-development-amp-game-development/)
 - Pedro Diaz | Software Engineer, RedPlanetTribe ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Pedro%20Diaz%20RedPlanetTribe)) at [Thinking Days #2: De la pizarra al código](https://gdg.community.dev/events/details/google-gdg-quito-presents-thinking-days-2-de-la-pizarra-al-codigo/)
 - Pete Gordon ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Pete%20Gordon)) at [GDG Columbus: Shots On Goal](https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2026-12-25/); [GDG Columbus: Shots On Goal](https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-01/)
-- Peter Okwukogu | Google Developer Expert (GDE) for Data Cloud, CoLab Innovation Hub ([LinkedIn](https://www.linkedin.com/in/ipablo26/)) at [Build with AI: Data Science-AI-Cloud Sundays](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-build-with-ai-data-science-ai-cloud-sundays-2026-12-20/); [Data Science-AI-Cloud Sundays](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-data-science-ai-cloud-sundays-2026-12-27/)
+- Peter Okwukogu | Google Developer Expert (GDE) for Data Cloud, CoLab Innovation Hub ([LinkedIn](https://www.linkedin.com/in/ipablo26/)) at [Data Science-AI-Cloud Sundays](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-data-science-ai-cloud-sundays-2026-12-27/)
 - Piotr Ablewski | WFAiIS UMK ([LinkedIn](https://www.linkedin.com/in/piotr-ablewski-640489222/)) at [From Prompting to Orchestration: Hands-On Agentic AI in Google Antigravity](https://gdg.community.dev/events/details/google-gdg-torun-presents-from-prompting-to-orchestration-hands-on-agentic-ai-in-google-antigravity/)
 - Ruchi Kansal Gupta | Partnerships & Executive Programs, Monamedia ([LinkedIn](https://www.linkedin.com/in/ruchikansalgupta/)) at [Virtual Talks - From GPUs to Agents: Building on Google Cloud and NVIDIA](https://gdg.community.dev/events/details/google-gdg-queens-presents-virtual-talks-from-gpus-to-agents-building-on-google-cloud-and-nvidia/)
 - Sarmad Gardezi | Sr. Cloud Engineer, TrickleUp ([LinkedIn](https://www.linkedin.com/in/sarmadgardezi)) at [Beyond Code: App Development & Game Development](https://gdg.community.dev/events/details/google-gdg-on-campus-fatima-jinnah-women-university-rawalpindi-pakistan-presents-beyond-code-app-development-amp-game-development/)

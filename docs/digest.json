@@ -1,210 +1,9 @@
 {
-  "generated": "2026-12-20T10:55:29.054367-05:00",
-  "window_start": "2026-12-20",
-  "window_end": "2027-01-03",
+  "generated": "2026-12-21T15:00:55.910070-05:00",
+  "window_start": "2026-12-21",
+  "window_end": "2027-01-04",
   "in_person": [],
   "online": [
-    {
-      "id": 138320,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "TLE & Chill  Contest",
-      "chapter": "GDG on Campus Asansol Engineering College - Asansol, India",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-asansol-engineering-college-asansol-india/",
-      "where": "Asansol, West Bengal, IN",
-      "country": "IN",
-      "start_local": "2026-12-20T08:30:00-05:00",
-      "end_local": "2026-12-20T11:30:00-05:00",
-      "when": "Sun Dec 20, 2026 at 8:30 AM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "The TLE & Chill Code Contest invites coders of all levels to tackle exciting challenges on Codeforces. It's a fun, relaxed event ideal for beginners looking to learn and pros eager to showcase their skills. Enhance your coding prowess while connecting with fellow enthusiasts. Bring your laptop and join the ultimate coding adventure. RSVP now to secure your spot!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-asansol-engineering-college-asansol-india-presents-tle-amp-chill-contest/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 138331,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Introduction to Foundation Models: Online Workshop",
-      "chapter": "GDG on Campus Higher school of communication of tunis, Sup'Com - Ariana, Tunisia",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-higher-school-of-communication-of-tunis-supcom-ariana-tunisia/",
-      "where": "Ariana, Gabès Governorate, TN",
-      "country": "TN",
-      "start_local": "2026-12-20T09:00:35-05:00",
-      "end_local": "2026-12-20T10:30:35-05:00",
-      "when": "Sun Dec 20, 2026 at 9:00 AM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Join an engaging online workshop to explore foundation models, a key aspect of modern AI. Industry experts discuss their impact on technology and how you can start using them. Ideal for enthusiasts eager to expand their knowledge and skills in AI development. Register now and connect with like-minded peers.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-school-of-communication-of-tunis-supcom-ariana-tunisia-presents-introduction-to-foundation-models-online-workshop/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 133913,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Exploring AI for Beginners",
-      "chapter": "GDG Lethbridge",
-      "chapter_url": "https://gdg.community.dev/gdg-lethbridge/",
-      "where": "Lethbridge, AB, CA",
-      "country": "CA",
-      "start_local": "2026-12-20T10:00:00-05:00",
-      "end_local": "2026-12-20T11:00:00-05:00",
-      "when": "Sun Dec 20, 2026 at 10:00 AM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "Build with AI",
-        "Tech Talk / Meetup",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "\"Exploring AI for Beginners\" is a workshop for those new to artificial intelligence. Learn basics like machine learning and data science with interactive discussions. No experience necessary. Connect with fellow enthusiasts, ask questions, and get tips for further learning. Discover AI's impact and start your journey today.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-lethbridge-presents-exploring-ai-for-beginners/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 137612,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Virtual DevFest Türkiye with Google Developer Communities",
-      "chapter": "GDG on Campus Middle East Technical University, Northern Cyprus Campus - Guzelyurt, Kalkanlı",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-middle-east-technical-university-northern-cyprus-campus-guzelyurt-kalkanli/",
-      "where": "Guzelyurt, Çorum, TR",
-      "country": "TR",
-      "start_local": "2026-12-20T11:00:00-05:00",
-      "end_local": "2026-12-20T12:00:00-05:00",
-      "when": "Sun Dec 20, 2026 at 11:00 AM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Virtual DevFest unites Google Developer communities across Turkey for a day of innovation. Attendees will enjoy hands-on workshops and inspiring talks from industry leaders. It's a unique opportunity to connect, learn, and grow in the tech world. Reserve your spot and join the future of technology.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-middle-east-technical-university-northern-cyprus-campus-guzelyurt-kalkanli-presents-virtual-devfest-turkiye-with-google-developer-communities/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 137736,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "GDG Hamilton: 2026 Shipped, 2027 Loading...",
-      "chapter": "GDG Hamilton",
-      "chapter_url": "https://gdg.community.dev/gdg-hamilton/",
-      "where": "Hamilton, ON, CA",
-      "country": "CA",
-      "start_local": "2026-12-20T11:00:14-05:00",
-      "end_local": "2026-12-20T11:45:14-05:00",
-      "when": "Sun Dec 20, 2026 at 11:00 AM ET",
-      "registration": "Free registration with Bevy Virtual Conference",
-      "tags": [
-        "AI",
-        "AI - Gemini",
-        "Community Building"
-      ],
-      "blurb": "Look back at GDG Hamilton's 2026, get a first look at 2027, and vote on what we build next. 45 minutes, online, free.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-hamilton-presents-gdg-hamilton-2026-shipped-2027-loading/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 111969,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Build with AI: Data Science-AI-Cloud Sundays",
-      "chapter": "GDG Cloud Kaduna",
-      "chapter_url": "https://gdg.community.dev/gdg-cloud-kaduna/",
-      "where": "Kaduna, Kaduna State, NG",
-      "country": "NG",
-      "start_local": "2026-12-20T12:00:00-05:00",
-      "end_local": "2026-12-20T14:00:00-05:00",
-      "when": "Sun Dec 20, 2026 at 12:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "Google Cloud",
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "Join us for a special Build with AI session, an exciting deep dive into \"Cloud-Native Data Science for Beginners\". In th...",
-      "url": "https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-build-with-ai-data-science-ai-cloud-sundays-2026-12-20/",
-      "new": false,
-      "people": [
-        {
-          "name": "Peter Okwukogu",
-          "role": "host",
-          "title": "Google Developer Expert (GDE) for Data Cloud",
-          "company": "CoLab Innovation Hub",
-          "linkedin": "https://www.linkedin.com/in/ipablo26/",
-          "linkedin_exact": true,
-          "twitter": "ipablo26"
-        }
-      ]
-    },
-    {
-      "id": 138325,
-      "kind": "online",
-      "audience_type": "HYBRID",
-      "title": "GDGC METU New Year’s Celebration 🎄✨",
-      "chapter": "GDG on Campus Middle East Technical University - Ankara, Türkiye",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-middle-east-technical-university-ankara-turkiye/",
-      "where": "Zenith, Çankaya, Ankara, TR",
-      "country": "TR",
-      "start_local": "2026-12-20T12:30:29-05:00",
-      "end_local": "2026-12-20T15:22:29-05:00",
-      "when": "Sun Dec 20, 2026 at 12:30 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Community Building",
-        "Networking"
-      ],
-      "blurb": "Join a cozy New Year's celebration to end the year on a high note with games, laughter, and festive moments. Connect with fellow members, reflect on achievements, and make unforgettable memories together. It's a perfect opportunity to relax and enjoy good company as you welcome the new year with positive vibes.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-middle-east-technical-university-ankara-turkiye-presents-gdgc-metu-new-years-celebration/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 138243,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Into the Cloud - Explore GCP",
-      "chapter": "GDG on Campus Institut Supérieur des Arts Multimédia - Manouba, Tunisia",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-institut-superieur-des-arts-multimedia-manouba-tunisia/",
-      "where": "Manouba, Manouba, TN",
-      "country": "TN",
-      "start_local": "2026-12-20T13:00:00-05:00",
-      "end_local": "2026-12-20T15:00:00-05:00",
-      "when": "Sun Dec 20, 2026 at 1:00 PM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Join GDG on Campus ISAMM for 'Into the Cloud – Explore GCP,' an online workshop introducing Google Cloud Platform for AI and data science. Led by GDG Monastir organizer Rayen Marzouk, this session is perfect for aspiring cloud enthusiasts. Tune in on Sunday, December 20, 2026, at 7:00 PM to start your cloud journey.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-institut-superieur-des-arts-multimedia-manouba-tunisia-presents-into-the-cloud-explore-gcp/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 138116,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Designing For Trust - Understanding how your choices influence your Users",
-      "chapter": "GDG on Campus Nnamdi Azikiwe University - Awka, Nigeria",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-nnamdi-azikiwe-university-awka-nigeria/",
-      "where": "Awka, Anambra, NG",
-      "country": "NG",
-      "start_local": "2026-12-20T14:00:00-05:00",
-      "end_local": "2026-12-20T15:00:00-05:00",
-      "when": "Sun Dec 20, 2026 at 2:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Accessibility",
-        "Tech Talk / Meetup",
-        "UX / UI Design"
-      ],
-      "blurb": "Understanding how your choices influence your Users",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-nnamdi-azikiwe-university-awka-nigeria-presents-designing-for-trust-understanding-how-your-choices-influence-your-users/",
-      "new": false,
-      "people": []
-    },
     {
       "id": 137853,
       "kind": "online",
@@ -428,12 +227,13 @@
       "when": "Mon Dec 21, 2026 at 5:00 PM ET",
       "registration": "Free registration",
       "tags": [
+        "AI",
         "AI - AI Studio",
         "AI - Gemini",
         "AI - Gemini Enterprise Agent Platform",
         "AI - Gemma",
-        "Build with AI",
-        "DevFest"
+        "Google Cloud",
+        "Workshop / hands-on session"
       ],
       "blurb": "Participe de uma live exclusiva sobre o desenvolvimento do app oficial do DevFest São José dos Campos. O evento aborda desde o planejamento até o deploy com Gemini 4 Neon via AI Studio e Nano Banana 3, destacando suas inovações. Ideal para entusiastas de tecnologia que desejam aprender e se inspirar. Não perca em 22/12 às 19h. #GDGSJC #InovaçãoNoDesenvolvimento",
       "url": "https://gdg.community.dev/events/details/google-gdg-sao-jose-dos-campos-presents-do-zero-ao-deploy-desenvolvimento-do-app-do-devfest-com-gemini-4-neon-no-google-ai-studio/",
@@ -673,6 +473,27 @@
       "blurb": "Join Nav Singh, Google Developer Expert, on December 23, 2026, to explore AI transformations in Android apps. Learn to integrate agent-ready features with Kotlin and AppFunctions. Perfect for developers looking to innovate. Register now and bring your questions for an engaging Q&A.",
       "url": "https://gdg.community.dev/events/details/google-gdg-saint-john-presents-android-appfunctions-exposing-your-app-to-ai-agents/",
       "new": false,
+      "people": []
+    },
+    {
+      "id": 138425,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "GDGoC Info Session: What Changed, What Stayed, and What’s Next",
+      "chapter": "GDG on Campus University of Uyo - Uyo, Nigeria",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-university-of-uyo-uyo-nigeria/",
+      "where": "Uyo, Akwa Ibom State, NG",
+      "country": "NG",
+      "start_local": "2026-12-23T14:00:00-05:00",
+      "end_local": "2026-12-23T15:00:00-05:00",
+      "when": "Wed Dec 23, 2026 at 2:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "Tech Talk / Meetup"
+      ],
+      "blurb": "The Info Session webinar offers insights into the growth of GDG on Campus UNIUYO through the experiences of past leaders and the plans of the current Chapter Lead. As the first public event of the new tenure, attendees will learn about the chapter's history, future goals, and how to get involved. Ideal for members eager to see where the chapter is headed.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-uyo-uyo-nigeria-presents-gdgoc-info-session-what-changed-what-stayed-and-whats-next/",
+      "new": true,
       "people": []
     },
     {
@@ -1151,7 +972,7 @@
       ],
       "blurb": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps\nOrchestrate cooperating AI agents on Serverpod using Google ADK patterns, the Agent2Agent (A2A v1.0) protocol, and native generative UI cards with A2UI v1.0—far beyond plain text chatbots!\nWeek 3: Multi-Agent Orchestration with ADK, A2A & Native A2UI",
       "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/",
-      "new": true,
+      "new": false,
       "people": [
         {
           "name": "Anna Muzykina",
@@ -1439,11 +1260,6 @@
       "linkedin_exact": true,
       "twitter": "ipablo26",
       "events": [
-        {
-          "title": "Build with AI: Data Science-AI-Cloud Sundays",
-          "url": "https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-build-with-ai-data-science-ai-cloud-sundays-2026-12-20/",
-          "when": "Sun Dec 20, 2026 at 12:00 PM ET"
-        },
         {
           "title": "Data Science-AI-Cloud Sundays",
           "url": "https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-data-science-ai-cloud-sundays-2026-12-27/",
