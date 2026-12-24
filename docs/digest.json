@@ -1,156 +1,9 @@
 {
-  "generated": "2026-12-23T12:41:16.873741-05:00",
-  "window_start": "2026-12-23",
-  "window_end": "2027-01-06",
+  "generated": "2026-12-24T12:30:05.674657-05:00",
+  "window_start": "2026-12-24",
+  "window_end": "2027-01-07",
   "in_person": [],
   "online": [
-    {
-      "id": 138059,
-      "kind": "online",
-      "audience_type": "HYBRID",
-      "title": "[86회] 글로벌 IT 전문가와 킹고인의 만남 시즌 2 여든여섯 번째 만남",
-      "chapter": "GDG on Campus Sungkyunkwan University - Seoul, South Korea",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-sungkyunkwan-university-seoul-south-korea/",
-      "where": "성균관대학교 자연과학캠퍼스, 수원시, Seoul, KR",
-      "country": "KR",
-      "start_local": "2026-12-22T20:30:00-05:00",
-      "end_local": "2026-12-23T00:00:00-05:00",
-      "when": "Tue Dec 22, 2026 at 8:30 PM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "12월 23일, LINE Plus 소프트웨어 엔지니어 신정원 님과 함께하는 “다국어 Production RAG 구축기 - 단일 프로젝트에서 공통 플랫폼으로” 하이브리드 강연에 참여하세요. 다국어 문서 전처리, 청크 구성, 프로젝트별 검색 범위 격리 등 실제 RAG 플랫폼 구축 및 확장 경험을 함께 나눕니다. 온라인과 성균관대학교에서 진행되며, 현장 참석자에게는 간단한 점심이 제공됩니다. 사전 등록 필수",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sungkyunkwan-university-seoul-south-korea-presents-86hoe-geulrobeol-it-jeonmungawa-kinggoinyi-mannam-sijeun-2-yeodeunyeoseos-beonjjae-mannam/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 138547,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Inside GenAI : How does chatGPT work ?",
-      "chapter": "GDG on Campus National Institute of Technology - Rourkela, India",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-national-institute-of-technology-rourkela-india/",
-      "where": "Rourkela, Odisha, IN",
-      "country": "IN",
-      "start_local": "2026-12-23T10:00:00-05:00",
-      "end_local": "2026-12-23T11:00:00-05:00",
-      "when": "Wed Dec 23, 2026 at 10:00 AM ET",
-      "registration": "Free registration with Bevy Virtual Conference",
-      "tags": [
-        "AI",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "Join us on December 23, 2026, at 6:30 PM for an in-depth exploration of Generative AI, featuring insights into how tools like ChatGPT function. Discover key concepts such as LLMs, tokenization, embeddings, transformers, and the attention mechanism. Perfect for AI newcomers and the curious, this session reveals the technology driving modern AI advancements. Access via meet.google.com/rtw-intc-ied.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-national-institute-of-technology-rourkela-india-presents-inside-genai-how-does-chatgpt-work/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 138225,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Yapay Zeka ile ATS Uyumlu CV ve Kariyer Planlama",
-      "chapter": "GDG on Campus Kastamonu University - Kastamonu, Türkiye",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-kastamonu-university-kastamonu-turkiye/",
-      "where": "Kastamonu, Kastamonu, TR",
-      "country": "TR",
-      "start_local": "2026-12-23T11:00:00-05:00",
-      "end_local": "2026-12-23T13:00:00-05:00",
-      "when": "Wed Dec 23, 2026 at 11:00 AM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "Conference",
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "Join GDG on Campus Kastamonu University for a transformative event with HR Manager and Coach Zeynep Köreken Dartıcı. Discover how to craft AI-enhanced, ATS-compatible resumes and effective career plans. This online event takes place on December 23 at 19.00 via Google Meet. Enhance your career prospects with cutting-edge insights. Open to all aspiring professionals!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-kastamonu-university-kastamonu-turkiye-presents-yapay-zeka-ile-ats-uyumlu-cv-ve-kariyer-planlama/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 138207,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Android AppFunctions: Exposing Your App to AI Agents",
-      "chapter": "GDG Saint John",
-      "chapter_url": "https://gdg.community.dev/gdg-saint-john/",
-      "where": "Saint John, NB, CA",
-      "country": "CA",
-      "start_local": "2026-12-23T11:00:19-05:00",
-      "end_local": "2026-12-23T12:00:19-05:00",
-      "when": "Wed Dec 23, 2026 at 11:00 AM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "Android",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "Join Nav Singh, Google Developer Expert, on December 23, 2026, to explore AI transformations in Android apps. Learn to integrate agent-ready features with Kotlin and AppFunctions. Perfect for developers looking to innovate. Register now and bring your questions for an engaging Q&A.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-saint-john-presents-android-appfunctions-exposing-your-app-to-ai-agents/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 138444,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Xmas Hackathon: The holidays tech challenge",
-      "chapter": "GDG on Campus Université Catholique de Bukavu - Bukavu, Democratic Republic of the Congo",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-universite-catholique-de-bukavu-bukavu-democratic-republic-of-the-congo/",
-      "where": "Bukavu, South-Kivu, CD",
-      "country": "CD",
-      "start_local": "2026-12-23T13:30:00-05:00",
-      "end_local": "2026-12-23T14:30:00-05:00",
-      "when": "Wed Dec 23, 2026 at 1:30 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Android",
-        "Angular",
-        "Build with AI",
-        "Career Development",
-        "Certification Study Group",
-        "Firebase",
-        "Flutter",
-        "Get Certified",
-        "Hackathon"
-      ],
-      "blurb": "Join the Xmas Hackathon by GDG on Campus UCB! Open to all levels, choose between a Beginner Challenge to test fundamentals or the Builder Jam to enhance projects. Gain skills, earn awards, and possibly see your work in use. Register now and end the year by turning ideas into concrete achievements.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-universite-catholique-de-bukavu-bukavu-democratic-republic-of-the-congo-presents-xmas-hackathon-the-holidays-tech-challenge-1/",
-      "new": false,
-      "people": [
-        {
-          "name": "Merlin Lubambo",
-          "role": "speaker",
-          "title": "Organizer",
-          "company": "GDG on Campus UCB",
-          "linkedin": "https://www.linkedin.com/in/merlin-lubambo-97b2b6336",
-          "linkedin_exact": true,
-          "twitter": "Merlin_Lubambo"
-        }
-      ]
-    },
-    {
-      "id": 138425,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "GDGoC Info Session: What Changed, What Stayed, and What’s Next",
-      "chapter": "GDG on Campus University of Uyo - Uyo, Nigeria",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-university-of-uyo-uyo-nigeria/",
-      "where": "Uyo, Akwa Ibom State, NG",
-      "country": "NG",
-      "start_local": "2026-12-23T14:00:00-05:00",
-      "end_local": "2026-12-23T15:00:00-05:00",
-      "when": "Wed Dec 23, 2026 at 2:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "The Info Session webinar offers insights into the growth of GDG on Campus UNIUYO through the experiences of past leaders and the plans of the current Chapter Lead. As the first public event of the new tenure, attendees will learn about the chapter's history, future goals, and how to get involved. Ideal for members eager to see where the chapter is headed.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-uyo-uyo-nigeria-presents-gdgoc-info-session-what-changed-what-stayed-and-whats-next/",
-      "new": false,
-      "people": []
-    },
     {
       "id": 138508,
       "kind": "online",
@@ -167,7 +20,7 @@
       "tags": [],
       "blurb": "Join our online event and share your tech challenges and triumphs. Connect with developers, gain feedback, and be inspired by development experiences. Perfect for anyone in tech looking to learn and network. Register now!",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-osaka-metropolitan-university-osaka-japan-presents-gdgoc-omu-open-studio-1/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -201,6 +54,43 @@
           "title": "Community Lead, Organizer",
           "company": "GDG Cloud Sarajevo",
           "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Kemal%20Cholovich%20GDG%20Cloud%20Sarajevo",
+          "linkedin_exact": false,
+          "twitter": ""
+        }
+      ]
+    },
+    {
+      "id": 138586,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "How to Study in the AI Era",
+      "chapter": "GDG on Campus Al-Azhar University - Cairo, Egypt",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-al-azhar-university-cairo-egypt/",
+      "where": "Cairo, Cairo, EG",
+      "country": "EG",
+      "start_local": "2026-12-24T13:00:00-05:00",
+      "end_local": "2026-12-24T16:00:00-05:00",
+      "when": "Thu Dec 24, 2026 at 1:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI",
+        "AI - Gemini",
+        "Build with AI",
+        "Career Development",
+        "Community Building",
+        "Get Certified",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "Join an exciting session on transforming study habits with AI. Discover how AI can enhance your learning experience and efficiency. Ideal for students passionate about technology, this event offers a glimpse into the future of education. Don't miss the chance to learn and network with like-minded peers. RSVP now to secure your spot!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-azhar-university-cairo-egypt-presents-how-to-study-in-the-ai-era/",
+      "new": true,
+      "people": [
+        {
+          "name": "Abd-Elhamed Ebrahem",
+          "role": "speaker",
+          "title": "AI Head",
+          "company": "GDG on Campus Al-Azhar",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Abd-Elhamed%20Ebrahem%20GDG%20on%20Campus%20Al-Azhar",
           "linkedin_exact": false,
           "twitter": ""
         }
@@ -247,6 +137,35 @@
           "twitter": ""
         }
       ]
+    },
+    {
+      "id": 138584,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Cloud DevFest 2026 - Buildathon",
+      "chapter": "GDG CLOUD Islamabad",
+      "chapter_url": "https://gdg.community.dev/gdg-cloud-islamabad/",
+      "where": "Islamabad Hotel, Islamabad, Islamabad, PK",
+      "country": "PK",
+      "start_local": "2026-12-24T20:00:00-05:00",
+      "end_local": "2027-01-24T02:00:00-05:00",
+      "when": "Thu Dec 24, 2026 at 8:00 PM ET",
+      "registration": "External registration",
+      "tags": [
+        "AI",
+        "AI - AI Studio",
+        "AI - Gemini",
+        "Conference",
+        "DevFest",
+        "Firebase",
+        "Google Cloud",
+        "Hackathon",
+        "Tech Talk / Meetup"
+      ],
+      "blurb": "Cloud DevFest 2026 Buildathon in Islamabad invites developers, students, and tech enthusiasts to create projects using Google Cloud. Participants build innovative solutions in AI and cloud computing for a chance to win exclusive rewards and recognition. Showcase your creativity and technical skills in this solo competition organized by Google Developer Groups Cloud Islamabad.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-cloud-islamabad-presents-cloud-devfest-2026-buildathon/",
+      "new": true,
+      "people": []
     },
     {
       "id": 120261,
@@ -330,6 +249,27 @@
       ]
     },
     {
+      "id": 138599,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "A Very Merry Christmas at Hogwarts! 🪄",
+      "chapter": "GDG on Campus L.D. College of Engineering - Ahmedabad, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-ld-college-of-engineering-ahmedabad-india/",
+      "where": "Ahmedabad, Gujarat, IN",
+      "country": "IN",
+      "start_local": "2026-12-25T09:30:00-05:00",
+      "end_local": "2026-12-25T11:00:00-05:00",
+      "when": "Fri Dec 25, 2026 at 9:30 AM ET",
+      "registration": "Free registration",
+      "tags": [
+        "Tech Talk / Meetup"
+      ],
+      "blurb": "Experience a magical Christmas at GDGoC with a virtual Hogwarts evening. Enjoy the Sorting Ceremony, test your Harry Potter knowledge, and create a '2027 Vision Board.' Dress in festive or wizardly attire and join online on December 25 at 8:00 PM. Bring festive cheer, compete for house points, and dream big for the year ahead. Reserve your spot for an enchanting night of wonder and delight.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-ld-college-of-engineering-ahmedabad-india-presents-a-very-merry-christmas-at-hogwarts/",
+      "new": true,
+      "people": []
+    },
+    {
       "id": 138435,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -339,7 +279,7 @@
       "where": "Peshawar, Khyber Pakhtunkhwa, PK",
       "country": "PK",
       "start_local": "2026-12-25T11:00:00-05:00",
-      "end_local": "2026-12-25T12:00:00-05:00",
+      "end_local": "2026-12-29T12:00:00-05:00",
       "when": "Fri Dec 25, 2026 at 11:00 AM ET",
       "registration": "External registration",
       "tags": [
@@ -352,7 +292,17 @@
       "blurb": "BuildSprint 2026 is an online buildathon for developers, students, and tech enthusiasts to create AI-driven applications. Participants explore AI tools, build on Google Cloud Run, and showcase their projects. It's a solo event to innovate, solve problems, and learn. Top 5 projects win GDG merchandise. Registration and orientation happen on December 25, with final submissions due December 29, 2026.",
       "url": "https://gdg.community.dev/events/details/google-gdg-peshawar-presents-buildsprint-2026-build-deply-showcase/",
       "new": false,
-      "people": []
+      "people": [
+        {
+          "name": "Muhammad Haseeb",
+          "role": "speaker",
+          "title": "AI Engineer",
+          "company": "",
+          "linkedin": "https://www.linkedin.com/in/haseebai",
+          "linkedin_exact": true,
+          "twitter": ""
+        }
+      ]
     },
     {
       "id": 137638,
@@ -550,6 +500,35 @@
       "people": []
     },
     {
+      "id": 138559,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Tech Roadmap Workshop: Navigating Your Future",
+      "chapter": "GDG on Campus Higher Institute of Technological Studies of Rades - Ben Arous, Tunisia",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia/",
+      "where": "Ben Arous, Ben Arous Governorate, TN",
+      "country": "TN",
+      "start_local": "2026-12-28T13:00:00-05:00",
+      "end_local": "2026-12-28T14:30:16-05:00",
+      "when": "Mon Dec 28, 2026 at 1:00 PM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join the inaugural Tech Roadmap Workshop to discover steps for building a tech career. Engage in interactive sessions and connect with peers to set and achieve your tech goals. Secure your spot today to map your tech journey and connect with fellow enthusiasts. Take the first step towards your tech future!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-tech-roadmap-workshop-navigating-your-future/",
+      "new": true,
+      "people": [
+        {
+          "name": "Yassine Ben salem",
+          "role": "speaker",
+          "title": "Cybersecurity Content Creator & Ethical Hacking Trainer",
+          "company": "",
+          "linkedin": "https://www.linkedin.com/in/yassine-ben-salem-3678b2325/",
+          "linkedin_exact": true,
+          "twitter": ""
+        }
+      ]
+    },
+    {
       "id": 128681,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -612,6 +591,25 @@
           "twitter": ""
         }
       ]
+    },
+    {
+      "id": 138597,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "UI/UX Class 3: Basic Design Principles II",
+      "chapter": "GDG on Campus Indira Gandhi Delhi Technical University for Women - Delhi, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india/",
+      "where": "Delhi, Delhi, IN",
+      "country": "IN",
+      "start_local": "2026-12-30T09:30:06-05:00",
+      "end_local": "2026-12-30T10:30:06-05:00",
+      "when": "Wed Dec 30, 2026 at 9:30 AM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Explore color theory, typography, and strategic use of icons and images in this insightful event. Learn about color wheels, palettes, and emotional impact; discover effective font use, hierarchy, and readability. Ideal for designers and creatives seeking to enhance their visual communication skills.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india-presents-uiux-class-3-basic-design-principles-ii-1/",
+      "new": true,
+      "people": []
     },
     {
       "id": 126629,
@@ -718,9 +716,46 @@
           "twitter": ""
         }
       ]
+    },
+    {
+      "id": 138587,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "An Introduction to GDG On Campus Deen Dayal Upadhayaya Gorakhpur University",
+      "chapter": "GDG on Campus Deen Dayal Upadhyaya Gorakhpur University - Gorakhpur, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-deen-dayal-upadhyaya-gorakhpur-university-gorakhpur-india/",
+      "where": "Gorakhpur, Uttar Pradesh, IN",
+      "country": "IN",
+      "start_local": "2027-01-03T10:30:00-05:00",
+      "end_local": "2027-01-03T11:30:00-05:00",
+      "when": "Sun Jan 03, 2027 at 10:30 AM ET",
+      "registration": "Free registration",
+      "tags": [
+        "Tech Talk / Meetup"
+      ],
+      "blurb": "Join us on January 3, 2027, at 9:00 PM as we kick off GDG on Campus at Deen Dayal Upadhyaya Gorakhpur University. Learn about our community, vision, and future initiatives. Perfect for those curious about technology or eager to connect with like-minded individuals. Be there to be part of this new beginning.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-deen-dayal-upadhyaya-gorakhpur-university-gorakhpur-india-presents-an-introduction-to-gdg-on-campus-deen-dayal-upadhayaya-gorakhpur-university-1/",
+      "new": true,
+      "people": []
     }
   ],
   "people": [
+    {
+      "name": "Abd-Elhamed Ebrahem",
+      "role": "speaker",
+      "title": "AI Head",
+      "company": "GDG on Campus Al-Azhar",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Abd-Elhamed%20Ebrahem%20GDG%20on%20Campus%20Al-Azhar",
+      "linkedin_exact": false,
+      "twitter": "",
+      "events": [
+        {
+          "title": "How to Study in the AI Era",
+          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-azhar-university-cairo-egypt-presents-how-to-study-in-the-ai-era/",
+          "when": "Thu Dec 24, 2026 at 1:00 PM ET"
+        }
+      ]
+    },
     {
       "name": "Amira Yassin",
       "role": "speaker",
@@ -844,22 +879,6 @@
       ]
     },
     {
-      "name": "Merlin Lubambo",
-      "role": "speaker",
-      "title": "Organizer",
-      "company": "GDG on Campus UCB",
-      "linkedin": "https://www.linkedin.com/in/merlin-lubambo-97b2b6336",
-      "linkedin_exact": true,
-      "twitter": "Merlin_Lubambo",
-      "events": [
-        {
-          "title": "Xmas Hackathon: The holidays tech challenge",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-universite-catholique-de-bukavu-bukavu-democratic-republic-of-the-congo-presents-xmas-hackathon-the-holidays-tech-challenge-1/",
-          "when": "Wed Dec 23, 2026 at 1:30 PM ET"
-        }
-      ]
-    },
-    {
       "name": "Mohammed Fazalullah",
       "role": "speaker",
       "title": "Principle Customer Engineer",
@@ -872,6 +891,22 @@
           "title": "Agents in 2026: What Actually Works (Online)",
           "url": "https://gdg.community.dev/events/details/google-gdg-cloud-riyadh-presents-agents-in-2026-what-actually-works-online/",
           "when": "Tue Dec 29, 2026 at 12:00 PM ET"
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Haseeb",
+      "role": "speaker",
+      "title": "AI Engineer",
+      "company": "",
+      "linkedin": "https://www.linkedin.com/in/haseebai",
+      "linkedin_exact": true,
+      "twitter": "",
+      "events": [
+        {
+          "title": "BuildSprint 2026: Build. Deply. Showcase",
+          "url": "https://gdg.community.dev/events/details/google-gdg-peshawar-presents-buildsprint-2026-build-deply-showcase/",
+          "when": "Fri Dec 25, 2026 at 11:00 AM ET"
         }
       ]
     },
@@ -909,6 +944,22 @@
           "title": "Data Science-AI-Cloud Sundays",
           "url": "https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-data-science-ai-cloud-sundays-2026-12-27/",
           "when": "Sun Dec 27, 2026 at 12:00 PM ET"
+        }
+      ]
+    },
+    {
+      "name": "Yassine Ben salem",
+      "role": "speaker",
+      "title": "Cybersecurity Content Creator & Ethical Hacking Trainer",
+      "company": "",
+      "linkedin": "https://www.linkedin.com/in/yassine-ben-salem-3678b2325/",
+      "linkedin_exact": true,
+      "twitter": "",
+      "events": [
+        {
+          "title": "Tech Roadmap Workshop: Navigating Your Future",
+          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-tech-roadmap-workshop-navigating-your-future/",
+          "when": "Mon Dec 28, 2026 at 1:00 PM ET"
         }
       ]
     },
