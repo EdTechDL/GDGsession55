@@ -1,101 +1,9 @@
 {
-  "generated": "2026-12-24T12:30:05.674657-05:00",
-  "window_start": "2026-12-24",
-  "window_end": "2027-01-07",
+  "generated": "2026-12-25T12:27:57.172799-05:00",
+  "window_start": "2026-12-25",
+  "window_end": "2027-01-08",
   "in_person": [],
   "online": [
-    {
-      "id": 138508,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "GDGoC OMU Open Studio #1",
-      "chapter": "GDG on Campus Osaka Metropolitan University - Osaka, Japan",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-osaka-metropolitan-university-osaka-japan/",
-      "where": "Osaka, Osaka, JP",
-      "country": "JP",
-      "start_local": "2026-12-24T10:00:00-05:00",
-      "end_local": "2026-12-31T09:30:00-05:00",
-      "when": "Thu Dec 24, 2026 at 10:00 AM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Join our online event and share your tech challenges and triumphs. Connect with developers, gain feedback, and be inspired by development experiences. Perfect for anyone in tech looking to learn and network. Register now!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-osaka-metropolitan-university-osaka-japan-presents-gdgoc-omu-open-studio-1/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 136107,
-      "kind": "online",
-      "audience_type": "HYBRID",
-      "title": "#136-th Event ✨ Built with AI & Cloud Workshop",
-      "chapter": "GDG Cloud Sarajevo",
-      "chapter_url": "https://gdg.community.dev/gdg-cloud-sarajevo/",
-      "where": "COSMOHUB Coworking space | Virtual Office | Meeting Rooms, Sarajevo, Federation of B&H, BA",
-      "country": "BA",
-      "start_local": "2026-12-24T12:00:00-05:00",
-      "end_local": "2026-12-24T13:00:00-05:00",
-      "when": "Thu Dec 24, 2026 at 12:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "Build with AI",
-        "Community Building",
-        "Google Cloud",
-        "Google Workspace",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "✨ Built with AI & Cloud Workshop  | Demo, real apps show from local developers",
-      "url": "https://gdg.community.dev/events/details/google-gdg-cloud-sarajevo-presents-136-th-event-built-with-ai-amp-cloud-workshop/",
-      "new": false,
-      "people": [
-        {
-          "name": "Kemal Cholovich",
-          "role": "speaker",
-          "title": "Community Lead, Organizer",
-          "company": "GDG Cloud Sarajevo",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Kemal%20Cholovich%20GDG%20Cloud%20Sarajevo",
-          "linkedin_exact": false,
-          "twitter": ""
-        }
-      ]
-    },
-    {
-      "id": 138586,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "How to Study in the AI Era",
-      "chapter": "GDG on Campus Al-Azhar University - Cairo, Egypt",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-al-azhar-university-cairo-egypt/",
-      "where": "Cairo, Cairo, EG",
-      "country": "EG",
-      "start_local": "2026-12-24T13:00:00-05:00",
-      "end_local": "2026-12-24T16:00:00-05:00",
-      "when": "Thu Dec 24, 2026 at 1:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "AI - Gemini",
-        "Build with AI",
-        "Career Development",
-        "Community Building",
-        "Get Certified",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "Join an exciting session on transforming study habits with AI. Discover how AI can enhance your learning experience and efficiency. Ideal for students passionate about technology, this event offers a glimpse into the future of education. Don't miss the chance to learn and network with like-minded peers. RSVP now to secure your spot!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-azhar-university-cairo-egypt-presents-how-to-study-in-the-ai-era/",
-      "new": true,
-      "people": [
-        {
-          "name": "Abd-Elhamed Ebrahem",
-          "role": "speaker",
-          "title": "AI Head",
-          "company": "GDG on Campus Al-Azhar",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Abd-Elhamed%20Ebrahem%20GDG%20on%20Campus%20Al-Azhar",
-          "linkedin_exact": false,
-          "twitter": ""
-        }
-      ]
-    },
     {
       "id": 119264,
       "kind": "online",
@@ -164,7 +72,7 @@
       ],
       "blurb": "Cloud DevFest 2026 Buildathon in Islamabad invites developers, students, and tech enthusiasts to create projects using Google Cloud. Participants build innovative solutions in AI and cloud computing for a chance to win exclusive rewards and recognition. Showcase your creativity and technical skills in this solo competition organized by Google Developer Groups Cloud Islamabad.",
       "url": "https://gdg.community.dev/events/details/google-gdg-cloud-islamabad-presents-cloud-devfest-2026-buildathon/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -202,51 +110,23 @@
       ]
     },
     {
-      "id": 85513,
+      "id": 138627,
       "kind": "online",
       "audience_type": "VIRTUAL",
-      "title": "DevFest Online Evening: Multimodal RAG with Gemini API",
-      "chapter": "GDG Cloud Egypt",
-      "chapter_url": "https://gdg.community.dev/gdg-cloud-egypt/",
-      "where": "Cairo, Cairo, EG",
-      "country": "EG",
-      "start_local": "2026-12-25T09:00:00-05:00",
-      "end_local": "2026-12-25T10:00:00-05:00",
-      "when": "Fri Dec 25, 2026 at 9:00 AM ET",
+      "title": "Discover GDG SOIT: Internal Orientation",
+      "chapter": "GDG on Campus School of Information Technology - Bhopal, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-school-of-information-technology-bhopal-india/",
+      "where": "Bhopal, Madhya Pradesh, IN",
+      "country": "IN",
+      "start_local": "2026-12-25T08:30:05-05:00",
+      "end_local": "2026-12-25T09:30:05-05:00",
+      "when": "Fri Dec 25, 2026 at 8:30 AM ET",
       "registration": "Free registration",
-      "tags": [
-        "AI",
-        "AI - Gemini",
-        "AI - Gemini Enterprise Agent Platform",
-        "AI - Gemma",
-        "Conference",
-        "DevFest",
-        "Google Cloud",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "We will have a hands-on event hosted by a Google Developer Group, GDG Cloud Egypt.\n\nThis event helps developers build and integrate apps using the latest Google AI technologies, including AI Studio, the Gemini and Gemma family of models, and the Gemini Platform.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-online-evening-multimodal-rag-with-gemini-api/",
-      "new": false,
-      "people": [
-        {
-          "name": "Amira Yassin",
-          "role": "speaker",
-          "title": "Data Science Researcher",
-          "company": "Nile University",
-          "linkedin": "https://www.linkedin.com/in/amira-yassin-3b293517a/",
-          "linkedin_exact": true,
-          "twitter": ""
-        },
-        {
-          "name": "Fady Ibrahim",
-          "role": "host",
-          "title": "Google Developer Expert & Google Cloud Authorized Trainer & 12x Google Cloud Certified",
-          "company": "",
-          "linkedin": "https://www.linkedin.com/in/FadyIbra",
-          "linkedin_exact": true,
-          "twitter": "FadyIbra"
-        }
-      ]
+      "tags": [],
+      "blurb": "\"Discover GDG SOIT: Orientation Day\" offers an exclusive glimpse into Google Developer Groups on Campus. Students connect with peers, meet the organizing team, and explore opportunities to boost tech skills and career potential. It's the perfect start for those eager to join a dynamic community. Reserve your spot and begin your journey with GDG SOIT.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-school-of-information-technology-bhopal-india-presents-discover-gdg-soit-internal-orientation/",
+      "new": true,
+      "people": []
     },
     {
       "id": 138599,
@@ -266,7 +146,7 @@
       ],
       "blurb": "Experience a magical Christmas at GDGoC with a virtual Hogwarts evening. Enjoy the Sorting Ceremony, test your Harry Potter knowledge, and create a '2027 Vision Board.' Dress in festive or wizardly attire and join online on December 25 at 8:00 PM. Bring festive cheer, compete for house points, and dream big for the year ahead. Reserve your spot for an enchanting night of wonder and delight.",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-ld-college-of-engineering-ahmedabad-india-presents-a-very-merry-christmas-at-hogwarts/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -474,6 +354,25 @@
       ]
     },
     {
+      "id": 138640,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Dev Dialogue - Episode 5: Exploring Quantum Computing & AI",
+      "chapter": "GDG on Campus Addis Ababa Science and Technology University - Addis Ababa, Ethiopia",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-addis-ababa-science-and-technology-university-addis-ababa-ethiopia/",
+      "where": "Addis Ababa, Addis Ababa, ET",
+      "country": "ET",
+      "start_local": "2026-12-27T12:00:00-05:00",
+      "end_local": "2026-12-27T14:00:00-05:00",
+      "when": "Sun Dec 27, 2026 at 12:00 PM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join Episode 5 of Dev Dialogue to explore the intersection of Quantum Computing and AI with expert Hope A. Getu. Ideal for researchers and developers, the session covers quantum mechanics in computing, error correction, and open-source software. Tune in on Sunday, 27th December at 8:00 PM on Google Meet. Expand your knowledge and engage with expert insights. #DevDialogue #QuantumComputing #AI",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-addis-ababa-science-and-technology-university-addis-ababa-ethiopia-presents-dev-dialogue-episode-5-exploring-quantum-computing-amp-ai/",
+      "new": true,
+      "people": []
+    },
+    {
       "id": 138442,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -515,7 +414,7 @@
       "tags": [],
       "blurb": "Join the inaugural Tech Roadmap Workshop to discover steps for building a tech career. Engage in interactive sessions and connect with peers to set and achieve your tech goals. Secure your spot today to map your tech journey and connect with fellow enthusiasts. Take the first step towards your tech future!",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-tech-roadmap-workshop-navigating-your-future/",
-      "new": true,
+      "new": false,
       "people": [
         {
           "name": "Yassine Ben salem",
@@ -608,7 +507,7 @@
       "tags": [],
       "blurb": "Explore color theory, typography, and strategic use of icons and images in this insightful event. Learn about color wheels, palettes, and emotional impact; discover effective font use, hierarchy, and readability. Ideal for designers and creatives seeking to enhance their visual communication skills.",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india-presents-uiux-class-3-basic-design-principles-ii-1/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -718,6 +617,25 @@
       ]
     },
     {
+      "id": 138613,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Kubernetes Learning Series, Session 3: Rolling Updates and Rollbacks",
+      "chapter": "GDG Chapel Hill",
+      "chapter_url": "https://gdg.community.dev/gdg-chapel-hill/",
+      "where": "Chapel Hill, NC, US",
+      "country": "US",
+      "start_local": "2027-01-02T20:00:00-05:00",
+      "end_local": "2027-01-02T21:00:00-05:00",
+      "when": "Sat Jan 02, 2027 at 8:00 PM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join this beginner-friendly, virtual workshop to learn how to manage app updates using Kubernetes. Update a running app, handle bad releases, and ensure smooth rollbacks. Experience hands-on exercises in a one-hour session. Set up Docker, kind, and kubectl first. Perfect for aspiring developers and tech enthusiasts. Part of a weekly series with GDG Chapel Hill.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-chapel-hill-presents-kubernetes-learning-series-session-3-rolling-updates-and-rollbacks/",
+      "new": true,
+      "people": []
+    },
+    {
       "id": 138587,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -735,43 +653,11 @@
       ],
       "blurb": "Join us on January 3, 2027, at 9:00 PM as we kick off GDG on Campus at Deen Dayal Upadhyaya Gorakhpur University. Learn about our community, vision, and future initiatives. Perfect for those curious about technology or eager to connect with like-minded individuals. Be there to be part of this new beginning.",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-deen-dayal-upadhyaya-gorakhpur-university-gorakhpur-india-presents-an-introduction-to-gdg-on-campus-deen-dayal-upadhayaya-gorakhpur-university-1/",
-      "new": true,
+      "new": false,
       "people": []
     }
   ],
   "people": [
-    {
-      "name": "Abd-Elhamed Ebrahem",
-      "role": "speaker",
-      "title": "AI Head",
-      "company": "GDG on Campus Al-Azhar",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Abd-Elhamed%20Ebrahem%20GDG%20on%20Campus%20Al-Azhar",
-      "linkedin_exact": false,
-      "twitter": "",
-      "events": [
-        {
-          "title": "How to Study in the AI Era",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-azhar-university-cairo-egypt-presents-how-to-study-in-the-ai-era/",
-          "when": "Thu Dec 24, 2026 at 1:00 PM ET"
-        }
-      ]
-    },
-    {
-      "name": "Amira Yassin",
-      "role": "speaker",
-      "title": "Data Science Researcher",
-      "company": "Nile University",
-      "linkedin": "https://www.linkedin.com/in/amira-yassin-3b293517a/",
-      "linkedin_exact": true,
-      "twitter": "",
-      "events": [
-        {
-          "title": "DevFest Online Evening: Multimodal RAG with Gemini API",
-          "url": "https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-online-evening-multimodal-rag-with-gemini-api/",
-          "when": "Fri Dec 25, 2026 at 9:00 AM ET"
-        }
-      ]
-    },
     {
       "name": "Andrea Burbano",
       "role": "host",
@@ -843,38 +729,6 @@
           "title": "From AI Agents to Agentic Systems",
           "url": "https://gdg.community.dev/events/details/google-gdg-khartoum-presents-from-ai-agents-to-agentic-systems/",
           "when": "Fri Dec 25, 2026 at 12:00 PM ET"
-        }
-      ]
-    },
-    {
-      "name": "Fady Ibrahim",
-      "role": "host",
-      "title": "Google Developer Expert & Google Cloud Authorized Trainer & 12x Google Cloud Certified",
-      "company": "",
-      "linkedin": "https://www.linkedin.com/in/FadyIbra",
-      "linkedin_exact": true,
-      "twitter": "FadyIbra",
-      "events": [
-        {
-          "title": "DevFest Online Evening: Multimodal RAG with Gemini API",
-          "url": "https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-online-evening-multimodal-rag-with-gemini-api/",
-          "when": "Fri Dec 25, 2026 at 9:00 AM ET"
-        }
-      ]
-    },
-    {
-      "name": "Kemal Cholovich",
-      "role": "speaker",
-      "title": "Community Lead, Organizer",
-      "company": "GDG Cloud Sarajevo",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Kemal%20Cholovich%20GDG%20Cloud%20Sarajevo",
-      "linkedin_exact": false,
-      "twitter": "",
-      "events": [
-        {
-          "title": "#136-th Event ✨ Built with AI & Cloud Workshop",
-          "url": "https://gdg.community.dev/events/details/google-gdg-cloud-sarajevo-presents-136-th-event-built-with-ai-amp-cloud-workshop/",
-          "when": "Thu Dec 24, 2026 at 12:00 PM ET"
         }
       ]
     },
