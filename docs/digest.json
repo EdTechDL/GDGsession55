@@ -1,237 +1,9 @@
 {
-  "generated": "2026-12-25T12:27:57.172799-05:00",
-  "window_start": "2026-12-25",
-  "window_end": "2027-01-08",
+  "generated": "2026-12-26T11:44:36.936705-05:00",
+  "window_start": "2026-12-26",
+  "window_end": "2027-01-09",
   "in_person": [],
   "online": [
-    {
-      "id": 119264,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Informal Meetup - Virtual",
-      "chapter": "GDG Sincelejo",
-      "chapter_url": "https://gdg.community.dev/gdg-sincelejo/",
-      "where": "Sincelejo, Sucre, CO",
-      "country": "CO",
-      "start_local": "2026-12-24T19:00:00-05:00",
-      "end_local": "2026-12-24T20:00:00-05:00",
-      "when": "Thu Dec 24, 2026 at 7:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Community Building",
-        "Networking",
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "¿Te apasiona la tecnología? ¿Quieres conectar con otros entusiastas y aprender sobre las últimas tendencias? ¡Entonces e...",
-      "url": "https://gdg.community.dev/events/details/google-gdg-sincelejo-presents-informal-meetup-virtual-2026-12-24/",
-      "new": false,
-      "people": [
-        {
-          "name": "Yesid Lazaro",
-          "role": "host",
-          "title": "Software Engineer | Android Developer",
-          "company": "Globant",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Yesid%20Lazaro%20Globant",
-          "linkedin_exact": false,
-          "twitter": "ingyesid"
-        },
-        {
-          "name": "Andrea Burbano",
-          "role": "host",
-          "title": "Docente Universitaria",
-          "company": "CECAR",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Andrea%20Burbano%20CECAR",
-          "linkedin_exact": false,
-          "twitter": ""
-        }
-      ]
-    },
-    {
-      "id": 138584,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Cloud DevFest 2026 - Buildathon",
-      "chapter": "GDG CLOUD Islamabad",
-      "chapter_url": "https://gdg.community.dev/gdg-cloud-islamabad/",
-      "where": "Islamabad Hotel, Islamabad, Islamabad, PK",
-      "country": "PK",
-      "start_local": "2026-12-24T20:00:00-05:00",
-      "end_local": "2027-01-24T02:00:00-05:00",
-      "when": "Thu Dec 24, 2026 at 8:00 PM ET",
-      "registration": "External registration",
-      "tags": [
-        "AI",
-        "AI - AI Studio",
-        "AI - Gemini",
-        "Conference",
-        "DevFest",
-        "Firebase",
-        "Google Cloud",
-        "Hackathon",
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "Cloud DevFest 2026 Buildathon in Islamabad invites developers, students, and tech enthusiasts to create projects using Google Cloud. Participants build innovative solutions in AI and cloud computing for a chance to win exclusive rewards and recognition. Showcase your creativity and technical skills in this solo competition organized by Google Developer Groups Cloud Islamabad.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-cloud-islamabad-presents-cloud-devfest-2026-buildathon/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 120261,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "GDG Columbus: Shots On Goal",
-      "chapter": "GDG Columbus",
-      "chapter_url": "https://gdg.community.dev/gdg-columbus/",
-      "where": "Columbus, OH, US",
-      "country": "US",
-      "start_local": "2026-12-25T08:00:00-05:00",
-      "end_local": "2026-12-25T09:00:00-05:00",
-      "when": "Fri Dec 25, 2026 at 8:00 AM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Career Development",
-        "Community Building",
-        "Networking",
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "Connect with Pete and Jim Friday morning to discuss your current projects! Show off your successes! Discuss future plans!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2026-12-25/",
-      "new": false,
-      "people": [
-        {
-          "name": "Pete Gordon",
-          "role": "host",
-          "title": "",
-          "company": "",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Pete%20Gordon",
-          "linkedin_exact": false,
-          "twitter": "petegordon"
-        }
-      ]
-    },
-    {
-      "id": 138627,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Discover GDG SOIT: Internal Orientation",
-      "chapter": "GDG on Campus School of Information Technology - Bhopal, India",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-school-of-information-technology-bhopal-india/",
-      "where": "Bhopal, Madhya Pradesh, IN",
-      "country": "IN",
-      "start_local": "2026-12-25T08:30:05-05:00",
-      "end_local": "2026-12-25T09:30:05-05:00",
-      "when": "Fri Dec 25, 2026 at 8:30 AM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "\"Discover GDG SOIT: Orientation Day\" offers an exclusive glimpse into Google Developer Groups on Campus. Students connect with peers, meet the organizing team, and explore opportunities to boost tech skills and career potential. It's the perfect start for those eager to join a dynamic community. Reserve your spot and begin your journey with GDG SOIT.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-school-of-information-technology-bhopal-india-presents-discover-gdg-soit-internal-orientation/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 138599,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "A Very Merry Christmas at Hogwarts! 🪄",
-      "chapter": "GDG on Campus L.D. College of Engineering - Ahmedabad, India",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-ld-college-of-engineering-ahmedabad-india/",
-      "where": "Ahmedabad, Gujarat, IN",
-      "country": "IN",
-      "start_local": "2026-12-25T09:30:00-05:00",
-      "end_local": "2026-12-25T11:00:00-05:00",
-      "when": "Fri Dec 25, 2026 at 9:30 AM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "Experience a magical Christmas at GDGoC with a virtual Hogwarts evening. Enjoy the Sorting Ceremony, test your Harry Potter knowledge, and create a '2027 Vision Board.' Dress in festive or wizardly attire and join online on December 25 at 8:00 PM. Bring festive cheer, compete for house points, and dream big for the year ahead. Reserve your spot for an enchanting night of wonder and delight.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-ld-college-of-engineering-ahmedabad-india-presents-a-very-merry-christmas-at-hogwarts/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 138435,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "BuildSprint 2026: Build. Deply. Showcase",
-      "chapter": "GDG Peshawar",
-      "chapter_url": "https://gdg.community.dev/gdg-peshawar/",
-      "where": "Peshawar, Khyber Pakhtunkhwa, PK",
-      "country": "PK",
-      "start_local": "2026-12-25T11:00:00-05:00",
-      "end_local": "2026-12-29T12:00:00-05:00",
-      "when": "Fri Dec 25, 2026 at 11:00 AM ET",
-      "registration": "External registration",
-      "tags": [
-        "AI",
-        "AI - AI Studio",
-        "AI - Gemini",
-        "Google Cloud",
-        "Hackathon"
-      ],
-      "blurb": "BuildSprint 2026 is an online buildathon for developers, students, and tech enthusiasts to create AI-driven applications. Participants explore AI tools, build on Google Cloud Run, and showcase their projects. It's a solo event to innovate, solve problems, and learn. Top 5 projects win GDG merchandise. Registration and orientation happen on December 25, with final submissions due December 29, 2026.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-peshawar-presents-buildsprint-2026-build-deply-showcase/",
-      "new": false,
-      "people": [
-        {
-          "name": "Muhammad Haseeb",
-          "role": "speaker",
-          "title": "AI Engineer",
-          "company": "",
-          "linkedin": "https://www.linkedin.com/in/haseebai",
-          "linkedin_exact": true,
-          "twitter": ""
-        }
-      ]
-    },
-    {
-      "id": 137638,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "From AI Agents to Agentic Systems",
-      "chapter": "GDG Khartoum",
-      "chapter_url": "https://gdg.community.dev/gdg-khartoum/",
-      "where": "Khartoum, Khartoum, SD",
-      "country": "SD",
-      "start_local": "2026-12-25T12:00:00-05:00",
-      "end_local": "2026-12-25T14:00:00-05:00",
-      "when": "Fri Dec 25, 2026 at 12:00 PM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Join an exciting hands-on workshop to learn to build a simple intelligent agent system. No experience needed—just curiosity and enthusiasm. The session covers the basics of agent design and implementation. Perfect for anyone eager to explore intelligent systems. Space is limited, so reserve your spot today.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-khartoum-presents-from-ai-agents-to-agentic-systems/",
-      "new": false,
-      "people": [
-        {
-          "name": "Eman Elrefai",
-          "role": "speaker",
-          "title": "Applied Scientist & NLP Researcher",
-          "company": "",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Eman%20Elrefai",
-          "linkedin_exact": false,
-          "twitter": ""
-        }
-      ]
-    },
-    {
-      "id": 138277,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Bate-Papo: O Futuro da IA",
-      "chapter": "GDG Barueri",
-      "chapter_url": "https://gdg.community.dev/gdg-barueri/",
-      "where": "Barueri, SP, BR",
-      "country": "BR",
-      "start_local": "2026-12-25T17:00:00-05:00",
-      "end_local": "2026-12-25T18:00:00-05:00",
-      "when": "Fri Dec 25, 2026 at 5:00 PM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Participe de um bate-papo sobre o futuro da Inteligência Artificial, explorando tendências, impactos sociais e inovações. Conecte-se com entusiastas da tecnologia e compartilhe suas ideias em um ambiente inspirador. Confirme sua presença e faça parte dessa discussão transformadora.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-barueri-presents-bate-papo-o-futuro-da-ia/",
-      "new": false,
-      "people": []
-    },
     {
       "id": 137368,
       "kind": "online",
@@ -296,6 +68,25 @@
           "twitter": ""
         }
       ]
+    },
+    {
+      "id": 138671,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Yapay Zekada 2026: Yıla Genel Bakış",
+      "chapter": "GDG Trabzon",
+      "chapter_url": "https://gdg.community.dev/gdg-trabzon/",
+      "where": "Trabzon, Trabzon, TR",
+      "country": "TR",
+      "start_local": "2026-12-26T12:00:00-05:00",
+      "end_local": "2026-12-26T14:00:00-05:00",
+      "when": "Sat Dec 26, 2026 at 12:00 PM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "The 'Yapay Zekada 2026: Yıla Genel Bakış' event offers a glimpse into the future trends and innovations of AI. Ideal for enthusiasts and professionals, it provides valuable insights and networking opportunities with like-minded individuals. Reserve your spot today and inspire your AI journey.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-trabzon-presents-yapay-zekada-2026-yila-genel-bakis/",
+      "new": true,
+      "people": []
     },
     {
       "id": 120927,
@@ -369,6 +160,28 @@
       "tags": [],
       "blurb": "Join Episode 5 of Dev Dialogue to explore the intersection of Quantum Computing and AI with expert Hope A. Getu. Ideal for researchers and developers, the session covers quantum mechanics in computing, error correction, and open-source software. Tune in on Sunday, 27th December at 8:00 PM on Google Meet. Expand your knowledge and engage with expert insights. #DevDialogue #QuantumComputing #AI",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-addis-ababa-science-and-technology-university-addis-ababa-ethiopia-presents-dev-dialogue-episode-5-exploring-quantum-computing-amp-ai/",
+      "new": false,
+      "people": []
+    },
+    {
+      "id": 138654,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "ADK 101: From Chatbots to AI Agents and Tool-Using",
+      "chapter": "GDG on Campus Institut Supérieur des Arts Multimédia - Manouba, Tunisia",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-institut-superieur-des-arts-multimedia-manouba-tunisia/",
+      "where": "Manouba, Manouba, TN",
+      "country": "TN",
+      "start_local": "2026-12-27T13:00:00-05:00",
+      "end_local": "2026-12-27T15:00:00-05:00",
+      "when": "Sun Dec 27, 2026 at 1:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "Join the GDG on Campus ISAMM's \"ADK 101: From Chatbots to AI Agents and Tool-Using\" workshop. Students, developers, and AI enthusiasts will learn to transition from basic LLM prompts to autonomous, tool-using AI agents. Led by Belgacem Chaibi, this online event is set for Sunday, December 27, 2026, at 7 PM.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-institut-superieur-des-arts-multimedia-manouba-tunisia-presents-adk-101-from-chatbots-to-ai-agents-and-tool-using/",
       "new": true,
       "people": []
     },
@@ -452,6 +265,50 @@
       "url": "https://gdg.community.dev/events/details/google-gdg-lleida-presents-liquid-galaxy-agentic-ai-skill-contest/",
       "new": false,
       "people": []
+    },
+    {
+      "id": 138667,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Kick-off: Ultimate Firebase Series",
+      "chapter": "GDG Mauritius",
+      "chapter_url": "https://gdg.community.dev/gdg-mauritius/",
+      "where": "Flic en Flac, Black River, MU",
+      "country": "MU",
+      "start_local": "2026-12-29T12:00:00-05:00",
+      "end_local": "2026-12-29T13:00:00-05:00",
+      "when": "Tue Dec 29, 2026 at 12:00 PM ET",
+      "registration": "Free registration with Bevy Virtual Conference",
+      "tags": [
+        "Firebase",
+        "Get Certified",
+        "Networking",
+        "Tech Talk / Meetup",
+        "UX / UI Design"
+      ],
+      "blurb": "Join Vidush and Jochen for the first session of \"Ultimate Firebase\" to explore Firebase's capabilities. Future sessions feature expert guests, including global Firebase GDEs. Be part of this growing community and enhance your knowledge. RSVP to start your Firebase journey!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-mauritius-presents-kick-off-ultimate-firebase-series/",
+      "new": true,
+      "people": [
+        {
+          "name": "Vidush H. Namah",
+          "role": "host",
+          "title": "SQUAD",
+          "company": "",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Vidush%20H.%20Namah",
+          "linkedin_exact": false,
+          "twitter": ""
+        },
+        {
+          "name": "Jochen Kirstätter",
+          "role": "host",
+          "title": "GDE Cloud & AI | MVP Dev Tech",
+          "company": "IOS Indian Ocean Software Ltd",
+          "linkedin": "https://www.linkedin.com/in/jochenkirstaetter",
+          "linkedin_exact": true,
+          "twitter": "jkirstaetter"
+        }
+      ]
     },
     {
       "id": 138244,
@@ -632,7 +489,7 @@
       "tags": [],
       "blurb": "Join this beginner-friendly, virtual workshop to learn how to manage app updates using Kubernetes. Update a running app, handle bad releases, and ensure smooth rollbacks. Experience hands-on exercises in a one-hour session. Set up Docker, kind, and kubectl first. Perfect for aspiring developers and tech enthusiasts. Part of a weekly series with GDG Chapel Hill.",
       "url": "https://gdg.community.dev/events/details/google-gdg-chapel-hill-presents-kubernetes-learning-series-session-3-rolling-updates-and-rollbacks/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -655,25 +512,145 @@
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-deen-dayal-upadhyaya-gorakhpur-university-gorakhpur-india-presents-an-introduction-to-gdg-on-campus-deen-dayal-upadhayaya-gorakhpur-university-1/",
       "new": false,
       "people": []
-    }
-  ],
-  "people": [
+    },
     {
-      "name": "Andrea Burbano",
-      "role": "host",
-      "title": "Docente Universitaria",
-      "company": "CECAR",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Andrea%20Burbano%20CECAR",
-      "linkedin_exact": false,
-      "twitter": "",
-      "events": [
+      "id": 138277,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Bate-Papo: O Futuro da IA",
+      "chapter": "GDG Barueri",
+      "chapter_url": "https://gdg.community.dev/gdg-barueri/",
+      "where": "Barueri, SP, BR",
+      "country": "BR",
+      "start_local": "2027-01-03T17:00:00-05:00",
+      "end_local": "2027-01-03T18:00:00-05:00",
+      "when": "Sun Jan 03, 2027 at 5:00 PM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Participe de um bate-papo sobre o futuro da Inteligência Artificial, explorando tendências, impactos sociais e inovações. Conecte-se com entusiastas da tecnologia e compartilhe suas ideias em um ambiente inspirador. Confirme sua presença e faça parte dessa discussão transformadora.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-barueri-presents-bate-papo-o-futuro-da-ia/",
+      "new": false,
+      "people": []
+    },
+    {
+      "id": 138655,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Ethical Hacking",
+      "chapter": "GDG on Campus Al-Zaytoonah University of Jordan - Amman , Jordan",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan/",
+      "where": "Amman, Amman, JO",
+      "country": "JO",
+      "start_local": "2027-01-07T10:00:00-05:00",
+      "end_local": "2027-01-09T12:00:00-05:00",
+      "when": "Thu Jan 07, 2027 at 10:00 AM ET",
+      "registration": "Free registration",
+      "tags": [
+        "Workshop / hands-on session"
+      ],
+      "blurb": "Join the Google Developer Group at Al-Zaytoonah University for a virtual session on Ethical Hacking. This hands-on lab focuses on building cybersecurity skills, covering Linux fundamentals, network scanning, Metasploit use, Wi-Fi security, steganography, and social engineering. Ideal for those seeking practical and defensive awareness in cybersecurity.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-ethical-hacking/",
+      "new": true,
+      "people": [
         {
-          "title": "Informal Meetup - Virtual",
-          "url": "https://gdg.community.dev/events/details/google-gdg-sincelejo-presents-informal-meetup-virtual-2026-12-24/",
-          "when": "Thu Dec 24, 2026 at 7:00 PM ET"
+          "name": "ismail jaber",
+          "role": "speaker",
+          "title": "Cybersecurity Core Team Member",
+          "company": "GDG on Campus - AL-Zaytoonah University of Jordan",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ismail%20jaber%20GDG%20on%20Campus%20-%20AL-Zaytoonah%20University%20of%20Jordan",
+          "linkedin_exact": false,
+          "twitter": ""
+        },
+        {
+          "name": "Jood Al-bustanji",
+          "role": "host",
+          "title": "",
+          "company": "Chapter Lead",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Jood%20Al-bustanji%20Chapter%20Lead",
+          "linkedin_exact": false,
+          "twitter": ""
         }
       ]
     },
+    {
+      "id": 120813,
+      "kind": "online",
+      "audience_type": "HYBRID",
+      "title": "Utah Flutter Meetup",
+      "chapter": "GDG Lindon",
+      "chapter_url": "https://gdg.community.dev/gdg-lindon/",
+      "where": "Domo, Inc, American Fork, UT, UT, US",
+      "country": "US",
+      "start_local": "2027-01-07T21:00:00-05:00",
+      "end_local": "2027-01-07T23:00:00-05:00",
+      "when": "Thu Jan 07, 2027 at 9:00 PM ET",
+      "registration": "External registration",
+      "tags": [
+        "Flutter",
+        "Web"
+      ],
+      "blurb": "To see the agenda go to: https://www.meetup.com/utah-flutter/events/",
+      "url": "https://gdg.community.dev/events/details/google-gdg-lindon-presents-utah-flutter-meetup-2027-01-07/",
+      "new": true,
+      "people": []
+    },
+    {
+      "id": 120262,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "GDG Columbus: Shots On Goal",
+      "chapter": "GDG Columbus",
+      "chapter_url": "https://gdg.community.dev/gdg-columbus/",
+      "where": "Columbus, OH, US",
+      "country": "US",
+      "start_local": "2027-01-08T08:00:00-05:00",
+      "end_local": "2027-01-08T09:00:00-05:00",
+      "when": "Fri Jan 08, 2027 at 8:00 AM ET",
+      "registration": "Free registration",
+      "tags": [
+        "Career Development",
+        "Community Building",
+        "Networking",
+        "Tech Talk / Meetup"
+      ],
+      "blurb": "Connect with Pete and Jim Friday morning to discuss your current projects! Show off your successes! Discuss future plans!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-08/",
+      "new": true,
+      "people": [
+        {
+          "name": "Pete Gordon",
+          "role": "host",
+          "title": "",
+          "company": "",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Pete%20Gordon",
+          "linkedin_exact": false,
+          "twitter": "petegordon"
+        }
+      ]
+    },
+    {
+      "id": 136785,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Tech talk - What's new in AI",
+      "chapter": "GDG Agadir",
+      "chapter_url": "https://gdg.community.dev/gdg-agadir/",
+      "where": "Agadir, Souss-Massa, MA",
+      "country": "MA",
+      "start_local": "2027-01-08T18:22:45-05:00",
+      "end_local": "2027-01-08T19:22:45-05:00",
+      "when": "Fri Jan 08, 2027 at 6:22 PM ET",
+      "registration": "Free registration with Bevy Virtual Conference",
+      "tags": [
+        "Tech Talk / Meetup"
+      ],
+      "blurb": "\"Tech Talk - What's New in AI\" offers insights into the latest developments in artificial intelligence, covering generative AI and intelligent agents. Attendees will learn about practical applications, emerging trends, and the future impact on work. Ideal for tech enthusiasts and professionals looking to stay informed.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-agadir-presents-tech-talk-whats-new-in-ai/",
+      "new": true,
+      "people": []
+    }
+  ],
+  "people": [
     {
       "name": "Anna Muzykina",
       "role": "speaker",
@@ -717,18 +694,50 @@
       ]
     },
     {
-      "name": "Eman Elrefai",
+      "name": "ismail jaber",
       "role": "speaker",
-      "title": "Applied Scientist & NLP Researcher",
-      "company": "",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Eman%20Elrefai",
+      "title": "Cybersecurity Core Team Member",
+      "company": "GDG on Campus - AL-Zaytoonah University of Jordan",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ismail%20jaber%20GDG%20on%20Campus%20-%20AL-Zaytoonah%20University%20of%20Jordan",
       "linkedin_exact": false,
       "twitter": "",
       "events": [
         {
-          "title": "From AI Agents to Agentic Systems",
-          "url": "https://gdg.community.dev/events/details/google-gdg-khartoum-presents-from-ai-agents-to-agentic-systems/",
-          "when": "Fri Dec 25, 2026 at 12:00 PM ET"
+          "title": "Ethical Hacking",
+          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-ethical-hacking/",
+          "when": "Thu Jan 07, 2027 at 10:00 AM ET"
+        }
+      ]
+    },
+    {
+      "name": "Jochen Kirstätter",
+      "role": "host",
+      "title": "GDE Cloud & AI | MVP Dev Tech",
+      "company": "IOS Indian Ocean Software Ltd",
+      "linkedin": "https://www.linkedin.com/in/jochenkirstaetter",
+      "linkedin_exact": true,
+      "twitter": "jkirstaetter",
+      "events": [
+        {
+          "title": "Kick-off: Ultimate Firebase Series",
+          "url": "https://gdg.community.dev/events/details/google-gdg-mauritius-presents-kick-off-ultimate-firebase-series/",
+          "when": "Tue Dec 29, 2026 at 12:00 PM ET"
+        }
+      ]
+    },
+    {
+      "name": "Jood Al-bustanji",
+      "role": "host",
+      "title": "",
+      "company": "Chapter Lead",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Jood%20Al-bustanji%20Chapter%20Lead",
+      "linkedin_exact": false,
+      "twitter": "",
+      "events": [
+        {
+          "title": "Ethical Hacking",
+          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-ethical-hacking/",
+          "when": "Thu Jan 07, 2027 at 10:00 AM ET"
         }
       ]
     },
@@ -749,22 +758,6 @@
       ]
     },
     {
-      "name": "Muhammad Haseeb",
-      "role": "speaker",
-      "title": "AI Engineer",
-      "company": "",
-      "linkedin": "https://www.linkedin.com/in/haseebai",
-      "linkedin_exact": true,
-      "twitter": "",
-      "events": [
-        {
-          "title": "BuildSprint 2026: Build. Deply. Showcase",
-          "url": "https://gdg.community.dev/events/details/google-gdg-peshawar-presents-buildsprint-2026-build-deply-showcase/",
-          "when": "Fri Dec 25, 2026 at 11:00 AM ET"
-        }
-      ]
-    },
-    {
       "name": "Pete Gordon",
       "role": "host",
       "title": "",
@@ -775,13 +768,13 @@
       "events": [
         {
           "title": "GDG Columbus: Shots On Goal",
-          "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2026-12-25/",
-          "when": "Fri Dec 25, 2026 at 8:00 AM ET"
+          "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-01/",
+          "when": "Fri Jan 01, 2027 at 8:00 AM ET"
         },
         {
           "title": "GDG Columbus: Shots On Goal",
-          "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-01/",
-          "when": "Fri Jan 01, 2027 at 8:00 AM ET"
+          "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-08/",
+          "when": "Fri Jan 08, 2027 at 8:00 AM ET"
         }
       ]
     },
@@ -802,6 +795,22 @@
       ]
     },
     {
+      "name": "Vidush H. Namah",
+      "role": "host",
+      "title": "SQUAD",
+      "company": "",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Vidush%20H.%20Namah",
+      "linkedin_exact": false,
+      "twitter": "",
+      "events": [
+        {
+          "title": "Kick-off: Ultimate Firebase Series",
+          "url": "https://gdg.community.dev/events/details/google-gdg-mauritius-presents-kick-off-ultimate-firebase-series/",
+          "when": "Tue Dec 29, 2026 at 12:00 PM ET"
+        }
+      ]
+    },
+    {
       "name": "Yassine Ben salem",
       "role": "speaker",
       "title": "Cybersecurity Content Creator & Ethical Hacking Trainer",
@@ -814,22 +823,6 @@
           "title": "Tech Roadmap Workshop: Navigating Your Future",
           "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-tech-roadmap-workshop-navigating-your-future/",
           "when": "Mon Dec 28, 2026 at 1:00 PM ET"
-        }
-      ]
-    },
-    {
-      "name": "Yesid Lazaro",
-      "role": "host",
-      "title": "Software Engineer | Android Developer",
-      "company": "Globant",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Yesid%20Lazaro%20Globant",
-      "linkedin_exact": false,
-      "twitter": "ingyesid",
-      "events": [
-        {
-          "title": "Informal Meetup - Virtual",
-          "url": "https://gdg.community.dev/events/details/google-gdg-sincelejo-presents-informal-meetup-virtual-2026-12-24/",
-          "when": "Thu Dec 24, 2026 at 7:00 PM ET"
         }
       ]
     },
