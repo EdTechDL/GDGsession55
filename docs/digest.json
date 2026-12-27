@@ -1,149 +1,9 @@
 {
-  "generated": "2026-12-26T11:44:36.936705-05:00",
-  "window_start": "2026-12-26",
-  "window_end": "2027-01-09",
+  "generated": "2026-12-27T12:14:32.595735-05:00",
+  "window_start": "2026-12-27",
+  "window_end": "2027-01-10",
   "in_person": [],
   "online": [
-    {
-      "id": 137368,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Multi Agent Orchestration Workshop with Nisanur Ilhan",
-      "chapter": "GDG on Campus Middle East Technical University, Northern Cyprus Campus - Guzelyurt, Kalkanlı",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-middle-east-technical-university-northern-cyprus-campus-guzelyurt-kalkanli/",
-      "where": "Guzelyurt, Çorum, TR",
-      "country": "TR",
-      "start_local": "2026-12-26T10:00:00-05:00",
-      "end_local": "2026-12-26T11:00:00-05:00",
-      "when": "Sat Dec 26, 2026 at 10:00 AM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Join the AI Workshop with Nisanur İlhan on December 26th and explore how artificial intelligence is transforming industries. Perfect for beginners and those with experience, this hands-on session offers valuable skills and insights. Learn from an expert and connect with peers in a growing community. Reserve your spot today!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-middle-east-technical-university-northern-cyprus-campus-guzelyurt-kalkanli-presents-multi-agent-orchestration-workshop-with-nisanur-ilhan/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 136881,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2",
-      "chapter": "GDG Ahlen",
-      "chapter_url": "https://gdg.community.dev/gdg-ahlen/",
-      "where": "Ahlen, NRW, DE",
-      "country": "DE",
-      "start_local": "2026-12-26T11:00:00-05:00",
-      "end_local": "2026-12-26T12:00:00-05:00",
-      "when": "Sat Dec 26, 2026 at 11:00 AM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "AI - AI Studio",
-        "AI - Gemini",
-        "Build with AI",
-        "Flutter",
-        "Networking",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps.\nGive your AI agents persistent PostgreSQL memory, typed models, and Gemini reasoning! Build the Serverpod 4 backend and live telemetry dashboard of our shared multi-agent app.\n\nWeek 2: Stateful Agent Backends with Serverpod & Gemini",
-      "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-2/",
-      "new": false,
-      "people": [
-        {
-          "name": "Anna Muzykina",
-          "role": "speaker",
-          "title": "Technical Founder & CEO • Serverpod Developer Expert",
-          "company": "Proofa",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Anna%20Muzykina%20Proofa",
-          "linkedin_exact": false,
-          "twitter": ""
-        },
-        {
-          "name": "Denys Doroshev",
-          "role": "host",
-          "title": "Co-founder & COO @ Proofa",
-          "company": "GDG Ahlen Organizer",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Denys%20Doroshev%20GDG%20Ahlen%20Organizer",
-          "linkedin_exact": false,
-          "twitter": ""
-        }
-      ]
-    },
-    {
-      "id": 138671,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Yapay Zekada 2026: Yıla Genel Bakış",
-      "chapter": "GDG Trabzon",
-      "chapter_url": "https://gdg.community.dev/gdg-trabzon/",
-      "where": "Trabzon, Trabzon, TR",
-      "country": "TR",
-      "start_local": "2026-12-26T12:00:00-05:00",
-      "end_local": "2026-12-26T14:00:00-05:00",
-      "when": "Sat Dec 26, 2026 at 12:00 PM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "The 'Yapay Zekada 2026: Yıla Genel Bakış' event offers a glimpse into the future trends and innovations of AI. Ideal for enthusiasts and professionals, it provides valuable insights and networking opportunities with like-minded individuals. Reserve your spot today and inspire your AI journey.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-trabzon-presents-yapay-zekada-2026-yila-genel-bakis/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 120927,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "AI is No Longer Coming, It's already here : And it's changing everything",
-      "chapter": "GDG Bamako",
-      "chapter_url": "https://gdg.community.dev/gdg-bamako/",
-      "where": "Bamako, Bamako, ML",
-      "country": "ML",
-      "start_local": "2026-12-26T15:30:00-05:00",
-      "end_local": "2026-12-26T16:30:00-05:00",
-      "when": "Sat Dec 26, 2026 at 3:30 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Career Development",
-        "Community Building",
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "\"Embrace the AI Revolution: Adapt and Thrive\" .It's 2026, not 2022 and AI is moving fast into production, and it change...",
-      "url": "https://gdg.community.dev/events/details/google-gdg-bamako-presents-ai-is-no-longer-coming-its-already-here-and-its-changing-everything/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 111971,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Data Science-AI-Cloud Sundays",
-      "chapter": "GDG Cloud Kaduna",
-      "chapter_url": "https://gdg.community.dev/gdg-cloud-kaduna/",
-      "where": "Kaduna, Kaduna State, NG",
-      "country": "NG",
-      "start_local": "2026-12-27T12:00:00-05:00",
-      "end_local": "2026-12-27T14:00:00-05:00",
-      "when": "Sun Dec 27, 2026 at 12:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "Google Cloud",
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "Join us for an exciting deep dive into \"Cloud-Native Data Science for Beginners\". In this interactive session, we’ll unr...",
-      "url": "https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-data-science-ai-cloud-sundays-2026-12-27/",
-      "new": false,
-      "people": [
-        {
-          "name": "Peter Okwukogu",
-          "role": "host",
-          "title": "Google Developer Expert (GDE) for Data Cloud",
-          "company": "CoLab Innovation Hub",
-          "linkedin": "https://www.linkedin.com/in/ipablo26/",
-          "linkedin_exact": true,
-          "twitter": "ipablo26"
-        }
-      ]
-    },
     {
       "id": 138640,
       "kind": "online",
@@ -182,7 +42,7 @@
       ],
       "blurb": "Join the GDG on Campus ISAMM's \"ADK 101: From Chatbots to AI Agents and Tool-Using\" workshop. Students, developers, and AI enthusiasts will learn to transition from basic LLM prompts to autonomous, tool-using AI agents. Led by Belgacem Chaibi, this online event is set for Sunday, December 27, 2026, at 7 PM.",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-institut-superieur-des-arts-multimedia-manouba-tunisia-presents-adk-101-from-chatbots-to-ai-agents-and-tool-using/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -288,7 +148,7 @@
       ],
       "blurb": "Join Vidush and Jochen for the first session of \"Ultimate Firebase\" to explore Firebase's capabilities. Future sessions feature expert guests, including global Firebase GDEs. Be part of this growing community and enhance your knowledge. RSVP to start your Firebase journey!",
       "url": "https://gdg.community.dev/events/details/google-gdg-mauritius-presents-kick-off-ultimate-firebase-series/",
-      "new": true,
+      "new": false,
       "people": [
         {
           "name": "Vidush H. Namah",
@@ -347,25 +207,6 @@
           "twitter": ""
         }
       ]
-    },
-    {
-      "id": 138597,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "UI/UX Class 3: Basic Design Principles II",
-      "chapter": "GDG on Campus Indira Gandhi Delhi Technical University for Women - Delhi, India",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india/",
-      "where": "Delhi, Delhi, IN",
-      "country": "IN",
-      "start_local": "2026-12-30T09:30:06-05:00",
-      "end_local": "2026-12-30T10:30:06-05:00",
-      "when": "Wed Dec 30, 2026 at 9:30 AM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Explore color theory, typography, and strategic use of icons and images in this insightful event. Learn about color wheels, palettes, and emotional impact; discover effective font use, hierarchy, and readability. Ideal for designers and creatives seeking to enhance their visual communication skills.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india-presents-uiux-class-3-basic-design-principles-ii-1/",
-      "new": false,
-      "people": []
     },
     {
       "id": 126629,
@@ -550,7 +391,7 @@
       ],
       "blurb": "Join the Google Developer Group at Al-Zaytoonah University for a virtual session on Ethical Hacking. This hands-on lab focuses on building cybersecurity skills, covering Linux fundamentals, network scanning, Metasploit use, Wi-Fi security, steganography, and social engineering. Ideal for those seeking practical and defensive awareness in cybersecurity.",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-ethical-hacking/",
-      "new": true,
+      "new": false,
       "people": [
         {
           "name": "ismail jaber",
@@ -591,7 +432,7 @@
       ],
       "blurb": "To see the agenda go to: https://www.meetup.com/utah-flutter/events/",
       "url": "https://gdg.community.dev/events/details/google-gdg-lindon-presents-utah-flutter-meetup-2027-01-07/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -615,7 +456,7 @@
       ],
       "blurb": "Connect with Pete and Jim Friday morning to discuss your current projects! Show off your successes! Discuss future plans!",
       "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-08/",
-      "new": true,
+      "new": false,
       "people": [
         {
           "name": "Pete Gordon",
@@ -646,6 +487,96 @@
       ],
       "blurb": "\"Tech Talk - What's New in AI\" offers insights into the latest developments in artificial intelligence, covering generative AI and intelligent agents. Attendees will learn about practical applications, emerging trends, and the future impact on work. Ideal for tech enthusiasts and professionals looking to stay informed.",
       "url": "https://gdg.community.dev/events/details/google-gdg-agadir-presents-tech-talk-whats-new-in-ai/",
+      "new": false,
+      "people": []
+    },
+    {
+      "id": 137172,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Secure Your Code with AI: Automating Security Testing with Pytest, Semgrep & Google Antigravity",
+      "chapter": "GDG Bethesda",
+      "chapter_url": "https://gdg.community.dev/gdg-bethesda/",
+      "where": "Bethesda, MD, US",
+      "country": "US",
+      "start_local": "2027-01-08T19:00:42-05:00",
+      "end_local": "2027-01-08T20:00:42-05:00",
+      "when": "Fri Jan 08, 2027 at 7:00 PM ET",
+      "registration": "Free registration with Bevy Virtual Conference",
+      "tags": [
+        "AI",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "GDG Bethesda presents a hands-on workshop focused on integrating automated security testing into Python development using Google Antigravity, Pytest, and Semgrep. Attendees will configure Git pre-commit hooks for security scans and learn AI-assisted development for vulnerability remediation. Ideal for Python developers seeking practical skills in proactive security testing. Prior setup required.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-bethesda-presents-secure-your-code-with-ai-automating-security-testing-with-pytest-semgrep-amp-google-antigravity/",
+      "new": true,
+      "people": []
+    },
+    {
+      "id": 136889,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 4",
+      "chapter": "GDG Ahlen",
+      "chapter_url": "https://gdg.community.dev/gdg-ahlen/",
+      "where": "Ahlen, NRW, DE",
+      "country": "DE",
+      "start_local": "2027-01-09T11:00:00-05:00",
+      "end_local": "2027-01-09T12:00:00-05:00",
+      "when": "Sat Jan 09, 2027 at 11:00 AM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI",
+        "AI - AI Studio",
+        "AI - Gemini",
+        "Build with AI",
+        "Flutter",
+        "Networking",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps\nDeploy your full-stack multi-agent app from Serverpod App Studio to a live HTTPS URL on Serverpod Cloud—and mint your first Digital Authorship Passport with free Cloud & Proofa credits!\nWeek 4: Shipping to Serverpod Cloud & Digital Authorship Passports",
+      "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-4/",
+      "new": true,
+      "people": [
+        {
+          "name": "Anna Muzykina",
+          "role": "speaker",
+          "title": "Technical Founder & CEO • Serverpod Developer Expert",
+          "company": "Proofa",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Anna%20Muzykina%20Proofa",
+          "linkedin_exact": false,
+          "twitter": ""
+        },
+        {
+          "name": "Denys Doroshev",
+          "role": "host",
+          "title": "Co-founder & COO @ Proofa",
+          "company": "GDG Ahlen Organizer",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Denys%20Doroshev%20GDG%20Ahlen%20Organizer",
+          "linkedin_exact": false,
+          "twitter": ""
+        }
+      ]
+    },
+    {
+      "id": 120930,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "AI is Eating Software, It Might Eat Itself",
+      "chapter": "GDG Bamako",
+      "chapter_url": "https://gdg.community.dev/gdg-bamako/",
+      "where": "Bamako, Bamako, ML",
+      "country": "ML",
+      "start_local": "2027-01-09T16:00:00-05:00",
+      "end_local": "2027-01-09T17:30:00-05:00",
+      "when": "Sat Jan 09, 2027 at 4:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI",
+        "Tech Talk / Meetup"
+      ],
+      "blurb": "\"AI is Eating Software, It Might Eat Itself,\"   where we delve into the hyper-fast-moving world of Artificial Intelligen...",
+      "url": "https://gdg.community.dev/events/details/google-gdg-bamako-presents-ai-is-eating-software-it-might-eat-itself/",
       "new": true,
       "people": []
     }
@@ -661,14 +592,14 @@
       "twitter": "",
       "events": [
         {
-          "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2",
-          "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-2/",
-          "when": "Sat Dec 26, 2026 at 11:00 AM ET"
-        },
-        {
           "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3",
           "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/",
           "when": "Sat Jan 02, 2027 at 11:00 AM ET"
+        },
+        {
+          "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 4",
+          "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-4/",
+          "when": "Sat Jan 09, 2027 at 11:00 AM ET"
         }
       ]
     },
@@ -682,14 +613,14 @@
       "twitter": "",
       "events": [
         {
-          "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2",
-          "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-2/",
-          "when": "Sat Dec 26, 2026 at 11:00 AM ET"
-        },
-        {
           "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3",
           "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/",
           "when": "Sat Jan 02, 2027 at 11:00 AM ET"
+        },
+        {
+          "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 4",
+          "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-4/",
+          "when": "Sat Jan 09, 2027 at 11:00 AM ET"
         }
       ]
     },
@@ -775,22 +706,6 @@
           "title": "GDG Columbus: Shots On Goal",
           "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-08/",
           "when": "Fri Jan 08, 2027 at 8:00 AM ET"
-        }
-      ]
-    },
-    {
-      "name": "Peter Okwukogu",
-      "role": "host",
-      "title": "Google Developer Expert (GDE) for Data Cloud",
-      "company": "CoLab Innovation Hub",
-      "linkedin": "https://www.linkedin.com/in/ipablo26/",
-      "linkedin_exact": true,
-      "twitter": "ipablo26",
-      "events": [
-        {
-          "title": "Data Science-AI-Cloud Sundays",
-          "url": "https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-data-science-ai-cloud-sundays-2026-12-27/",
-          "when": "Sun Dec 27, 2026 at 12:00 PM ET"
         }
       ]
     },
