@@ -1,104 +1,46 @@
 {
-  "generated": "2026-12-27T12:14:32.595735-05:00",
-  "window_start": "2026-12-27",
-  "window_end": "2027-01-10",
+  "generated": "2026-12-28T16:18:05.450302-05:00",
+  "window_start": "2026-12-28",
+  "window_end": "2027-01-11",
   "in_person": [],
   "online": [
     {
-      "id": 138640,
+      "id": 138739,
       "kind": "online",
       "audience_type": "VIRTUAL",
-      "title": "Dev Dialogue - Episode 5: Exploring Quantum Computing & AI",
-      "chapter": "GDG on Campus Addis Ababa Science and Technology University - Addis Ababa, Ethiopia",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-addis-ababa-science-and-technology-university-addis-ababa-ethiopia/",
-      "where": "Addis Ababa, Addis Ababa, ET",
-      "country": "ET",
-      "start_local": "2026-12-27T12:00:00-05:00",
-      "end_local": "2026-12-27T14:00:00-05:00",
-      "when": "Sun Dec 27, 2026 at 12:00 PM ET",
+      "title": "DSA (Java) class 6: Strings",
+      "chapter": "GDG on Campus Indira Gandhi Delhi Technical University for Women - Delhi, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india/",
+      "where": "Delhi, Delhi, IN",
+      "country": "IN",
+      "start_local": "2026-12-28T09:00:00-05:00",
+      "end_local": "2026-12-28T10:30:00-05:00",
+      "when": "Mon Dec 28, 2026 at 9:00 AM ET",
       "registration": "Free registration",
       "tags": [],
-      "blurb": "Join Episode 5 of Dev Dialogue to explore the intersection of Quantum Computing and AI with expert Hope A. Getu. Ideal for researchers and developers, the session covers quantum mechanics in computing, error correction, and open-source software. Tune in on Sunday, 27th December at 8:00 PM on Google Meet. Expand your knowledge and engage with expert insights. #DevDialogue #QuantumComputing #AI",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-addis-ababa-science-and-technology-university-addis-ababa-ethiopia-presents-dev-dialogue-episode-5-exploring-quantum-computing-amp-ai/",
-      "new": false,
+      "blurb": "'String Theory Unleashed: A Tech Twist' invites programmers of all levels to explore strings in programming. Guided by experts, attendees can deepen their understanding, ask questions, and connect with fellow tech enthusiasts. This event promises to unravel the complexities of a fundamental concept. Reserve your spot to decode the magic of strings and broaden your coding skills.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india-presents-dsa-java-class-6-strings/",
+      "new": true,
       "people": []
     },
     {
-      "id": 138654,
+      "id": 138753,
       "kind": "online",
       "audience_type": "VIRTUAL",
-      "title": "ADK 101: From Chatbots to AI Agents and Tool-Using",
-      "chapter": "GDG on Campus Institut Supérieur des Arts Multimédia - Manouba, Tunisia",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-institut-superieur-des-arts-multimedia-manouba-tunisia/",
-      "where": "Manouba, Manouba, TN",
-      "country": "TN",
-      "start_local": "2026-12-27T13:00:00-05:00",
-      "end_local": "2026-12-27T15:00:00-05:00",
-      "when": "Sun Dec 27, 2026 at 1:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "Join the GDG on Campus ISAMM's \"ADK 101: From Chatbots to AI Agents and Tool-Using\" workshop. Students, developers, and AI enthusiasts will learn to transition from basic LLM prompts to autonomous, tool-using AI agents. Led by Belgacem Chaibi, this online event is set for Sunday, December 27, 2026, at 7 PM.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-institut-superieur-des-arts-multimedia-manouba-tunisia-presents-adk-101-from-chatbots-to-ai-agents-and-tool-using/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 138442,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "CODEGRAM Round 1",
-      "chapter": "GDG on Campus Inderprastha Engineering College - Ghaziabad, India",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-inderprastha-engineering-college-ghaziabad-india/",
-      "where": "Ghaziabad, Uttar Pradesh, IN",
-      "country": "IN",
-      "start_local": "2026-12-27T13:20:50-05:00",
-      "end_local": "2026-12-27T14:20:50-05:00",
-      "when": "Sun Dec 27, 2026 at 1:20 PM ET",
-      "registration": "External registration",
-      "tags": [
-        "AI - AI Studio",
-        "Accessibility",
-        "Android",
-        "Angular",
-        "Career Development",
-        "Community Building"
-      ],
-      "blurb": "Codegram Round 1, in partnership with GDG-IPEC, invites competitive programmers to a thrilling contest on December 27, 2026. Hosted on Codeforces, participants face six algorithmic problems ranging from easy to hard. Compete individually for two hours, aiming for top leaderboard positions and exclusive rewards. Open to all skill levels, this event is an ideal challenge for algorithm enthusiasts.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-inderprastha-engineering-college-ghaziabad-india-presents-codegram-round-1/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 138559,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Tech Roadmap Workshop: Navigating Your Future",
-      "chapter": "GDG on Campus Higher Institute of Technological Studies of Rades - Ben Arous, Tunisia",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia/",
-      "where": "Ben Arous, Ben Arous Governorate, TN",
+      "title": "Intro to Prompt Engineering: Unlocking AI Potential",
+      "chapter": "GDG on Campus South Mediterranean University - Tunis, Tunisia",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-south-mediterranean-university-tunis-tunisia/",
+      "where": "Tunisia, Tunis Governorate, TN",
       "country": "TN",
       "start_local": "2026-12-28T13:00:00-05:00",
-      "end_local": "2026-12-28T14:30:16-05:00",
+      "end_local": "2026-12-28T14:00:00-05:00",
       "when": "Mon Dec 28, 2026 at 1:00 PM ET",
       "registration": "Free registration",
       "tags": [],
-      "blurb": "Join the inaugural Tech Roadmap Workshop to discover steps for building a tech career. Engage in interactive sessions and connect with peers to set and achieve your tech goals. Secure your spot today to map your tech journey and connect with fellow enthusiasts. Take the first step towards your tech future!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-tech-roadmap-workshop-navigating-your-future/",
-      "new": false,
-      "people": [
-        {
-          "name": "Yassine Ben salem",
-          "role": "speaker",
-          "title": "Cybersecurity Content Creator & Ethical Hacking Trainer",
-          "company": "",
-          "linkedin": "https://www.linkedin.com/in/yassine-ben-salem-3678b2325/",
-          "linkedin_exact": true,
-          "twitter": ""
-        }
-      ]
+      "blurb": "Discover the power of prompt engineering in 'Introduction to Prompt Engineering: Why It's Useful and Its Use Cases'. This session provides key insights and real-world examples to enhance AI applications, perfect for those looking to transform their projects. Network with fellow enthusiasts and explore AI's potential. Reserve your spot today!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-south-mediterranean-university-tunis-tunisia-presents-intro-to-prompt-engineering-unlocking-ai-potential/",
+      "new": true,
+      "people": []
     },
     {
       "id": 128681,
@@ -207,6 +149,44 @@
           "twitter": ""
         }
       ]
+    },
+    {
+      "id": 138757,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Intro to Figma: Designing Your First UI/UX",
+      "chapter": "GDG on Campus Higher Institute of Technological Studies of Rades - Ben Arous, Tunisia",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia/",
+      "where": "Ben Arous, Ben Arous Governorate, TN",
+      "country": "TN",
+      "start_local": "2026-12-29T13:00:00-05:00",
+      "end_local": "2026-12-29T15:00:00-05:00",
+      "when": "Tue Dec 29, 2026 at 1:00 PM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join an interactive workshop to kickstart your UI/UX design journey with Figma. Perfect for beginners or those needing a refresher, this session covers design thinking and digital prototyping. Enhance your skills and connect with fellow enthusiasts. Reserve your spot to start turning ideas into reality!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-intro-to-figma-designing-your-first-uiux/",
+      "new": true,
+      "people": []
+    },
+    {
+      "id": 138721,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Kickstart Your Journey with Open Source",
+      "chapter": "GDG on Campus Silicon University - Bhubaneswar, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-silicon-university-bhubaneswar-india/",
+      "where": "Bhubaneswar, Odisha, IN",
+      "country": "IN",
+      "start_local": "2026-12-30T08:30:00-05:00",
+      "end_local": "2026-12-30T09:30:00-05:00",
+      "when": "Wed Dec 30, 2026 at 8:30 AM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "\"Kickstart Your Journey with Open Source\" is a learning session led by Sumit Goyal, an expert from Google Summer of Code and LFX. Attendees will explore the benefits of open source, learn how to begin contributing, and discover project opportunities. Perfect for both newcomers and those with some experience, it's a chance to gain insights, ask questions, and connect with passionate peers.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-silicon-university-bhubaneswar-india-presents-kickstart-your-journey-with-open-source/",
+      "new": true,
+      "people": []
     },
     {
       "id": 126629,
@@ -414,6 +394,25 @@
       ]
     },
     {
+      "id": 138719,
+      "kind": "online",
+      "audience_type": "HYBRID",
+      "title": "2026 AI Year in Review: Models, Benchmarks, Vibe-Coding & GDG Cloud Iași 2027",
+      "chapter": "GDG Cloud Iasi",
+      "chapter_url": "https://gdg.community.dev/gdg-cloud-iasi/",
+      "where": "Zbor Hub Iași, Iași, IS, RO",
+      "country": "RO",
+      "start_local": "2027-01-07T12:00:00-05:00",
+      "end_local": "2027-01-07T14:00:00-05:00",
+      "when": "Thu Jan 07, 2027 at 12:00 PM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join GDG Cloud Iași hybrid—in person at Zbor Hub Iași or online—for a practical 2026 AI Year in Review: models, benchmarks, vibe-coding, PhD research, plus our Call for Organizers 2027.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-cloud-iasi-presents-2026-ai-year-in-review-models-benchmarks-vibe-coding-amp-gdg-cloud-iasi-2027/",
+      "new": true,
+      "people": []
+    },
+    {
       "id": 120813,
       "kind": "online",
       "audience_type": "HYBRID",
@@ -509,7 +508,7 @@
       ],
       "blurb": "GDG Bethesda presents a hands-on workshop focused on integrating automated security testing into Python development using Google Antigravity, Pytest, and Semgrep. Attendees will configure Git pre-commit hooks for security scans and learn AI-assisted development for vulnerability remediation. Ideal for Python developers seeking practical skills in proactive security testing. Prior setup required.",
       "url": "https://gdg.community.dev/events/details/google-gdg-bethesda-presents-secure-your-code-with-ai-automating-security-testing-with-pytest-semgrep-amp-google-antigravity/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -536,7 +535,7 @@
       ],
       "blurb": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps\nDeploy your full-stack multi-agent app from Serverpod App Studio to a live HTTPS URL on Serverpod Cloud—and mint your first Digital Authorship Passport with free Cloud & Proofa credits!\nWeek 4: Shipping to Serverpod Cloud & Digital Authorship Passports",
       "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-4/",
-      "new": true,
+      "new": false,
       "people": [
         {
           "name": "Anna Muzykina",
@@ -577,6 +576,25 @@
       ],
       "blurb": "\"AI is Eating Software, It Might Eat Itself,\"   where we delve into the hyper-fast-moving world of Artificial Intelligen...",
       "url": "https://gdg.community.dev/events/details/google-gdg-bamako-presents-ai-is-eating-software-it-might-eat-itself/",
+      "new": false,
+      "people": []
+    },
+    {
+      "id": 138614,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Kubernetes Learning Series, Session 4: Config, Secrets and Storage",
+      "chapter": "GDG Chapel Hill",
+      "chapter_url": "https://gdg.community.dev/gdg-chapel-hill/",
+      "where": "Chapel Hill, NC, US",
+      "country": "US",
+      "start_local": "2027-01-09T20:00:00-05:00",
+      "end_local": "2027-01-09T21:00:00-05:00",
+      "when": "Sat Jan 09, 2027 at 8:00 PM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join this beginner-friendly, virtual, hands-on session to ensure your app runs smoothly in both dev and production. Learn to manage configurations with ConfigMaps and Secrets, protect data with PersistentVolumeClaims, and explore Google Cloud's Secret Manager on GKE. Perfect for anyone seeking practical Kubernetes skills. Ensure your tools are ready in advance for this weekly series event.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-chapel-hill-presents-kubernetes-learning-series-session-4-config-secrets-and-storage/",
       "new": true,
       "people": []
     }
@@ -722,22 +740,6 @@
           "title": "Kick-off: Ultimate Firebase Series",
           "url": "https://gdg.community.dev/events/details/google-gdg-mauritius-presents-kick-off-ultimate-firebase-series/",
           "when": "Tue Dec 29, 2026 at 12:00 PM ET"
-        }
-      ]
-    },
-    {
-      "name": "Yassine Ben salem",
-      "role": "speaker",
-      "title": "Cybersecurity Content Creator & Ethical Hacking Trainer",
-      "company": "",
-      "linkedin": "https://www.linkedin.com/in/yassine-ben-salem-3678b2325/",
-      "linkedin_exact": true,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Tech Roadmap Workshop: Navigating Your Future",
-          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-tech-roadmap-workshop-navigating-your-future/",
-          "when": "Mon Dec 28, 2026 at 1:00 PM ET"
         }
       ]
     },
