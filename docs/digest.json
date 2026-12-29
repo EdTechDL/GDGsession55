@@ -1,47 +1,9 @@
 {
-  "generated": "2026-12-28T16:18:05.450302-05:00",
-  "window_start": "2026-12-28",
-  "window_end": "2027-01-11",
+  "generated": "2026-12-29T13:27:54.972874-05:00",
+  "window_start": "2026-12-29",
+  "window_end": "2027-01-12",
   "in_person": [],
   "online": [
-    {
-      "id": 138739,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "DSA (Java) class 6: Strings",
-      "chapter": "GDG on Campus Indira Gandhi Delhi Technical University for Women - Delhi, India",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india/",
-      "where": "Delhi, Delhi, IN",
-      "country": "IN",
-      "start_local": "2026-12-28T09:00:00-05:00",
-      "end_local": "2026-12-28T10:30:00-05:00",
-      "when": "Mon Dec 28, 2026 at 9:00 AM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "'String Theory Unleashed: A Tech Twist' invites programmers of all levels to explore strings in programming. Guided by experts, attendees can deepen their understanding, ask questions, and connect with fellow tech enthusiasts. This event promises to unravel the complexities of a fundamental concept. Reserve your spot to decode the magic of strings and broaden your coding skills.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india-presents-dsa-java-class-6-strings/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 138753,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Intro to Prompt Engineering: Unlocking AI Potential",
-      "chapter": "GDG on Campus South Mediterranean University - Tunis, Tunisia",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-south-mediterranean-university-tunis-tunisia/",
-      "where": "Tunisia, Tunis Governorate, TN",
-      "country": "TN",
-      "start_local": "2026-12-28T13:00:00-05:00",
-      "end_local": "2026-12-28T14:00:00-05:00",
-      "when": "Mon Dec 28, 2026 at 1:00 PM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Discover the power of prompt engineering in 'Introduction to Prompt Engineering: Why It's Useful and Its Use Cases'. This session provides key insights and real-world examples to enhance AI applications, perfect for those looking to transform their projects. Network with fellow enthusiasts and explore AI's potential. Reserve your spot today!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-south-mediterranean-university-tunis-tunisia-presents-intro-to-prompt-engineering-unlocking-ai-potential/",
-      "new": true,
-      "people": []
-    },
     {
       "id": 128681,
       "kind": "online",
@@ -166,6 +128,27 @@
       "tags": [],
       "blurb": "Join an interactive workshop to kickstart your UI/UX design journey with Figma. Perfect for beginners or those needing a refresher, this session covers design thinking and digital prototyping. Enhance your skills and connect with fellow enthusiasts. Reserve your spot to start turning ideas into reality!",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-intro-to-figma-designing-your-first-uiux/",
+      "new": false,
+      "people": []
+    },
+    {
+      "id": 138759,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Beyond learning: Exploring opportunities",
+      "chapter": "GDG on Campus Ekiti State University - Ado Ekiti, Nigeria",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-ekiti-state-university-ado-ekiti-nigeria/",
+      "where": "Ado Ekiti, Ekiti State, NG",
+      "country": "NG",
+      "start_local": "2026-12-29T13:00:48-05:00",
+      "end_local": "2026-12-29T14:00:48-05:00",
+      "when": "Tue Dec 29, 2026 at 1:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "Tech Talk / Meetup"
+      ],
+      "blurb": "Join GDG EKSU for \"Beyond Learning: Exploring Opportunities,\" an engaging session designed to help community members discover opportunities within the Google Developer Groups ecosystem. Whether you're new to tech or advancing your skills, learn how to maximize community involvement, access growth opportunities, and build meaningful connections. Come curious, leave informed!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-ekiti-state-university-ado-ekiti-nigeria-presents-beyond-learning-exploring-opportunities/",
       "new": true,
       "people": []
     },
@@ -185,6 +168,58 @@
       "tags": [],
       "blurb": "\"Kickstart Your Journey with Open Source\" is a learning session led by Sumit Goyal, an expert from Google Summer of Code and LFX. Attendees will explore the benefits of open source, learn how to begin contributing, and discover project opportunities. Perfect for both newcomers and those with some experience, it's a chance to gain insights, ask questions, and connect with passionate peers.",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-silicon-university-bhubaneswar-india-presents-kickstart-your-journey-with-open-source/",
+      "new": false,
+      "people": []
+    },
+    {
+      "id": 138794,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Beyond Coding: Build Your Personal AI Assistant with Google Antigravity",
+      "chapter": "GDG Jaipur",
+      "chapter_url": "https://gdg.community.dev/gdg-jaipur/",
+      "where": "Jaipur, Rajasthan, IN",
+      "country": "IN",
+      "start_local": "2026-12-30T09:30:00-05:00",
+      "end_local": "2026-12-30T11:00:00-05:00",
+      "when": "Wed Dec 30, 2026 at 9:30 AM ET",
+      "registration": "Free registration with Bevy Virtual Conference",
+      "tags": [
+        "AI",
+        "Google Cloud",
+        "Tech Talk / Meetup"
+      ],
+      "blurb": "Join an interactive session on creating personalized AI assistants with Google Antigravity, no coding needed. Explore how AI agents can automate tasks, organize information, and streamline workflows. Perfect for coders and non-coders looking to boost productivity through practical demonstrations and reusable Agent Skills. Enhance your personal and professional life with AI.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-jaipur-presents-beyond-coding-build-your-personal-ai-assistant-with-google-antigravity/",
+      "new": true,
+      "people": [
+        {
+          "name": "Anukriti Bansal",
+          "role": "speaker",
+          "title": "Google Developer Expert",
+          "company": "Artificial Intelligence",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Anukriti%20Bansal%20Artificial%20Intelligence",
+          "linkedin_exact": false,
+          "twitter": ""
+        }
+      ]
+    },
+    {
+      "id": 138796,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Cybersecurity Kickoff: Protecting the Digital World",
+      "chapter": "GDG on Campus Higher Institute of Technological Studies of Rades - Ben Arous, Tunisia",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia/",
+      "where": "Ben Arous, Ben Arous Governorate, TN",
+      "country": "TN",
+      "start_local": "2026-12-30T14:00:00-05:00",
+      "end_local": "2026-12-30T15:30:00-05:00",
+      "when": "Wed Dec 30, 2026 at 2:00 PM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join an exciting introduction to cybersecurity perfect for both tech enthusiasts and newcomers. Learn fundamental concepts and how to protect digital information from threats. Connect with students and industry experts to explore safeguarding our digital future. Secure your spot today!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-cybersecurity-kickoff-protecting-the-digital-world/",
       "new": true,
       "people": []
     },
@@ -409,7 +444,7 @@
       "tags": [],
       "blurb": "Join GDG Cloud Iași hybrid—in person at Zbor Hub Iași or online—for a practical 2026 AI Year in Review: models, benchmarks, vibe-coding, PhD research, plus our Call for Organizers 2027.",
       "url": "https://gdg.community.dev/events/details/google-gdg-cloud-iasi-presents-2026-ai-year-in-review-models-benchmarks-vibe-coding-amp-gdg-cloud-iasi-2027/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -595,6 +630,29 @@
       "tags": [],
       "blurb": "Join this beginner-friendly, virtual, hands-on session to ensure your app runs smoothly in both dev and production. Learn to manage configurations with ConfigMaps and Secrets, protect data with PersistentVolumeClaims, and explore Google Cloud's Secret Manager on GKE. Perfect for anyone seeking practical Kubernetes skills. Ensure your tools are ready in advance for this weekly series event.",
       "url": "https://gdg.community.dev/events/details/google-gdg-chapel-hill-presents-kubernetes-learning-series-session-4-config-secrets-and-storage/",
+      "new": false,
+      "people": []
+    },
+    {
+      "id": 138105,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "BIOHackathon 2027 · Hands-on AI Workshop · Session 2 · 11 Jan",
+      "chapter": "GDG on Campus National and Kapodistrian University of Athens - Athens, Greece",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-national-and-kapodistrian-university-of-athens-athens-greece/",
+      "where": "Athens, Attica, GR",
+      "country": "GR",
+      "start_local": "2027-01-11T11:00:00-05:00",
+      "end_local": "2027-01-11T13:00:00-05:00",
+      "when": "Mon Jan 11, 2027 at 11:00 AM ET",
+      "registration": "Free registration with Bevy Virtual Conference",
+      "tags": [
+        "AI",
+        "Build with AI",
+        "Hackathon"
+      ],
+      "blurb": "Hands-on workshop on AI tools for computational biology and antimicrobial resistance research. Same workshop on 3 dates, 18:00–20:00; limited seats, first come, first served.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-national-and-kapodistrian-university-of-athens-athens-greece-presents-biohackathon-2027-hands-on-ai-workshop-session-2-11-jan/",
       "new": true,
       "people": []
     }
@@ -618,6 +676,22 @@
           "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 4",
           "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-4/",
           "when": "Sat Jan 09, 2027 at 11:00 AM ET"
+        }
+      ]
+    },
+    {
+      "name": "Anukriti Bansal",
+      "role": "speaker",
+      "title": "Google Developer Expert",
+      "company": "Artificial Intelligence",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Anukriti%20Bansal%20Artificial%20Intelligence",
+      "linkedin_exact": false,
+      "twitter": "",
+      "events": [
+        {
+          "title": "Beyond Coding: Build Your Personal AI Assistant with Google Antigravity",
+          "url": "https://gdg.community.dev/events/details/google-gdg-jaipur-presents-beyond-coding-build-your-personal-ai-assistant-with-google-antigravity/",
+          "when": "Wed Dec 30, 2026 at 9:30 AM ET"
         }
       ]
     },
