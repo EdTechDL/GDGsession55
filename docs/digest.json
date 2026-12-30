@@ -1,157 +1,9 @@
 {
-  "generated": "2026-12-29T13:27:54.972874-05:00",
-  "window_start": "2026-12-29",
-  "window_end": "2027-01-12",
+  "generated": "2026-12-30T17:08:59.692573-05:00",
+  "window_start": "2026-12-30",
+  "window_end": "2027-01-13",
   "in_person": [],
   "online": [
-    {
-      "id": 128681,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Liquid Galaxy Agentic AI  skill contest",
-      "chapter": "GDG Lleida",
-      "chapter_url": "https://gdg.community.dev/gdg-lleida/",
-      "where": "Lleida, Catalonia, ES",
-      "country": "ES",
-      "start_local": "2026-12-29T10:00:00-05:00",
-      "end_local": "2026-12-29T11:30:00-05:00",
-      "when": "Tue Dec 29, 2026 at 10:00 AM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "Community Building",
-        "Earth Engine",
-        "Google Maps Platform",
-        "Tech Talk / Meetup",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "Liquid Galaxy Agentic AI skill contestThe event will showcase the skills presented for the Agentic AI Skill contest for ...",
-      "url": "https://gdg.community.dev/events/details/google-gdg-lleida-presents-liquid-galaxy-agentic-ai-skill-contest/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 138667,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Kick-off: Ultimate Firebase Series",
-      "chapter": "GDG Mauritius",
-      "chapter_url": "https://gdg.community.dev/gdg-mauritius/",
-      "where": "Flic en Flac, Black River, MU",
-      "country": "MU",
-      "start_local": "2026-12-29T12:00:00-05:00",
-      "end_local": "2026-12-29T13:00:00-05:00",
-      "when": "Tue Dec 29, 2026 at 12:00 PM ET",
-      "registration": "Free registration with Bevy Virtual Conference",
-      "tags": [
-        "Firebase",
-        "Get Certified",
-        "Networking",
-        "Tech Talk / Meetup",
-        "UX / UI Design"
-      ],
-      "blurb": "Join Vidush and Jochen for the first session of \"Ultimate Firebase\" to explore Firebase's capabilities. Future sessions feature expert guests, including global Firebase GDEs. Be part of this growing community and enhance your knowledge. RSVP to start your Firebase journey!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-mauritius-presents-kick-off-ultimate-firebase-series/",
-      "new": false,
-      "people": [
-        {
-          "name": "Vidush H. Namah",
-          "role": "host",
-          "title": "SQUAD",
-          "company": "",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Vidush%20H.%20Namah",
-          "linkedin_exact": false,
-          "twitter": ""
-        },
-        {
-          "name": "Jochen Kirstätter",
-          "role": "host",
-          "title": "GDE Cloud & AI | MVP Dev Tech",
-          "company": "IOS Indian Ocean Software Ltd",
-          "linkedin": "https://www.linkedin.com/in/jochenkirstaetter",
-          "linkedin_exact": true,
-          "twitter": "jkirstaetter"
-        }
-      ]
-    },
-    {
-      "id": 138244,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Agents in 2026: What Actually Works (Online)",
-      "chapter": "GDG Cloud Riyadh",
-      "chapter_url": "https://gdg.community.dev/gdg-cloud-riyadh/",
-      "where": "Riyadh, Riyadh Province, SA",
-      "country": "SA",
-      "start_local": "2026-12-29T12:00:16-05:00",
-      "end_local": "2026-12-29T13:15:16-05:00",
-      "when": "Tue Dec 29, 2026 at 12:00 PM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Coding agents get real work during the session, and CI decides what ships. Online, free, Q&A in Arabic and English.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-cloud-riyadh-presents-agents-in-2026-what-actually-works-online/",
-      "new": false,
-      "people": [
-        {
-          "name": "Mohammed Fazalullah",
-          "role": "speaker",
-          "title": "Principle Customer Engineer",
-          "company": "CNTXT",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mohammed%20Fazalullah%20CNTXT",
-          "linkedin_exact": false,
-          "twitter": ""
-        },
-        {
-          "name": "Yossef Alkhateeb",
-          "role": "speaker",
-          "title": "Customer Engineer",
-          "company": "CNTXT",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Yossef%20Alkhateeb%20CNTXT",
-          "linkedin_exact": false,
-          "twitter": ""
-        }
-      ]
-    },
-    {
-      "id": 138757,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Intro to Figma: Designing Your First UI/UX",
-      "chapter": "GDG on Campus Higher Institute of Technological Studies of Rades - Ben Arous, Tunisia",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia/",
-      "where": "Ben Arous, Ben Arous Governorate, TN",
-      "country": "TN",
-      "start_local": "2026-12-29T13:00:00-05:00",
-      "end_local": "2026-12-29T15:00:00-05:00",
-      "when": "Tue Dec 29, 2026 at 1:00 PM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Join an interactive workshop to kickstart your UI/UX design journey with Figma. Perfect for beginners or those needing a refresher, this session covers design thinking and digital prototyping. Enhance your skills and connect with fellow enthusiasts. Reserve your spot to start turning ideas into reality!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-intro-to-figma-designing-your-first-uiux/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 138759,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Beyond learning: Exploring opportunities",
-      "chapter": "GDG on Campus Ekiti State University - Ado Ekiti, Nigeria",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-ekiti-state-university-ado-ekiti-nigeria/",
-      "where": "Ado Ekiti, Ekiti State, NG",
-      "country": "NG",
-      "start_local": "2026-12-29T13:00:48-05:00",
-      "end_local": "2026-12-29T14:00:48-05:00",
-      "when": "Tue Dec 29, 2026 at 1:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "Join GDG EKSU for \"Beyond Learning: Exploring Opportunities,\" an engaging session designed to help community members discover opportunities within the Google Developer Groups ecosystem. Whether you're new to tech or advancing your skills, learn how to maximize community involvement, access growth opportunities, and build meaningful connections. Come curious, leave informed!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-ekiti-state-university-ado-ekiti-nigeria-presents-beyond-learning-exploring-opportunities/",
-      "new": true,
-      "people": []
-    },
     {
       "id": 138721,
       "kind": "online",
@@ -191,7 +43,7 @@
       ],
       "blurb": "Join an interactive session on creating personalized AI assistants with Google Antigravity, no coding needed. Explore how AI agents can automate tasks, organize information, and streamline workflows. Perfect for coders and non-coders looking to boost productivity through practical demonstrations and reusable Agent Skills. Enhance your personal and professional life with AI.",
       "url": "https://gdg.community.dev/events/details/google-gdg-jaipur-presents-beyond-coding-build-your-personal-ai-assistant-with-google-antigravity/",
-      "new": true,
+      "new": false,
       "people": [
         {
           "name": "Anukriti Bansal",
@@ -205,6 +57,63 @@
       ]
     },
     {
+      "id": 138756,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "SkillUp Jams 2026 | Session 05: Mastering AI Agents ft. Gaurish Baliga",
+      "chapter": "GDG on Campus Indira Gandhi Delhi Technical University for Women - Delhi, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india/",
+      "where": "Delhi, Delhi, IN",
+      "country": "IN",
+      "start_local": "2026-12-30T10:30:00-05:00",
+      "end_local": "2026-12-30T12:00:00-05:00",
+      "when": "Wed Dec 30, 2026 at 10:30 AM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "SkillUp Jams 2026 presents \"Mastering AI Agents\" featuring Gaurish Baliga, an expert in engineering and AI. Discover how AI agents can enhance your college journey, internships, and projects. Open to all students, this online session provides valuable insights into practical workflows and lessons. Join on December 30th at 9:00 PM IST. Beginners welcomed-RSVP today!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india-presents-skillup-jams-2026-session-05-mastering-ai-agents-ft-gaurish-baliga/",
+      "new": true,
+      "people": []
+    },
+    {
+      "id": 138809,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "2027 Leads & Co-Leads Kickoff Meetup",
+      "chapter": "GDG on Campus Vellore Institute of Technology - Bhopal, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-vellore-institute-of-technology-bhopal-india/",
+      "where": "Bhopal, Madhya Pradesh, IN",
+      "country": "IN",
+      "start_local": "2026-12-30T11:30:00-05:00",
+      "end_local": "2026-12-30T12:30:00-05:00",
+      "when": "Wed Dec 30, 2026 at 11:30 AM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join the kick-off event at VIT Bhopal where Leads and Co-Leads unite to set the stage for an impactful year. Network, innovate, and collaborate with fellow leaders, brainstorm ideas, and lay the groundwork for transformative projects. Be at the forefront of change and innovation. RSVP now to drive the future of technology at VIT Bhopal!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-vellore-institute-of-technology-bhopal-india-presents-2027-leads-amp-co-leads-kickoff-meetup/",
+      "new": true,
+      "people": []
+    },
+    {
+      "id": 138828,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "WordPress: Responsive Design & Layout",
+      "chapter": "GDG on Campus Cairo Higher Institute for Engineering, Computer Science and Management - Cairo, Egypt",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-cairo-higher-institute-for-engineering-computer-science-and-management-cairo-egypt/",
+      "where": "Chennai, Chennai, EG",
+      "country": "EG",
+      "start_local": "2026-12-30T13:00:00-05:00",
+      "end_local": "2026-12-30T15:00:00-05:00",
+      "when": "Wed Dec 30, 2026 at 1:00 PM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join salsabeel for a practical WordPress session on responsive design and layout. Learn how to make your pages adapt to different screen sizes and present your content clearly on any device.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-cairo-higher-institute-for-engineering-computer-science-and-management-cairo-egypt-presents-wordpress-responsive-design-amp-layout/",
+      "new": true,
+      "people": []
+    },
+    {
       "id": 138796,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -213,14 +122,14 @@
       "chapter_url": "https://gdg.community.dev/gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia/",
       "where": "Ben Arous, Ben Arous Governorate, TN",
       "country": "TN",
-      "start_local": "2026-12-30T14:00:00-05:00",
+      "start_local": "2026-12-30T14:30:00-05:00",
       "end_local": "2026-12-30T15:30:00-05:00",
-      "when": "Wed Dec 30, 2026 at 2:00 PM ET",
+      "when": "Wed Dec 30, 2026 at 2:30 PM ET",
       "registration": "Free registration",
       "tags": [],
       "blurb": "Join an exciting introduction to cybersecurity perfect for both tech enthusiasts and newcomers. Learn fundamental concepts and how to protect digital information from threats. Connect with students and industry experts to explore safeguarding our digital future. Secure your spot today!",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-cybersecurity-kickoff-protecting-the-digital-world/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -547,6 +456,25 @@
       "people": []
     },
     {
+      "id": 138534,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "AI Without API Keys: Building Local Web Tools with Chrome Built-in AI",
+      "chapter": "GDG on Campus Veer Surendra Sai University of Technology - Burla, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-veer-surendra-sai-university-of-technology-burla-india/",
+      "where": "Burla, Odisha, IN",
+      "country": "IN",
+      "start_local": "2027-01-09T08:30:00-05:00",
+      "end_local": "2027-01-09T09:30:00-05:00",
+      "when": "Sat Jan 09, 2027 at 8:30 AM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Explore Chrome's AI features in a hands-on workshop designed to help you build local web tools without API keys. Bring your laptop and dive into browser-based web development, enhancing your projects with AI. Connect with fellow tech enthusiasts and expand your skills. Join us to build the future, right in your browser!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-veer-surendra-sai-university-of-technology-burla-india-presents-ai-without-api-keys-building-local-web-tools-with-chrome-built-in-ai/",
+      "new": true,
+      "people": []
+    },
+    {
       "id": 136889,
       "kind": "online",
       "audience_type": "VIRTUAL",
@@ -653,7 +581,7 @@
       ],
       "blurb": "Hands-on workshop on AI tools for computational biology and antimicrobial resistance research. Same workshop on 3 dates, 18:00–20:00; limited seats, first come, first served.",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-national-and-kapodistrian-university-of-athens-athens-greece-presents-biohackathon-2027-hands-on-ai-workshop-session-2-11-jan/",
-      "new": true,
+      "new": false,
       "people": []
     }
   ],
@@ -733,22 +661,6 @@
       ]
     },
     {
-      "name": "Jochen Kirstätter",
-      "role": "host",
-      "title": "GDE Cloud & AI | MVP Dev Tech",
-      "company": "IOS Indian Ocean Software Ltd",
-      "linkedin": "https://www.linkedin.com/in/jochenkirstaetter",
-      "linkedin_exact": true,
-      "twitter": "jkirstaetter",
-      "events": [
-        {
-          "title": "Kick-off: Ultimate Firebase Series",
-          "url": "https://gdg.community.dev/events/details/google-gdg-mauritius-presents-kick-off-ultimate-firebase-series/",
-          "when": "Tue Dec 29, 2026 at 12:00 PM ET"
-        }
-      ]
-    },
-    {
       "name": "Jood Al-bustanji",
       "role": "host",
       "title": "",
@@ -761,22 +673,6 @@
           "title": "Ethical Hacking",
           "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-ethical-hacking/",
           "when": "Thu Jan 07, 2027 at 10:00 AM ET"
-        }
-      ]
-    },
-    {
-      "name": "Mohammed Fazalullah",
-      "role": "speaker",
-      "title": "Principle Customer Engineer",
-      "company": "CNTXT",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mohammed%20Fazalullah%20CNTXT",
-      "linkedin_exact": false,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Agents in 2026: What Actually Works (Online)",
-          "url": "https://gdg.community.dev/events/details/google-gdg-cloud-riyadh-presents-agents-in-2026-what-actually-works-online/",
-          "when": "Tue Dec 29, 2026 at 12:00 PM ET"
         }
       ]
     },
@@ -798,38 +694,6 @@
           "title": "GDG Columbus: Shots On Goal",
           "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-08/",
           "when": "Fri Jan 08, 2027 at 8:00 AM ET"
-        }
-      ]
-    },
-    {
-      "name": "Vidush H. Namah",
-      "role": "host",
-      "title": "SQUAD",
-      "company": "",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Vidush%20H.%20Namah",
-      "linkedin_exact": false,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Kick-off: Ultimate Firebase Series",
-          "url": "https://gdg.community.dev/events/details/google-gdg-mauritius-presents-kick-off-ultimate-firebase-series/",
-          "when": "Tue Dec 29, 2026 at 12:00 PM ET"
-        }
-      ]
-    },
-    {
-      "name": "Yossef Alkhateeb",
-      "role": "speaker",
-      "title": "Customer Engineer",
-      "company": "CNTXT",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Yossef%20Alkhateeb%20CNTXT",
-      "linkedin_exact": false,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Agents in 2026: What Actually Works (Online)",
-          "url": "https://gdg.community.dev/events/details/google-gdg-cloud-riyadh-presents-agents-in-2026-what-actually-works-online/",
-          "when": "Tue Dec 29, 2026 at 12:00 PM ET"
         }
       ]
     }
