@@ -1,137 +1,9 @@
 {
-  "generated": "2026-12-30T17:08:59.692573-05:00",
-  "window_start": "2026-12-30",
-  "window_end": "2027-01-13",
+  "generated": "2026-12-31T13:21:00.634662-05:00",
+  "window_start": "2026-12-31",
+  "window_end": "2027-01-14",
   "in_person": [],
   "online": [
-    {
-      "id": 138721,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Kickstart Your Journey with Open Source",
-      "chapter": "GDG on Campus Silicon University - Bhubaneswar, India",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-silicon-university-bhubaneswar-india/",
-      "where": "Bhubaneswar, Odisha, IN",
-      "country": "IN",
-      "start_local": "2026-12-30T08:30:00-05:00",
-      "end_local": "2026-12-30T09:30:00-05:00",
-      "when": "Wed Dec 30, 2026 at 8:30 AM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "\"Kickstart Your Journey with Open Source\" is a learning session led by Sumit Goyal, an expert from Google Summer of Code and LFX. Attendees will explore the benefits of open source, learn how to begin contributing, and discover project opportunities. Perfect for both newcomers and those with some experience, it's a chance to gain insights, ask questions, and connect with passionate peers.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-silicon-university-bhubaneswar-india-presents-kickstart-your-journey-with-open-source/",
-      "new": false,
-      "people": []
-    },
-    {
-      "id": 138794,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Beyond Coding: Build Your Personal AI Assistant with Google Antigravity",
-      "chapter": "GDG Jaipur",
-      "chapter_url": "https://gdg.community.dev/gdg-jaipur/",
-      "where": "Jaipur, Rajasthan, IN",
-      "country": "IN",
-      "start_local": "2026-12-30T09:30:00-05:00",
-      "end_local": "2026-12-30T11:00:00-05:00",
-      "when": "Wed Dec 30, 2026 at 9:30 AM ET",
-      "registration": "Free registration with Bevy Virtual Conference",
-      "tags": [
-        "AI",
-        "Google Cloud",
-        "Tech Talk / Meetup"
-      ],
-      "blurb": "Join an interactive session on creating personalized AI assistants with Google Antigravity, no coding needed. Explore how AI agents can automate tasks, organize information, and streamline workflows. Perfect for coders and non-coders looking to boost productivity through practical demonstrations and reusable Agent Skills. Enhance your personal and professional life with AI.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-jaipur-presents-beyond-coding-build-your-personal-ai-assistant-with-google-antigravity/",
-      "new": false,
-      "people": [
-        {
-          "name": "Anukriti Bansal",
-          "role": "speaker",
-          "title": "Google Developer Expert",
-          "company": "Artificial Intelligence",
-          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Anukriti%20Bansal%20Artificial%20Intelligence",
-          "linkedin_exact": false,
-          "twitter": ""
-        }
-      ]
-    },
-    {
-      "id": 138756,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "SkillUp Jams 2026 | Session 05: Mastering AI Agents ft. Gaurish Baliga",
-      "chapter": "GDG on Campus Indira Gandhi Delhi Technical University for Women - Delhi, India",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india/",
-      "where": "Delhi, Delhi, IN",
-      "country": "IN",
-      "start_local": "2026-12-30T10:30:00-05:00",
-      "end_local": "2026-12-30T12:00:00-05:00",
-      "when": "Wed Dec 30, 2026 at 10:30 AM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "SkillUp Jams 2026 presents \"Mastering AI Agents\" featuring Gaurish Baliga, an expert in engineering and AI. Discover how AI agents can enhance your college journey, internships, and projects. Open to all students, this online session provides valuable insights into practical workflows and lessons. Join on December 30th at 9:00 PM IST. Beginners welcomed-RSVP today!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india-presents-skillup-jams-2026-session-05-mastering-ai-agents-ft-gaurish-baliga/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 138809,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "2027 Leads & Co-Leads Kickoff Meetup",
-      "chapter": "GDG on Campus Vellore Institute of Technology - Bhopal, India",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-vellore-institute-of-technology-bhopal-india/",
-      "where": "Bhopal, Madhya Pradesh, IN",
-      "country": "IN",
-      "start_local": "2026-12-30T11:30:00-05:00",
-      "end_local": "2026-12-30T12:30:00-05:00",
-      "when": "Wed Dec 30, 2026 at 11:30 AM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Join the kick-off event at VIT Bhopal where Leads and Co-Leads unite to set the stage for an impactful year. Network, innovate, and collaborate with fellow leaders, brainstorm ideas, and lay the groundwork for transformative projects. Be at the forefront of change and innovation. RSVP now to drive the future of technology at VIT Bhopal!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-vellore-institute-of-technology-bhopal-india-presents-2027-leads-amp-co-leads-kickoff-meetup/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 138828,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "WordPress: Responsive Design & Layout",
-      "chapter": "GDG on Campus Cairo Higher Institute for Engineering, Computer Science and Management - Cairo, Egypt",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-cairo-higher-institute-for-engineering-computer-science-and-management-cairo-egypt/",
-      "where": "Chennai, Chennai, EG",
-      "country": "EG",
-      "start_local": "2026-12-30T13:00:00-05:00",
-      "end_local": "2026-12-30T15:00:00-05:00",
-      "when": "Wed Dec 30, 2026 at 1:00 PM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Join salsabeel for a practical WordPress session on responsive design and layout. Learn how to make your pages adapt to different screen sizes and present your content clearly on any device.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-cairo-higher-institute-for-engineering-computer-science-and-management-cairo-egypt-presents-wordpress-responsive-design-amp-layout/",
-      "new": true,
-      "people": []
-    },
-    {
-      "id": 138796,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Cybersecurity Kickoff: Protecting the Digital World",
-      "chapter": "GDG on Campus Higher Institute of Technological Studies of Rades - Ben Arous, Tunisia",
-      "chapter_url": "https://gdg.community.dev/gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia/",
-      "where": "Ben Arous, Ben Arous Governorate, TN",
-      "country": "TN",
-      "start_local": "2026-12-30T14:30:00-05:00",
-      "end_local": "2026-12-30T15:30:00-05:00",
-      "when": "Wed Dec 30, 2026 at 2:30 PM ET",
-      "registration": "Free registration",
-      "tags": [],
-      "blurb": "Join an exciting introduction to cybersecurity perfect for both tech enthusiasts and newcomers. Learn fundamental concepts and how to protect digital information from threats. Connect with students and industry experts to explore safeguarding our digital future. Secure your spot today!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-cybersecurity-kickoff-protecting-the-digital-world/",
-      "new": false,
-      "people": []
-    },
     {
       "id": 126629,
       "kind": "online",
@@ -471,7 +343,7 @@
       "tags": [],
       "blurb": "Explore Chrome's AI features in a hands-on workshop designed to help you build local web tools without API keys. Bring your laptop and dive into browser-based web development, enhancing your projects with AI. Connect with fellow tech enthusiasts and expand your skills. Join us to build the future, right in your browser!",
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-veer-surendra-sai-university-of-technology-burla-india-presents-ai-without-api-keys-building-local-web-tools-with-chrome-built-in-ai/",
-      "new": true,
+      "new": false,
       "people": []
     },
     {
@@ -604,22 +476,6 @@
           "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 4",
           "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-4/",
           "when": "Sat Jan 09, 2027 at 11:00 AM ET"
-        }
-      ]
-    },
-    {
-      "name": "Anukriti Bansal",
-      "role": "speaker",
-      "title": "Google Developer Expert",
-      "company": "Artificial Intelligence",
-      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Anukriti%20Bansal%20Artificial%20Intelligence",
-      "linkedin_exact": false,
-      "twitter": "",
-      "events": [
-        {
-          "title": "Beyond Coding: Build Your Personal AI Assistant with Google Antigravity",
-          "url": "https://gdg.community.dev/events/details/google-gdg-jaipur-presents-beyond-coding-build-your-personal-ai-assistant-with-google-antigravity/",
-          "when": "Wed Dec 30, 2026 at 9:30 AM ET"
         }
       ]
     },
