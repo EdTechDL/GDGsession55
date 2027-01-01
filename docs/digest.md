@@ -1,10 +1,23 @@
-# GDG events, Dec 31 to Jan 14
+# GDG events, Jan 01 to Jan 15
 
-Generated Thu Dec 31, 2026 1:21 PM ET. 0 in person nearby, 17 online, 0 new since the last check.
+Generated Fri Jan 01, 2027 1:40 PM ET. 0 in person nearby, 21 online, 5 new since the last check.
 
 ## New since the last check
 
-Nothing new since the last check.
+- **Sun Jan 03, 2027 at 9:00 AM ET** **NEW**: [Introduction to AI & ML](https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-and-ceramic-technology-kolkata-india-presents-introduction-to-ai-amp-ml/)  
+  GDG on Campus Government College of Engineering and Ceramic Technology - Kolkata, India | Kolkata, West Bengal, IN | Free registration  
+  speaker: Rupam Maity | AI/ML Lead, ByteMonk ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Rupam%20Maity%20ByteMonk))  
+  host: Shubhodeep Mondal | GDGoC Organizer, Government College of Engineering and Ceramic Technology ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Shubhodeep%20Mondal%20Government%20College%20of%20Engineering%20and%20Ceramic%20Technology))  
+  host: Sohely Das | GDGoC Organizer, Government College of Engineering and Ceramic Technology ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Sohely%20Das%20Government%20College%20of%20Engineering%20and%20Ceramic%20Technology))
+- **Thu Jan 14, 2027 at 9:00 AM ET** **NEW**: [AI-Powered Capture the Flag Challenge](https://gdg.community.dev/events/details/google-gdg-on-campus-montgomery-college-rockville-united-states-presents-ai-powered-capture-the-flag-challenge/)  
+  GDG on Campus Montgomery College - Rockville, United States | Rockville, MD, US | Free registration
+- **Thu Jan 14, 2027 at 12:00 PM ET** **NEW**: [Lunch and Learn - Android Development](https://gdg.community.dev/events/details/google-gdg-columbia-presents-lunch-and-learn-android-development-2027-01-14/)  
+  GDG Columbia | Columbia, SC, US | Free registration
+- **Thu Jan 14, 2027 at 12:00 PM ET** **NEW**: [Small Business AI Clinic: Prompting & Automation Lab (Virtual)](https://gdg.community.dev/events/details/google-gdg-baltimore-presents-small-business-ai-clinic-prompting-amp-automation-lab-virtual-2027-01-14/)  
+  GDG Baltimore | Baltimore, MD, US | Free registration  
+  speaker: Colin Fraser | CEO, Upling ([LinkedIn](https://www.linkedin.com/in/colin-fraser-8b3750223/))
+- **Thu Jan 14, 2027 at 6:00 PM ET** **NEW**: [HVTech Virtual: Building with ADK for Java and Gemini](https://gdg.community.dev/events/details/google-gdg-hudson-presents-hvtech-virtual-building-with-adk-for-java-and-gemini/)  
+  GDG Hudson | Hudson, NY, US | Free registration
 
 ## In person: Ontario (Windsor to Ottawa) and Michigan
 
@@ -12,8 +25,6 @@ Nothing in the window.
 
 ## Online (starting 8 am to 9 pm ET)
 
-- **Thu Dec 31, 2026 at 12:00 PM ET**: [Small Business AI Clinic: Prompting & Automation Lab (Virtual)](https://gdg.community.dev/events/details/google-gdg-baltimore-presents-small-business-ai-clinic-prompting-amp-automation-lab-virtual-2026-12-31/)  
-  GDG Baltimore | Baltimore, MD, US | Free registration
 - **Fri Jan 01, 2027 at 8:00 AM ET**: [GDG Columbus: Shots On Goal](https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-01/)  
   GDG Columbus | Columbus, OH, US | Free registration  
   host: Pete Gordon ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Pete%20Gordon))
@@ -23,6 +34,11 @@ Nothing in the window.
   host: Denys Doroshev | Co-founder & COO @ Proofa, GDG Ahlen Organizer ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Denys%20Doroshev%20GDG%20Ahlen%20Organizer))
 - **Sat Jan 02, 2027 at 8:00 PM ET**: [Kubernetes Learning Series, Session 3: Rolling Updates and Rollbacks](https://gdg.community.dev/events/details/google-gdg-chapel-hill-presents-kubernetes-learning-series-session-3-rolling-updates-and-rollbacks/)  
   GDG Chapel Hill | Chapel Hill, NC, US | Free registration
+- **Sun Jan 03, 2027 at 9:00 AM ET** **NEW**: [Introduction to AI & ML](https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-and-ceramic-technology-kolkata-india-presents-introduction-to-ai-amp-ml/)  
+  GDG on Campus Government College of Engineering and Ceramic Technology - Kolkata, India | Kolkata, West Bengal, IN | Free registration  
+  speaker: Rupam Maity | AI/ML Lead, ByteMonk ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Rupam%20Maity%20ByteMonk))  
+  host: Shubhodeep Mondal | GDGoC Organizer, Government College of Engineering and Ceramic Technology ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Shubhodeep%20Mondal%20Government%20College%20of%20Engineering%20and%20Ceramic%20Technology))  
+  host: Sohely Das | GDGoC Organizer, Government College of Engineering and Ceramic Technology ([find on LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Sohely%20Das%20Government%20College%20of%20Engineering%20and%20Ceramic%20Technology))
 - **Sun Jan 03, 2027 at 10:30 AM ET**: [An Introduction to GDG On Campus Deen Dayal Upadhayaya Gorakhpur University](https://gdg.community.dev/events/details/google-gdg-on-campus-deen-dayal-upadhyaya-gorakhpur-university-gorakhpur-india-presents-an-introduction-to-gdg-on-campus-deen-dayal-upadhayaya-gorakhpur-university-1/)  
   GDG on Campus Deen Dayal Upadhyaya Gorakhpur University - Gorakhpur, India | Gorakhpur, Uttar Pradesh, IN | Free registration
 - **Sun Jan 03, 2027 at 5:00 PM ET**: [Bate-Papo: O Futuro da IA](https://gdg.community.dev/events/details/google-gdg-barueri-presents-bate-papo-o-futuro-da-ia/)  
@@ -54,13 +70,26 @@ Nothing in the window.
   GDG Chapel Hill | Chapel Hill, NC, US | Free registration
 - **Mon Jan 11, 2027 at 11:00 AM ET**: [BIOHackathon 2027 · Hands-on AI Workshop · Session 2 · 11 Jan](https://gdg.community.dev/events/details/google-gdg-on-campus-national-and-kapodistrian-university-of-athens-athens-greece-presents-biohackathon-2027-hands-on-ai-workshop-session-2-11-jan/)  
   GDG on Campus National and Kapodistrian University of Athens - Athens, Greece | Athens, Attica, GR | Free registration with Bevy Virtual Conference
+- **Thu Jan 14, 2027 at 9:00 AM ET** **NEW**: [AI-Powered Capture the Flag Challenge](https://gdg.community.dev/events/details/google-gdg-on-campus-montgomery-college-rockville-united-states-presents-ai-powered-capture-the-flag-challenge/)  
+  GDG on Campus Montgomery College - Rockville, United States | Rockville, MD, US | Free registration
+- **Thu Jan 14, 2027 at 12:00 PM ET** **NEW**: [Lunch and Learn - Android Development](https://gdg.community.dev/events/details/google-gdg-columbia-presents-lunch-and-learn-android-development-2027-01-14/)  
+  GDG Columbia | Columbia, SC, US | Free registration
+- **Thu Jan 14, 2027 at 12:00 PM ET** **NEW**: [Small Business AI Clinic: Prompting & Automation Lab (Virtual)](https://gdg.community.dev/events/details/google-gdg-baltimore-presents-small-business-ai-clinic-prompting-amp-automation-lab-virtual-2027-01-14/)  
+  GDG Baltimore | Baltimore, MD, US | Free registration  
+  speaker: Colin Fraser | CEO, Upling ([LinkedIn](https://www.linkedin.com/in/colin-fraser-8b3750223/))
+- **Thu Jan 14, 2027 at 6:00 PM ET** **NEW**: [HVTech Virtual: Building with ADK for Java and Gemini](https://gdg.community.dev/events/details/google-gdg-hudson-presents-hvtech-virtual-building-with-adk-for-java-and-gemini/)  
+  GDG Hudson | Hudson, NY, US | Free registration
 
 ## People to connect with (speakers and hosts)
 
 - Anna Muzykina | Technical Founder & CEO • Serverpod Developer Expert, Proofa ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Anna%20Muzykina%20Proofa)) at [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/); [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 4](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-4/)
+- Colin Fraser | CEO, Upling ([LinkedIn](https://www.linkedin.com/in/colin-fraser-8b3750223/)) at [Small Business AI Clinic: Prompting & Automation Lab (Virtual)](https://gdg.community.dev/events/details/google-gdg-baltimore-presents-small-business-ai-clinic-prompting-amp-automation-lab-virtual-2027-01-14/)
 - Denys Doroshev | Co-founder & COO @ Proofa, GDG Ahlen Organizer ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Denys%20Doroshev%20GDG%20Ahlen%20Organizer)) at [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/); [AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 4](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-4/)
 - ismail jaber | Cybersecurity Core Team Member, GDG on Campus - AL-Zaytoonah University of Jordan ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=ismail%20jaber%20GDG%20on%20Campus%20-%20AL-Zaytoonah%20University%20of%20Jordan)) at [Ethical Hacking](https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-ethical-hacking/)
 - Jood Al-bustanji | Chapter Lead ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Jood%20Al-bustanji%20Chapter%20Lead)) at [Ethical Hacking](https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-ethical-hacking/)
 - Pete Gordon ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Pete%20Gordon)) at [GDG Columbus: Shots On Goal](https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-01/); [GDG Columbus: Shots On Goal](https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-08/)
+- Rupam Maity | AI/ML Lead, ByteMonk ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Rupam%20Maity%20ByteMonk)) at [Introduction to AI & ML](https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-and-ceramic-technology-kolkata-india-presents-introduction-to-ai-amp-ml/)
+- Shubhodeep Mondal | GDGoC Organizer, Government College of Engineering and Ceramic Technology ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Shubhodeep%20Mondal%20Government%20College%20of%20Engineering%20and%20Ceramic%20Technology)) at [Introduction to AI & ML](https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-and-ceramic-technology-kolkata-india-presents-introduction-to-ai-amp-ml/)
+- Sohely Das | GDGoC Organizer, Government College of Engineering and Ceramic Technology ([search LinkedIn](https://www.linkedin.com/search/results/people/?keywords=Sohely%20Das%20Government%20College%20of%20Engineering%20and%20Ceramic%20Technology)) at [Introduction to AI & ML](https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-and-ceramic-technology-kolkata-india-presents-introduction-to-ai-amp-ml/)
 
 Source: https://gdg.community.dev/events/

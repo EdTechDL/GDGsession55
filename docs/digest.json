@@ -1,35 +1,9 @@
 {
-  "generated": "2026-12-31T13:21:00.634662-05:00",
-  "window_start": "2026-12-31",
-  "window_end": "2027-01-14",
+  "generated": "2027-01-01T13:40:44.509985-05:00",
+  "window_start": "2027-01-01",
+  "window_end": "2027-01-15",
   "in_person": [],
   "online": [
-    {
-      "id": 126629,
-      "kind": "online",
-      "audience_type": "VIRTUAL",
-      "title": "Small Business AI Clinic: Prompting & Automation Lab (Virtual)",
-      "chapter": "GDG Baltimore",
-      "chapter_url": "https://gdg.community.dev/gdg-baltimore/",
-      "where": "Baltimore, MD, US",
-      "country": "US",
-      "start_local": "2026-12-31T12:00:00-05:00",
-      "end_local": "2026-12-31T13:00:00-05:00",
-      "when": "Thu Dec 31, 2026 at 12:00 PM ET",
-      "registration": "Free registration",
-      "tags": [
-        "AI",
-        "AI - Gemini",
-        "Build with AI",
-        "Google Cloud",
-        "Tech Talk / Meetup",
-        "Workshop / hands-on session"
-      ],
-      "blurb": "About this EventIs your small business drowning in manual tasks? Do you know AI can help, but you aren't sure where to s...",
-      "url": "https://gdg.community.dev/events/details/google-gdg-baltimore-presents-small-business-ai-clinic-prompting-amp-automation-lab-virtual-2026-12-31/",
-      "new": false,
-      "people": []
-    },
     {
       "id": 120267,
       "kind": "online",
@@ -128,6 +102,56 @@
       "url": "https://gdg.community.dev/events/details/google-gdg-chapel-hill-presents-kubernetes-learning-series-session-3-rolling-updates-and-rollbacks/",
       "new": false,
       "people": []
+    },
+    {
+      "id": 138869,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Introduction to AI & ML",
+      "chapter": "GDG on Campus Government College of Engineering and Ceramic Technology - Kolkata, India",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-government-college-of-engineering-and-ceramic-technology-kolkata-india/",
+      "where": "Kolkata, West Bengal, IN",
+      "country": "IN",
+      "start_local": "2027-01-03T09:00:00-05:00",
+      "end_local": "2027-01-03T10:30:00-05:00",
+      "when": "Sun Jan 03, 2027 at 9:00 AM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI",
+        "Tech Talk / Meetup"
+      ],
+      "blurb": "GDG on Campus GCECT, in collaboration with ByteMonk, presents an online introductory session on AI and Machine Learning. Ideal for newcomers curious about intelligent systems, the session covers fundamental concepts, real-world applications, and getting started tips. Presented by Rupam Maity, AI/ML Lead at ByteMonk, the event takes place on 3 January 2027 at 7:30 PM IST via Google Meet.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-and-ceramic-technology-kolkata-india-presents-introduction-to-ai-amp-ml/",
+      "new": true,
+      "people": [
+        {
+          "name": "Rupam Maity",
+          "role": "speaker",
+          "title": "AI/ML Lead",
+          "company": "ByteMonk",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rupam%20Maity%20ByteMonk",
+          "linkedin_exact": false,
+          "twitter": ""
+        },
+        {
+          "name": "Shubhodeep Mondal",
+          "role": "host",
+          "title": "GDGoC Organizer",
+          "company": "Government College of Engineering and Ceramic Technology",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Shubhodeep%20Mondal%20Government%20College%20of%20Engineering%20and%20Ceramic%20Technology",
+          "linkedin_exact": false,
+          "twitter": ""
+        },
+        {
+          "name": "Sohely Das",
+          "role": "host",
+          "title": "GDGoC Organizer",
+          "company": "Government College of Engineering and Ceramic Technology",
+          "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sohely%20Das%20Government%20College%20of%20Engineering%20and%20Ceramic%20Technology",
+          "linkedin_exact": false,
+          "twitter": ""
+        }
+      ]
     },
     {
       "id": 138587,
@@ -455,6 +479,99 @@
       "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-national-and-kapodistrian-university-of-athens-athens-greece-presents-biohackathon-2027-hands-on-ai-workshop-session-2-11-jan/",
       "new": false,
       "people": []
+    },
+    {
+      "id": 138173,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "AI-Powered Capture the Flag Challenge",
+      "chapter": "GDG on Campus Montgomery College - Rockville, United States",
+      "chapter_url": "https://gdg.community.dev/gdg-on-campus-montgomery-college-rockville-united-states/",
+      "where": "Rockville, MD, US",
+      "country": "US",
+      "start_local": "2027-01-14T09:00:44-05:00",
+      "end_local": "2027-01-14T15:30:44-05:00",
+      "when": "Thu Jan 14, 2027 at 9:00 AM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Experience the AI-Powered Capture the Flag competition at Montgomery College this January. Dive into AI challenges, network with tech enthusiasts, and compete for exciting prizes. Enhance your skills and connect with peers in this engaging, hands-on event. Secure your spot today!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-montgomery-college-rockville-united-states-presents-ai-powered-capture-the-flag-challenge/",
+      "new": true,
+      "people": []
+    },
+    {
+      "id": 132466,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Lunch and Learn - Android Development",
+      "chapter": "GDG Columbia",
+      "chapter_url": "https://gdg.community.dev/gdg-columbia/",
+      "where": "Columbia, SC, US",
+      "country": "US",
+      "start_local": "2027-01-14T12:00:00-05:00",
+      "end_local": "2027-01-14T13:00:00-05:00",
+      "when": "Thu Jan 14, 2027 at 12:00 PM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join the Android development Lunch and Learn sessions, back by popular demand. Tailored to attendee feedback, this series kicks off with Google's official courses. Participants will start with Android Studio and explore tools like Antigravity, Antigravity IDE, and Google AI Studio. Ideal for developers eager to enhance their Android skills.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-columbia-presents-lunch-and-learn-android-development-2027-01-14/",
+      "new": true,
+      "people": []
+    },
+    {
+      "id": 126622,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "Small Business AI Clinic: Prompting & Automation Lab (Virtual)",
+      "chapter": "GDG Baltimore",
+      "chapter_url": "https://gdg.community.dev/gdg-baltimore/",
+      "where": "Baltimore, MD, US",
+      "country": "US",
+      "start_local": "2027-01-14T12:00:00-05:00",
+      "end_local": "2027-01-14T13:00:00-05:00",
+      "when": "Thu Jan 14, 2027 at 12:00 PM ET",
+      "registration": "Free registration",
+      "tags": [
+        "AI",
+        "AI - Gemini",
+        "Build with AI",
+        "Google Cloud",
+        "Tech Talk / Meetup",
+        "Workshop / hands-on session"
+      ],
+      "blurb": "About this EventIs your small business drowning in manual tasks? Do you know AI can help, but you aren't sure where to s...",
+      "url": "https://gdg.community.dev/events/details/google-gdg-baltimore-presents-small-business-ai-clinic-prompting-amp-automation-lab-virtual-2027-01-14/",
+      "new": true,
+      "people": [
+        {
+          "name": "Colin Fraser",
+          "role": "speaker",
+          "title": "CEO",
+          "company": "Upling",
+          "linkedin": "https://www.linkedin.com/in/colin-fraser-8b3750223/",
+          "linkedin_exact": true,
+          "twitter": ""
+        }
+      ]
+    },
+    {
+      "id": 137232,
+      "kind": "online",
+      "audience_type": "VIRTUAL",
+      "title": "HVTech Virtual: Building with ADK for Java and Gemini",
+      "chapter": "GDG Hudson",
+      "chapter_url": "https://gdg.community.dev/gdg-hudson/",
+      "where": "Hudson, NY, US",
+      "country": "US",
+      "start_local": "2027-01-14T18:00:00-05:00",
+      "end_local": "2027-01-14T19:30:00-05:00",
+      "when": "Thu Jan 14, 2027 at 6:00 PM ET",
+      "registration": "Free registration",
+      "tags": [],
+      "blurb": "Join GDG Hudson Valley for a virtual meetup with Garima Agarwal from Bank of America. Learn how to build AI agents using Java with Google's Agent Development Kit and Gemini. Ideal for Java developers, this session features a live build, deployment guidance, and a Q&A. Engage with our community and explore speaking opportunities. Register in advance to participate in monthly events.",
+      "url": "https://gdg.community.dev/events/details/google-gdg-hudson-presents-hvtech-virtual-building-with-adk-for-java-and-gemini/",
+      "new": true,
+      "people": []
     }
   ],
   "people": [
@@ -476,6 +593,22 @@
           "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 4",
           "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-4/",
           "when": "Sat Jan 09, 2027 at 11:00 AM ET"
+        }
+      ]
+    },
+    {
+      "name": "Colin Fraser",
+      "role": "speaker",
+      "title": "CEO",
+      "company": "Upling",
+      "linkedin": "https://www.linkedin.com/in/colin-fraser-8b3750223/",
+      "linkedin_exact": true,
+      "twitter": "",
+      "events": [
+        {
+          "title": "Small Business AI Clinic: Prompting & Automation Lab (Virtual)",
+          "url": "https://gdg.community.dev/events/details/google-gdg-baltimore-presents-small-business-ai-clinic-prompting-amp-automation-lab-virtual-2027-01-14/",
+          "when": "Thu Jan 14, 2027 at 12:00 PM ET"
         }
       ]
     },
@@ -550,6 +683,54 @@
           "title": "GDG Columbus: Shots On Goal",
           "url": "https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2027-01-08/",
           "when": "Fri Jan 08, 2027 at 8:00 AM ET"
+        }
+      ]
+    },
+    {
+      "name": "Rupam Maity",
+      "role": "speaker",
+      "title": "AI/ML Lead",
+      "company": "ByteMonk",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rupam%20Maity%20ByteMonk",
+      "linkedin_exact": false,
+      "twitter": "",
+      "events": [
+        {
+          "title": "Introduction to AI & ML",
+          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-and-ceramic-technology-kolkata-india-presents-introduction-to-ai-amp-ml/",
+          "when": "Sun Jan 03, 2027 at 9:00 AM ET"
+        }
+      ]
+    },
+    {
+      "name": "Shubhodeep Mondal",
+      "role": "host",
+      "title": "GDGoC Organizer",
+      "company": "Government College of Engineering and Ceramic Technology",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Shubhodeep%20Mondal%20Government%20College%20of%20Engineering%20and%20Ceramic%20Technology",
+      "linkedin_exact": false,
+      "twitter": "",
+      "events": [
+        {
+          "title": "Introduction to AI & ML",
+          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-and-ceramic-technology-kolkata-india-presents-introduction-to-ai-amp-ml/",
+          "when": "Sun Jan 03, 2027 at 9:00 AM ET"
+        }
+      ]
+    },
+    {
+      "name": "Sohely Das",
+      "role": "host",
+      "title": "GDGoC Organizer",
+      "company": "Government College of Engineering and Ceramic Technology",
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sohely%20Das%20Government%20College%20of%20Engineering%20and%20Ceramic%20Technology",
+      "linkedin_exact": false,
+      "twitter": "",
+      "events": [
+        {
+          "title": "Introduction to AI & ML",
+          "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-and-ceramic-technology-kolkata-india-presents-introduction-to-ai-amp-ml/",
+          "when": "Sun Jan 03, 2027 at 9:00 AM ET"
         }
       ]
     }
